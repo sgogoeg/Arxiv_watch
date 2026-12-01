@@ -212,6 +212,16 @@
     "Phase transitions & GWs",
     "GW"
    ]
+  },
+  "2611.35408": {
+   "date": "2026-11-30",
+   "title": "Gravitational waves from the instability of cosmological phase transition fronts",
+   "abstract": "We calculate the spectrum of gravitational waves resulting from a first-order electroweak phase transition, taking into account the hydrodynamic instability of deflagrations. This instability causes the walls of bubbles to corrugate and fluid perturbations to grow within a thin shell next to them. The corrugation length scale is several orders of magnitude smaller than the typical bubble radius. The result is a peak and a \"knee\" in the gravitational wave spectrum at a frequency several orders of magnitude higher than the bubble collision peak. This signal may be detectable by future gravitational wave observatories such as BBO or DECIGO.",
+   "topics": [
+    "Phase transitions & GWs",
+    "Phase Transitions",
+    "GW"
+   ]
   }
  },
  "checked": {
@@ -228,6 +238,8 @@
   "2026-11-20": "2026-11-23",
   "2026-11-23": "2026-11-23",
   "2026-11-24": "2026-11-25",
-  "2026-11-25": "2026-11-25"
+  "2026-11-25": "2026-11-25",
+  "2026-11-26": "2026-11-27",
+  "2026-11-30": "2026-11-30"
  }
 }

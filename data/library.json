@@ -48,6 +48,7 @@
   "Phase Transitions": {
    "topic": null,
    "papers": [
+    "2611.35408",
     "2611.32712",
     "2611.28630",
     "2611.07416",
@@ -62,6 +63,7 @@
   "GW": {
    "topic": null,
    "papers": [
+    "2611.35408",
     "2611.32563",
     "2611.26681",
     "2611.07877",
@@ -1178,6 +1180,31 @@
     "Dark Matter"
    ],
    "saved": "2026-11-27"
+  },
+  "2611.35408": {
+   "id": "2611.35408",
+   "title": "Gravitational waves from the instability of cosmological phase transition fronts",
+   "authors": [
+    "Ariel Mégevand",
+    "Federico Agustín Membiela"
+   ],
+   "abstract": "We calculate the spectrum of gravitational waves resulting from a first-order electroweak phase transition, taking into account the hydrodynamic instability of deflagrations. This instability causes the walls of bubbles to corrugate and fluid perturbations to grow within a thin shell next to them. The corrugation length scale is several orders of magnitude smaller than the typical bubble radius. The result is a peak and a \"knee\" in the gravitational wave spectrum at a frequency several orders of magnitude higher than the bubble collision peak. This signal may be detectable by future gravitational wave observatories such as BBO or DECIGO.",
+   "abs_url": "https://arxiv.org/abs/2611.35408",
+   "pdf_url": "https://arxiv.org/pdf/2611.35408v1",
+   "primary_category": "astro-ph.CO",
+   "categories": [
+    "astro-ph.CO",
+    "hep-ph"
+   ],
+   "published": "2026-11-26T01:53:40Z",
+   "date": "2026-11-30",
+   "inspire_url": "https://inspirehep.net/literature/3234453",
+   "topics": [
+    "Phase transitions & GWs",
+    "Phase Transitions",
+    "GW"
+   ],
+   "saved": "2026-11-30"
   }
  }
 }
