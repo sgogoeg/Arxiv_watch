@@ -6,13 +6,14 @@
  */
 "use strict";
 
-const EDIT_FILES = ["feedback.json", "library.json", "authors.json", "my_papers.json", "settings.json"];
+const EDIT_FILES = ["feedback.json", "library.json", "authors.json", "my_papers.json", "settings.json", "jobs_feedback.json"];
 const DEFAULTS = {
   "feedback.json": { deleted: {}, cared: {}, checked: {} },
   "library.json": { folders: {}, papers: {} },
   "authors.json": { authors: [] },
   "my_papers.json": { papers: [] },
   "settings.json": {},
+  "jobs_feedback.json": { starred: {}, dismissed: {} },
 };
 const OP_FILE = {
   delete: "feedback.json", undelete: "feedback.json", care: "feedback.json", uncare: "feedback.json",
@@ -21,12 +22,14 @@ const OP_FILE = {
   folder_rename: "library.json", folder_delete: "library.json", folder_topic: "library.json", folder_classify: "library.json",
   author_add: "authors.json", author_remove: "authors.json",
   mypaper_add: "my_papers.json", mypaper_remove: "my_papers.json",
-  categories_set: "settings.json", topics_set: "settings.json",
+  categories_set: "settings.json", topics_set: "settings.json", jobs_settings_set: "settings.json",
+  job_star: "jobs_feedback.json", job_unstar: "jobs_feedback.json", job_dismiss: "jobs_feedback.json", job_undismiss: "jobs_feedback.json",
 };
 
 const S = {
   cfg: {}, index: { days: [], topics: [] }, dayCache: {}, day: null,
   base: {}, view: {}, matches: { authors: {} }, citations: { papers: {} },
+  jobs: { jobs: [] }, jobFilters: { rank: "PHD", region: "", sort: "deadline", q: "", starredOnly: false, showDismissed: false },
   pending: [], filters: { topic: "all", cat: "", min: null, q: "", showDeleted: false, followedOnly: false },
   calMonth: null, folder: null, openAuthor: null, openCite: null, statsDay: null, statsTab: "general",
 };
@@ -174,6 +177,11 @@ function applyOp(f, op) {
     case "categories_set":
       f["settings.json"].categories = op.categories;
       break;
+    case "jobs_settings_set": f["settings.json"].jobs = op.jobs; break;
+    case "job_star": f["jobs_feedback.json"].starred[op.id] = { ...op.job, starred: op.date }; break;
+    case "job_unstar": delete f["jobs_feedback.json"].starred[op.id]; break;
+    case "job_dismiss": f["jobs_feedback.json"].dismissed[op.id] = op.date; delete f["jobs_feedback.json"].starred[op.id]; break;
+    case "job_undismiss": delete f["jobs_feedback.json"].dismissed[op.id]; break;
     case "mypaper_remove":
       f["my_papers.json"].papers = f["my_papers.json"].papers.filter((p) => p.query !== op.query);
       break;
@@ -194,15 +202,18 @@ function recompute() {
   c.hidden = S.pending.length === 0;
   const u = $("#unchecked-count");
   if (u) { const n = uncheckedDays().length; u.textContent = n; u.hidden = n === 0; }
+  const j = $("#jobs-new-count");
+  if (j) { const n = newJobs().length; j.textContent = n; j.hidden = n === 0; }
 }
 
 // An undo that exactly reverses the last unsynced edit removes that edit instead of queuing a new one.
-const CANCELS = { day_uncheck: "day_check", day_check: "day_uncheck", undelete: "delete", uncare: "care", unsave: "save", author_remove: "author_add", mypaper_remove: "mypaper_add" };
+const CANCELS = { day_uncheck: "day_check", day_check: "day_uncheck", undelete: "delete", uncare: "care", unsave: "save", author_remove: "author_add", mypaper_remove: "mypaper_add",
+  job_unstar: "job_star", job_undismiss: "job_dismiss" };
 function cancelsLast(op) {
   const last = S.pending[S.pending.length - 1];
   if (!last || CANCELS[op.type] !== last.type) return false;
   if (op.type === "day_check" || op.type === "day_uncheck") return last.day === op.day;
-  if (op.type === "undelete" || op.type === "uncare") return last.id === op.id;
+  if (["undelete", "uncare", "job_unstar", "job_undismiss"].includes(op.type)) return last.id === op.id;
   if (op.type === "unsave") return last.id === op.id && last.folder === op.folder;
   if (op.type === "author_remove") return last.names.length === 1 && last.names[0] === op.name;
   return last.query === op.query;
@@ -226,6 +237,11 @@ function push(op) {
     if (sameSet(op.categories, base)) {
       ls.set("pending", S.pending); recompute(); render(); return;
     }
+  }
+  if (op.type === "jobs_settings_set") {
+    const last = S.pending[S.pending.length - 1];
+    if (last && last.type === "jobs_settings_set") S.pending.pop();
+    if (JSON.stringify(op.jobs) === JSON.stringify((S.base["settings.json"] || {}).jobs ?? null)) { ls.set("pending", S.pending); recompute(); render(); return; }
   }
   if (op.type === "folder_classify") {  // only the last toggle per folder counts; toggling back cancels it
     S.pending = S.pending.filter((o) => !(o.type === "folder_classify" && o.name === op.name));
@@ -340,7 +356,8 @@ function summarizeOps(ops) {
   ops.forEach((o) => { n[o.type] = (n[o.type] || 0) + 1; });
   const label = { delete: "deleted", undelete: "restored", care: "marked I care", uncare: "unmarked I care", save: "saved", unsave: "removed from folder", folder_create: "new folder",
     folder_rename: "renamed folder", folder_delete: "deleted folder", folder_topic: "folder topic", folder_classify: "classifier category", author_add: "author add",
-    author_remove: "author removed", mypaper_add: "my paper added", mypaper_remove: "my paper removed", categories_set: "categories changed", topics_set: "topics changed", day_check: "day checked", day_uncheck: "day unchecked" };
+    author_remove: "author removed", mypaper_add: "my paper added", mypaper_remove: "my paper removed", categories_set: "categories changed", topics_set: "topics changed", day_check: "day checked", day_uncheck: "day unchecked",
+    jobs_settings_set: "jobs settings changed", job_star: "job starred", job_unstar: "job unstarred", job_dismiss: "job dismissed", job_undismiss: "job restored" };
   return Object.entries(n).map(([k, v]) => `${v} ${label[k] || k}`).join(", ");
 }
 
@@ -1058,8 +1075,193 @@ function renderCalendar(v) {
   v.querySelectorAll("[data-day]").forEach((b) => { b.onclick = () => open(b.dataset.day); });
 }
 
+
+// ------------------------------------------------------------------ jobs (INSPIRE postings, data/jobs.json)
+const JOB_RANKS = ["PHD", "MASTER", "UNDERGRADUATE", "POSTDOC", "JUNIOR", "SENIOR", "STAFF", "VISITOR", "OTHER"];
+const JOB_REGIONS = ["Africa", "Asia", "Australasia", "Europe", "Middle East", "North America", "South America"];
+const RANK_LABEL = { PHD: "PhD", MASTER: "Master", UNDERGRADUATE: "Undergrad", POSTDOC: "Postdoc", JUNIOR: "Junior", SENIOR: "Senior", STAFF: "Staff", VISITOR: "Visitor", OTHER: "Other" };
+const jobSettings = () => S.view["settings.json"]?.jobs || null;
+const jobSnapshot = (j) => ({ id: j.id, url: j.url, position: j.position, institutions: j.institutions, ranks: j.ranks, regions: j.regions, deadline_date: j.deadline_date, arxiv_categories: j.arxiv_categories });
+
+// "New" = first seen by the pipeline after your previous visit to the Jobs tab (per browser; none on a first visit).
+const jobsLastVisit = () => S.jobsPrevVisit ?? ls.get("jobs-visit", "");
+function newJobs() {
+  const fb = S.view["jobs_feedback.json"] || DEFAULTS["jobs_feedback.json"];
+  const seen = jobsLastVisit();
+  return seen ? (S.jobs.jobs || []).filter((j) => !fb.dismissed[j.id] && (j.first_seen || "") > seen) : [];
+}
+
+function daysLeft(d) {
+  if (!d) return null;
+  return Math.round((Date.parse(d) - Date.parse(today())) / 86400000);
+}
+
+function jobCard(j, isNew) {
+  const fb = S.view["jobs_feedback.json"];
+  const starred = !!fb.starred[j.id], dismissed = !!fb.dismissed[j.id];
+  const thr = S.index.threshold ?? 0.5;
+  const v = j.score;
+  const gauge = v == null ? "<div></div>" : `<div class="gauge-cell ${v >= thr ? "hit" : ""}" title="${esc(j.best_topic || "Topic")}: ${v.toFixed(2)} (rank among open jobs)">
+      <span class="gauge ${v >= thr ? "hit" : ""}" style="--v:${Math.min(Math.max(v, 0), 1).toFixed(3)};--t:${thr}" aria-hidden="true"></span>
+      <span class="gauge-n"><span class="sr-only">Score </span>${scoreText(v)}</span></div>`;
+  const left = daysLeft(j.deadline_date);
+  const deadline = j.deadline_date ? `<span class="deadline ${left != null && left <= 14 ? "soon" : ""}" title="Application deadline">Deadline ${esc(j.deadline_date)}${left != null ? ` · ${left < 0 ? "passed" : left === 0 ? "today" : `${left} day${left === 1 ? "" : "s"} left`}` : ""}</span>` : "";
+  const kw = Object.entries(j.why?.keywords || {}).map(([t, k]) => `Keywords (${esc(t)}): ${k.map(esc).join(", ")}`);
+  return `<article class="card job ${dismissed ? "deleted" : ""} ${v == null ? "no-gauge" : ""}" data-job="${esc(j.id)}" tabindex="-1">
+    ${gauge}
+    <div class="body">
+      <h3><a href="${esc(j.url)}" target="_blank" rel="noopener" title="Open on INSPIRE">${esc(j.position || "(untitled position)")}</a></h3>
+      <div class="authors">${(j.institutions || []).map(esc).join("; ")}</div>
+      <div class="meta">
+        ${isNew ? `<span class="tag new">New</span>` : ""}
+        ${(j.ranks || []).map((r) => `<span class="tag">${esc(RANK_LABEL[r] || r)}</span>`).join("")}
+        ${(j.regions || []).map((r) => `<span class="tag">${esc(r)}</span>`).join("")}
+        ${(j.arxiv_categories || []).map((c) => `<span class="tag">${esc(c)}</span>`).join("")}
+        ${starred ? `<span class="tag cared">★ Starred</span>` : ""}
+        ${deadline}
+      </div>
+      ${kw.length ? `<div class="why">${kw.join("; ")}</div>` : ""}
+      ${j.description ? `<details class="abs"><summary>Description</summary><p class="job-desc">${esc(j.description)}</p>
+        ${(j.contact || []).length ? `<p class="muted small">Contact: ${j.contact.map(esc).join(", ")}</p>` : ""}</details>` : ""}
+      <div class="actions">
+        <button class="act ${starred ? "on" : ""}" data-jact="${starred ? "unstar" : "star"}" aria-pressed="${starred}"><span class="glyph" aria-hidden="true">${starred ? "★" : "☆"}</span>Star</button>
+        ${dismissed ? `<button class="act" data-jact="undismiss"><span class="glyph" aria-hidden="true">↺</span>Restore</button>`
+          : `<button class="act danger" data-jact="dismiss"><span class="glyph" aria-hidden="true">✕</span>Dismiss</button>`}
+        <span class="act-links">
+          ${(j.apply_urls || []).slice(0, 1).map((u) => `<a class="act link" href="${esc(u)}" target="_blank" rel="noopener">Apply</a>`).join("")}
+          <a class="act link" href="${esc(j.url)}" target="_blank" rel="noopener">INSPIRE</a>
+        </span>
+      </div>
+    </div>
+  </article>`;
+}
+
+function renderJobs(v) {
+  if (S.jobsPrevVisit == null) {  // remember the previous visit for this session, then record this one
+    S.jobsPrevVisit = ls.get("jobs-visit", "");
+    ls.set("jobs-visit", today());
+    recompute();
+  }
+  const f = S.jobFilters;
+  const fb = S.view["jobs_feedback.json"];
+  const set = jobSettings();
+  const live = S.jobs.jobs || [];
+  const liveIds = new Set(live.map((j) => j.id));
+  // Starred postings that INSPIRE closed stay visible from their snapshot.
+  const all = [...live, ...Object.values(fb.starred).filter((j) => !liveIds.has(j.id)).map((j) => ({ ...j, closed: true }))];
+  if (!all.length) {
+    v.innerHTML = `<div class="empty">${set ? "No open INSPIRE jobs match your Jobs settings yet. The list updates on the next daily run (or after you Sync settings)."
+      : "The Jobs feed is not set up. Choose fields and regions in Settings → Jobs, then Sync."}
+      <p><button class="btn small" id="jobs-setup">Open Jobs settings</button></p></div>`;
+    $("#jobs-setup").onclick = () => { openSettings(); $("#jobs-set")?.scrollIntoView(); };
+    return;
+  }
+  const seen = jobsLastVisit();
+  const isNew = (j) => !j.closed && !!seen && (j.first_seen || "") > seen;
+  const ranks = JOB_RANKS.filter((r) => all.some((j) => (j.ranks || []).includes(r)));
+  if (f.rank && !ranks.includes(f.rank)) f.rank = "";
+  const regions = JOB_REGIONS.filter((r) => all.some((j) => (j.regions || []).includes(r)));
+  if (f.region && !regions.includes(f.region)) f.region = "";
+  const q = f.q.toLowerCase();
+  const base = all.filter((j) => {
+    if (!f.showDismissed && fb.dismissed[j.id]) return false;
+    if (f.starredOnly && !fb.starred[j.id]) return false;
+    if (f.region && !(j.regions || []).includes(f.region)) return false;
+    if (q && !`${j.position} ${(j.institutions || []).join(" ")} ${j.description || ""}`.toLowerCase().includes(q)) return false;
+    return true;
+  });
+  const rankCount = (r) => base.filter((j) => !r || (j.ranks || []).includes(r)).length;
+  const list = base.filter((j) => !f.rank || (j.ranks || []).includes(f.rank));
+  const dl = (j) => j.deadline_date || "9999";
+  const sorters = {
+    deadline: (a, b) => dl(a).localeCompare(dl(b)) || (b.score ?? 0) - (a.score ?? 0),
+    score: (a, b) => (b.score ?? -1) - (a.score ?? -1) || dl(a).localeCompare(dl(b)),
+    newest: (a, b) => (b.first_seen || "").localeCompare(a.first_seen || "") || (b.created || "").localeCompare(a.created || ""),
+  };
+  list.sort(sorters[f.sort] || sorters.deadline);
+  const nNew = list.filter(isNew).length;
+  S.jobCards = Object.fromEntries(all.map((j) => [j.id, j]));
+  v.innerHTML = `
+    <div class="toolbar">
+      <input type="search" class="grow" id="jq" placeholder="Search position, institution, description" aria-label="Search jobs" value="${esc(f.q)}">
+      <label class="check">Sort <select id="jsort">
+        <option value="deadline" ${f.sort === "deadline" ? "selected" : ""}>Deadline (soonest)</option>
+        <option value="score" ${f.sort === "score" ? "selected" : ""}>Match to my topics</option>
+        <option value="newest" ${f.sort === "newest" ? "selected" : ""}>Newest</option></select></label>
+    </div>
+    <div class="chip-row">
+      <div class="chips" role="group" aria-label="Rank">
+        <button class="chip ${!f.rank ? "on" : ""}" data-rank="" aria-pressed="${!f.rank}">All ranks<span class="n">${rankCount("")}</span></button>
+        ${ranks.map((r) => `<button class="chip ${f.rank === r ? "on" : ""}" data-rank="${r}" aria-pressed="${f.rank === r}">${esc(RANK_LABEL[r] || r)}<span class="n">${rankCount(r)}</span></button>`).join("")}
+      </div>
+    </div>
+    <div class="toolbar">
+      <label class="check">Region <select id="jregion"><option value="">All regions</option>${regions.map((r) => `<option ${f.region === r ? "selected" : ""}>${esc(r)}</option>`).join("")}</select></label>
+      <label class="check"><input type="checkbox" id="jstar" ${f.starredOnly ? "checked" : ""}> Starred only</label>
+      <label class="check"><input type="checkbox" id="jdis" ${f.showDismissed ? "checked" : ""}> Show dismissed</label>
+    </div>
+    <div class="stat">${list.length} shown${nNew ? `, <b>${nNew} new</b> since your last visit` : ""} · ${live.length} open postings match your settings${set ? ` (${esc((set.categories || []).join(", ") || "all fields")}; ${esc((set.regions || []).join(", ") || "all regions")})` : ""}${S.jobs.generated ? ` · updated ${esc(S.jobs.generated.slice(0, 10))}` : ""}</div>
+    <div class="cards">${list.map((j) => jobCard(j, isNew(j))).join("") || `<div class="empty">No jobs match these filters.</div>`}</div>`;
+  $("#jq").oninput = debounce((e) => { f.q = e.target.value; render().then(() => { const el = $("#jq"); el.focus(); el.setSelectionRange(el.value.length, el.value.length); }); }, 250);
+  $("#jsort").onchange = (e) => { f.sort = e.target.value; render(); };
+  $("#jregion").onchange = (e) => { f.region = e.target.value; render(); };
+  $("#jstar").onchange = (e) => { f.starredOnly = e.target.checked; render(); };
+  $("#jdis").onchange = (e) => { f.showDismissed = e.target.checked; render(); };
+  v.querySelectorAll("[data-rank]").forEach((b) => { b.onclick = () => { f.rank = b.dataset.rank; render(); }; });
+  v.querySelectorAll("[data-jact]").forEach((b) => {
+    b.onclick = () => {
+      const id = b.closest("[data-job]").dataset.job, j = S.jobCards[id], act = b.dataset.jact;
+      if (act === "star") push({ type: "job_star", id, job: jobSnapshot(j) });
+      else if (act === "dismiss") { push({ type: "job_dismiss", id }); toast("Job dismissed", { label: "Undo", run: () => push({ type: "job_undismiss", id }) }); }
+      else push({ type: `job_${act}`, id });
+    };
+  });
+}
+
+// Settings → Jobs: field categories, regions, ranks (each empty = any).
+function jobsDraft() {
+  const s = jobSettings();
+  return { categories: [...(s?.categories || [])], regions: [...(s?.regions || [])], ranks: [...(s?.ranks || [])] };
+}
+function renderJobsEditor() {
+  const s = jobSettings();
+  const d = jobsDraft();
+  $("#job-msg").textContent = "";
+  $("#job-cat-chips").innerHTML = d.categories.map((c) => `<span class="chip cat">${esc(c)}<button type="button" data-jcat="${esc(c)}" aria-label="Remove ${esc(c)}">×</button></span>`).join("")
+    || `<span class="muted small">${s ? "No fields: every field is followed." : "Not set up yet: add a field or pick a region to start the Jobs feed."}</span>`;
+  $("#job-cat-chips").querySelectorAll("[data-jcat]").forEach((b) => {
+    b.onclick = () => { push({ type: "jobs_settings_set", jobs: { ...d, categories: d.categories.filter((c) => c !== b.dataset.jcat) } }); renderJobsEditor(); };
+  });
+  const boxes = (el, values, chosen, key, label = (x) => x) => {
+    $(el).innerHTML = values.map((x) => `<label class="check"><input type="checkbox" value="${esc(x)}" ${chosen.includes(x) ? "checked" : ""}> ${esc(label(x))}</label>`).join("");
+    $(el).querySelectorAll("input").forEach((inp) => {
+      inp.onchange = () => {
+        const next = jobsDraft();
+        next[key] = values.filter((x) => (x === inp.value ? inp.checked : next[key].includes(x)));
+        push({ type: "jobs_settings_set", jobs: next });
+        renderJobsEditor();
+      };
+    });
+  };
+  boxes("#job-regions", JOB_REGIONS, d.regions, "regions");
+  boxes("#job-ranks", JOB_RANKS, d.ranks, "ranks", (r) => RANK_LABEL[r] || r);
+}
+function addJobCategory() {
+  const input = $("#job-cat-input");
+  const raw = input.value.trim();
+  const match = ARXIV_CATS.find((c) => c.toLowerCase() === raw.toLowerCase());
+  $("#job-msg").textContent = "";
+  if (!raw) return;
+  if (!match) { $("#job-msg").textContent = `"${raw}" is not an arXiv category (e.g. hep-th, astro-ph).`; return; }
+  const d = jobsDraft();
+  if (d.categories.includes(match)) { $("#job-msg").textContent = `${match} is already in the list.`; return; }
+  push({ type: "jobs_settings_set", jobs: { ...d, categories: [...d.categories, match] } });
+  input.value = "";
+  renderJobsEditor();
+}
+
 // ------------------------------------------------------------------ routing + settings
-const VIEWS = { daily: renderDaily, calendar: renderCalendar, stats: renderStats, authors: renderAuthors, "my-papers": renderMyPapers, library: renderLibrary };
+const VIEWS = { daily: renderDaily, jobs: renderJobs, calendar: renderCalendar, stats: renderStats, authors: renderAuthors, "my-papers": renderMyPapers, library: renderLibrary };
 
 async function render() {
   const tab = (location.hash || "#daily").slice(1);
@@ -1217,6 +1419,7 @@ function openSettings() {
   renderCatEditor();
   S.topicDraft = false;
   renderTopicEditor();
+  renderJobsEditor();
   $("#settings").showModal();
 }
 
@@ -1228,6 +1431,7 @@ async function init() {
     getJSON("data/author_matches.json", { authors: {}, backfilled: [] }),
     getJSON("data/citations.json", { papers: {} }),
   ]);
+  S.jobs = await getJSON("data/jobs.json", { jobs: [] });
   const site = await Promise.all(EDIT_FILES.map((n) => getJSON(`data/${n}`, clone(DEFAULTS[n]))));
   EDIT_FILES.forEach((n, i) => { S.base[n] = site[i]; });
   // The deployed snapshot can be older than your last sync; prefer the repo, then the last synced copy.
@@ -1246,6 +1450,8 @@ async function init() {
   document.addEventListener("keydown", (e) => { if (e.key === "Escape" && !$("#more-menu").hidden) { showMoreMenu(false); $("#more-btn").focus(); } });
   $("#cat-list").innerHTML = ARXIV_CATS.map((c) => `<option value="${c}">`).join("");
   $("#cat-add").onclick = addCategory;
+  $("#job-cat-add").onclick = addJobCategory;
+  $("#job-cat-input").onkeydown = (e) => { if (e.key === "Enter") { e.preventDefault(); addJobCategory(); } };
   $("#topic-new").onclick = () => { S.topicDraft = true; renderTopicEditor(); };
   $("#cat-input").onkeydown = (e) => { if (e.key === "Enter") { e.preventDefault(); addCategory(); } };
   $("#set-save").onclick = () => {

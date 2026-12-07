@@ -10,10 +10,16 @@ Files the dashboard edits (through GitHub commits):
   authors.json    {"authors": [{"name", "openalex_id", "added"}]}
   my_papers.json  {"papers": [{"query", "label", "added"}]}
   settings.json   {"categories": [...], "topics": [{name, description, seed_ids, keywords,
-                   negative_keywords}]}   (each overrides config.yaml when set)
+                   negative_keywords}],   (each overrides config.yaml when set)
+                   "jobs": {"categories": [...], "regions": [...], "ranks": [...]}}
+                  ("jobs": Jobs tab filters, empty list = any; absent = no Jobs feed)
+  jobs_feedback.json {"starred": {job_id: job snapshot}, "dismissed": {job_id: date}}
 
 Files the pipeline writes:
-  days/YYYY-MM-DD.json, index.json, author_matches.json, citations.json
+  days/YYYY-MM-DD.json, index.json, author_matches.json, citations.json, jobs.json
+  jobs.json       {"jobs": [{"id", "url", "position", "institutions", "ranks", "regions", "arxiv_categories",
+                   "deadline_date", "description", "contact", "apply_urls", "first_seen", "scores", "score",
+                   "best_topic", "why"}], "first_seen": {job_id: date}, "settings", "topics", "generated"}
   index.json      {"days": [{"date", "count" (shortlisted), "fetched", "selected" (reached a topic's
                    threshold or has a followed author)}], "topics", "threshold", "generated"}
 """
@@ -29,6 +35,8 @@ DEFAULTS: dict[str, Any] = {
     "authors.json": {"authors": []},
     "my_papers.json": {"papers": []},
     "settings.json": {},
+    "jobs_feedback.json": {"starred": {}, "dismissed": {}},
+    "jobs.json": {"jobs": [], "first_seen": {}, "generated": None},
     "author_matches.json": {"authors": {}, "backfilled": []},
     "citations.json": {"papers": {}, "updated": None},
     "index.json": {"days": [], "topics": [], "generated": None},

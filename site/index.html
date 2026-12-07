@@ -19,6 +19,7 @@
   <nav class="tabs" aria-label="Views">
     <a href="#daily" data-tab="daily">Daily</a>
     <a href="#calendar" data-tab="calendar">Calendar <span id="unchecked-count" class="badge" title="Unchecked days in the last 30 days" hidden>0</span></a>
+    <a href="#jobs" data-tab="jobs" class="tab-more">Jobs <span id="jobs-new-count" class="badge" title="New job postings since your last visit" hidden>0</span></a>
     <a href="#stats" data-tab="stats" class="tab-more">Stats</a>
     <a href="#authors" data-tab="authors" class="tab-more">Authors</a>
     <a href="#my-papers" data-tab="my-papers" class="tab-more">My papers</a>
@@ -26,6 +27,7 @@
     <button type="button" id="more-btn" class="more-btn" aria-expanded="false" aria-controls="more-menu">More</button>
   </nav>
   <div id="more-menu" class="more-menu" hidden>
+    <a href="#jobs" data-tab="jobs">Jobs</a>
     <a href="#stats" data-tab="stats">Stats</a>
     <a href="#authors" data-tab="authors">Authors</a>
     <a href="#my-papers" data-tab="my-papers">My papers</a>
@@ -69,6 +71,24 @@
       <div id="topic-list"></div>
       <button type="button" class="btn small" id="topic-new">+ New topic</button>
     </fieldset>
+    </section>
+    <section class="set-sec" id="jobs-set">
+    <h3>Jobs</h3>
+    <p class="muted small">The daily run follows open INSPIRE job postings that match these filters (an empty list means any) and ranks them against your topics. Changes apply after you Sync.</p>
+    <fieldset class="cats">
+      <legend>Fields</legend>
+      <p class="muted small">INSPIRE tags jobs by broad field (astro-ph, hep-th, physics…); a subcategory such as astro-ph.CO matches astro-ph jobs.</p>
+      <div id="job-cat-chips" class="chips"></div>
+      <div class="row gap">
+        <input id="job-cat-input" list="cat-list" placeholder="e.g. hep-th" autocomplete="off" style="flex:1">
+        <button type="button" class="btn small" id="job-cat-add">Add</button>
+      </div>
+      <div id="job-msg" class="err" aria-live="polite"></div>
+    </fieldset>
+    <fieldset class="cats"><legend>Regions</legend><div id="job-regions" class="check-grid"></div></fieldset>
+    <fieldset class="cats"><legend>Ranks fetched</legend>
+      <p class="muted small">Leave all unchecked to fetch every rank; the Jobs tab filters by rank too.</p>
+      <div id="job-ranks" class="check-grid"></div></fieldset>
     </section>
     <section class="set-sec">
     <h3>Appearance</h3>

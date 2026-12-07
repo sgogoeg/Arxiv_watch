@@ -23,6 +23,7 @@ def main(argv: list[str] | None = None) -> int:
 
     sub.add_parser("refresh", help="backfill newly followed authors and refresh citation counts")
     sub.add_parser("citations", help="refresh citation counts only")
+    sub.add_parser("jobs", help="fetch and score INSPIRE job postings (settings.json `jobs`)")
     sub.add_parser("retrain", help="train the classifier from current feedback without fetching")
     rs = sub.add_parser("restat", help="compute analytics for a day processed before they existed")
     rs.add_argument("date")
@@ -52,6 +53,10 @@ def main(argv: list[str] | None = None) -> int:
     elif args.cmd == "restat":
         st = pipeline.restat(cfg, args.date)
         print(f"{args.date}: {st['general']['count']} papers, {st['personal']['count']} passed")
+    elif args.cmd == "jobs":
+        store = Store(cfg.data_dir)
+        doc = pipeline.jobs.update_jobs(pipeline.effective_config(cfg, store), store, store)
+        print("jobs feed not set up (settings.json has no `jobs`)" if doc is None else f"{len(doc['jobs'])} jobs")
     elif args.cmd == "retrain":
         pipeline.retrain(cfg)
     elif args.cmd == "build-site":

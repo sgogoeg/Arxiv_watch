@@ -425,3 +425,12 @@ button.cal-cell:hover { border-color: var(--ink); }
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important; }
 }
+
+/* Jobs tab */
+.tag.new { color: var(--signal); border-color: var(--signal); font-weight: 600; }
+.deadline { white-space: nowrap; }
+.deadline.soon { color: var(--danger); }
+.job-desc { white-space: pre-line; }
+.check-grid { display: flex; flex-wrap: wrap; gap: 4px 14px; }
+.check-grid label.check { display: inline-flex; flex-direction: row; align-items: center; gap: 6px; margin: 0; }
+.check-grid label.check input { width: auto; margin: 0; }

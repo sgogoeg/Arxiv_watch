@@ -11,5 +11,18 @@
   "astro-ph.HE",
   "astro-ph.SR",
   "hep-ex"
- ]
+ ],
+ "jobs": {
+  "categories": [
+   "hep-ph",
+   "hep-th",
+   "gr-qc",
+   "astro-ph",
+   "math-ph",
+   "nucl-th",
+   "hep-ex"
+  ],
+  "regions": [],
+  "ranks": []
+ }
 }

@@ -47,7 +47,7 @@ There is no linter configured.
 6. **Assemble.** Each entry gets `scores`, `score` (best topic), `combined` (noisy-OR across topics; Daily sorts by
    it) and `why`. Then come INSPIRE links and `stats.compute`.
 7. **Write.** `days/<date>.json` and `index.json`. Then the side tasks in `_finish_side_tasks`: author matches and
-   backfill, INSPIRE recheck of recent days, citations.
+   backfill, INSPIRE recheck of recent days, citations, and `jobs.update_jobs` (INSPIRE job postings, see below).
 
 Training signals, all read through `Store`:
 - **Positives:** topic `seed_ids`, papers saved in Library folders, and "I care" papers (`Store.positive_papers`).
@@ -72,8 +72,13 @@ Check memory and step time before raising any of these.
 
 ### Data contract between pipeline and dashboard
 - **Dashboard-owned** (edited in the browser, committed on Sync): `feedback.json`, `library.json`, `authors.json`,
-  `my_papers.json`, `settings.json`.
-- **Pipeline-owned:** `days/*`, `index.json`, `author_matches.json`, `citations.json`, `seeds.json`.
+  `my_papers.json`, `settings.json`, `jobs_feedback.json`.
+- **Pipeline-owned:** `days/*`, `index.json`, `author_matches.json`, `citations.json`, `seeds.json`, `jobs.json`.
+- **Jobs** (`jobs.py`): every run (and `refresh`) fetches all open postings from INSPIRE's `/api/jobs` (a few
+  hundred) and filters them locally by `settings.json` `jobs` (fields, regions, ranks; absent = feature off). INSPIRE
+  fields are coarse (`astro-ph`), so `field_match` matches on the archive. Jobs are scored with prefilter similarity
+  ranked within the day (`percentile_scores`), not SetFit. `refresh` has no embedder installed, so it keeps known
+  jobs' previous scores. A failed fetch keeps the previous `jobs.json`.
 - `store.py`'s docstring documents the shapes. `feedback.json` also holds `checked` (days marked done in the Calendar
   tab). The dashboard uses it; the pipeline ignores it.
 - Old day files can carry fields that features no longer write, such as `awards` and `tldr`. Readers ignore unknown

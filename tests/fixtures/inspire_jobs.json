@@ -1,0 +1,452 @@
+{
+ "hits": {
+  "total": 8,
+  "hits": [
+   {
+    "id": "3237226",
+    "metadata": {
+     "acquisition_source": {
+      "datetime": "2026-12-03T19:21:20.777867"
+     },
+     "self": {
+      "$ref": "https://inspirehep.net/api/jobs/3237226"
+     },
+     "urls": [
+      {
+       "value": "https://oeawnr.onlyfy.jobs/job/yawpu8ur"
+      }
+     ],
+     "ranks": [
+      "PHD"
+     ],
+     "status": "open",
+     "$schema": "https://inspirehep.net/api/schemas/records/jobs.json",
+     "regions": [
+      "Europe"
+     ],
+     "position": "PhD student in semiconductor devices and sensor technology",
+     "description": "<div>A PhD position is open within the <strong>IGZOnic</strong> project in the Detector Development group at the Marietta Blau Institute for Particle Physics (MBI) of the Austrian Academy of Sciences (ÖAW).</div><div>The project investigates amorphous oxide semiconductors based on indium gallium zinc oxide (IGZO) and indium gallium oxide (IGO) for electronics and sensor applications. The research is conducted in collaboration with the Institute of Solid State Electronics at TU Wien and the industry partner Global TCAD Solutions. The doctoral research at MBI focuses on the design and electrical",
+     "_collections": [
+      "Jobs"
+     ],
+     "institutions": [
+      {
+       "value": "Marietta Blau Inst., Vienna",
+       "record": {
+        "$ref": "https://inspirehep.net/api/institutions/3097489"
+       }
+      }
+     ],
+     "deadline_date": "2027-01-15",
+     "control_number": 3237226,
+     "arxiv_categories": [
+      "physics.ins-det"
+     ],
+     "external_job_identifier": "MBI145DOC226",
+     "contact_details": [
+      {
+       "name": "Contact, A."
+      }
+     ]
+    }
+   },
+   {
+    "id": "3237207",
+    "metadata": {
+     "acquisition_source": {
+      "datetime": "2026-12-03T15:46:45.962297"
+     },
+     "self": {
+      "$ref": "https://inspirehep.net/api/jobs/3237207"
+     },
+     "urls": [
+      {
+       "value": "https://bnl.wd1.myworkdayjobs.com/en-US/Externa/job/Upton-NY/Postdoctoral-Research-Associate--HET-QIS-_JR102834-1"
+      }
+     ],
+     "ranks": [
+      "POSTDOC"
+     ],
+     "status": "open",
+     "$schema": "https://inspirehep.net/api/schemas/records/jobs.json",
+     "regions": [
+      "North America"
+     ],
+     "position": "Postdoctoral Research Associate (HET/QIS)",
+     "description": "<div>The High Energy Theory Group (HET) has active programs in many areas of theoretical particle physics. There are strong efforts in neutrino physics, Beyond Standard Model phenomenology, precision calculations for the LHC, and intensity frontier &amp; lattice gauge theory. This position will be related to research of “Quantum Information Signatures at Colliders” one of eight recently awarded Department of Energy “Quantum Outposts on the Energy &amp; Intensity Frontiers” projects.</div><div><br></div><div>The successful applicant’s research will focus on developing theoretical frameworks, in",
+     "_collections": [
+      "Jobs"
+     ],
+     "institutions": [
+      {
+       "value": "Brookhaven Natl. Lab.",
+       "record": {
+        "$ref": "https://inspirehep.net/api/institutions/1268258"
+       }
+      }
+     ],
+     "deadline_date": "2027-01-15",
+     "control_number": 3237207,
+     "arxiv_categories": [
+      "hep-th",
+      "hep-ph",
+      "physics"
+     ],
+     "external_job_identifier": "JR102834",
+     "contact_details": [
+      {
+       "name": "Contact, A."
+      }
+     ]
+    }
+   },
+   {
+    "id": "3237129",
+    "metadata": {
+     "acquisition_source": {
+      "datetime": "2026-12-03T12:35:40.259908"
+     },
+     "reference_letters": {
+      "urls": [
+       {
+        "value": "http://www.jobs.uct.ac.za"
+       }
+      ]
+     },
+     "accelerator_experiments": [
+      {
+       "record": {
+        "$ref": "https://inspirehep.net/api/experiments/1108541"
+       },
+       "name": "CERN-LHC-ATLAS"
+      }
+     ],
+     "self": {
+      "$ref": "https://inspirehep.net/api/jobs/3237129"
+     },
+     "urls": [
+      {
+       "value": "http://www.jobs.uct.ac.za"
+      }
+     ],
+     "ranks": [
+      "JUNIOR",
+      "SENIOR"
+     ],
+     "status": "open",
+     "$schema": "https://inspirehep.net/api/schemas/records/jobs.json",
+     "regions": [
+      "Africa"
+     ],
+     "position": "Lecturer / Senior Lecturer in High Energy Physics",
+     "description": "<div>The Department of Physics is an established academic department with distinctive research strengths in physics, including High Energy Physics, in the Faculty of Science at the University of Cape Town and seeks to fill a permanent academic (teaching plus research) position at the rank of Lecturer or Senior Lecturer.</div><div><br></div><div>We seek to strengthen our present and future experimental research activities within the ATLAS collaboration at CERN, through the UCT-CERN Research Centre. UCT is committed to the detector upgrade projects for the ATLAS collaboration, with a current res",
+     "_collections": [
+      "Jobs"
+     ],
+     "institutions": [
+      {
+       "value": "U. Cape Town (main)",
+       "record": {
+        "$ref": "https://inspirehep.net/api/institutions/1766241"
+       }
+      }
+     ],
+     "deadline_date": "2027-01-10",
+     "control_number": 3237129,
+     "arxiv_categories": [
+      "hep-ex",
+      "hep-ph"
+     ],
+     "external_job_identifier": "ID1673",
+     "contact_details": [
+      {
+       "name": "Contact, A."
+      }
+     ]
+    }
+   },
+   {
+    "id": "3237127",
+    "metadata": {
+     "acquisition_source": {
+      "datetime": "2026-12-03T09:51:46.278884"
+     },
+     "self": {
+      "$ref": "https://inspirehep.net/api/jobs/3237127"
+     },
+     "ranks": [
+      "POSTDOC"
+     ],
+     "status": "open",
+     "$schema": "https://inspirehep.net/api/schemas/records/jobs.json",
+     "regions": [
+      "Asia"
+     ],
+     "position": "Postdoctoral position on Collider Physics & Dark Matter",
+     "description": "<div>The Center for Particle Physics, Astrophysics, and Cosmology at Nanjing Normal University in Nanjing, China, invites applications for one postdoctoral research position in the areas of Collider Physics, and Dark Matter. The current faculty members include Ariel Arza, Peter Athron, Minyan Jiang, Lingfeng Li, Ning Liu, Chih-Ting Lu, Lei Wu, Yongcheng Wu.</div><div><br></div><div>The initial appointment is for two years, with a possible renewal for a third year. NNU-PP offers a competitive salary commensurate with qualifications and subsidized housing options through the university (274,000 ",
+     "_collections": [
+      "Jobs"
+     ],
+     "institutions": [
+      {
+       "value": "Nanjing Normal U., Sch. Phys. Sci. Technol.",
+       "record": {
+        "$ref": "https://inspirehep.net/api/institutions/1279063"
+       }
+      }
+     ],
+     "deadline_date": "2027-01-24",
+     "control_number": 3237127,
+     "arxiv_categories": [
+      "hep-ph"
+     ],
+     "contact_details": [
+      {
+       "name": "Contact, A."
+      }
+     ]
+    }
+   },
+   {
+    "id": "3236641",
+    "metadata": {
+     "acquisition_source": {
+      "datetime": "2026-12-02T17:34:31.614257"
+     },
+     "reference_letters": {
+      "urls": [
+       {
+        "value": "https://academicjobsonline.org/ajo/jobs/33508"
+       }
+      ]
+     },
+     "self": {
+      "$ref": "https://inspirehep.net/api/jobs/3236641"
+     },
+     "urls": [
+      {
+       "value": "https://academicjobsonline.org/ajo/jobs/33508"
+      }
+     ],
+     "ranks": [
+      "POSTDOC"
+     ],
+     "status": "open",
+     "$schema": "https://inspirehep.net/api/schemas/records/jobs.json",
+     "regions": [
+      "Europe"
+     ],
+     "position": "Postdoctoral Positions in Theoretical Particle Physics and Particle Cosmology",
+     "description": "<div>The Theoretical High-Energy Particle Physics Group at the Physics Department of the Technical University Munich (TUM) plans to make several appointments (salary scale TvL E13) at the postdoctoral level. The appointments are usually for two years starting in the Fall of 2027. They may be extended subject to funding. We seek candidates with a strong track record in the following areas (associated with the research group leaders as given):</div><div><br></div><div>- Early Universe, quantum field theory (B. Garbrecht)</div><div><br></div><div>- Dark matter and neutrino phenomenology (A. Ibarr",
+     "_collections": [
+      "Jobs"
+     ],
+     "institutions": [
+      {
+       "value": "Tech. U., Munich (main)",
+       "record": {
+        "$ref": "https://inspirehep.net/api/institutions/939599"
+       }
+      }
+     ],
+     "deadline_date": "2027-01-07",
+     "control_number": 3236641,
+     "arxiv_categories": [
+      "hep-ph",
+      "hep-th",
+      "astro-ph",
+      "gr-qc"
+     ],
+     "external_job_identifier": "AJO - 33508",
+     "contact_details": [
+      {
+       "name": "Contact, A."
+      }
+     ]
+    }
+   },
+   {
+    "id": "3236623",
+    "metadata": {
+     "acquisition_source": {
+      "datetime": "2026-12-02T13:01:09.772319"
+     },
+     "accelerator_experiments": [
+      {
+       "record": {
+        "$ref": "https://inspirehep.net/api/experiments/1108541"
+       },
+       "name": "CERN-LHC-ATLAS"
+      },
+      {
+       "record": {
+        "$ref": "https://inspirehep.net/api/experiments/1110601"
+       },
+       "name": "VIRGO"
+      },
+      {
+       "record": {
+        "$ref": "https://inspirehep.net/api/experiments/1339486"
+       },
+       "name": "CTA"
+      },
+      {
+       "record": {
+        "$ref": "https://inspirehep.net/api/experiments/1339488"
+       },
+       "name": "ET"
+      },
+      {
+       "record": {
+        "$ref": "https://inspirehep.net/api/experiments/1340261"
+       },
+       "name": "HYPER-KAMIOKANDE"
+      },
+      {
+       "record": {
+        "$ref": "https://inspirehep.net/api/experiments/1108261"
+       },
+       "name": "LSST"
+      }
+     ],
+     "self": {
+      "$ref": "https://inspirehep.net/api/jobs/3236623"
+     },
+     "urls": [
+      {
+       "value": "https://www.ifae.es/careers/jobs/2026/12/head-of-technical-infrastructure-laboratory-technical-coordinator/"
+      }
+     ],
+     "ranks": [
+      "STAFF",
+      "SENIOR"
+     ],
+     "status": "open",
+     "$schema": "https://inspirehep.net/api/schemas/records/jobs.json",
+     "regions": [
+      "Europe"
+     ],
+     "position": "Head of Technical Infrastructure Laboratory  (Technical Coordinator)",
+     "description": "<div><strong>About IFAE</strong></div><div>The Institut de Física d’Altes Energies (IFAE) is a leading research centre in particle physics, astroparticle physics, cosmology and gravitational-wave science, located on the campus of the Universitat Autònoma de Barcelona (UAB), Spain. IFAE participates in major international scientific collaborations, including ATLAS, CTAO, Hyper-Kamiokande, LSST, LIGO/Virgo, and the Einstein Telescope, and develops advanced instrumentation through its state-of-the-art laboratories and technical facilities. The Institute also pursues research activities in medical",
+     "_collections": [
+      "Jobs"
+     ],
+     "institutions": [
+      {
+       "value": "Barcelona, IFAE",
+       "record": {
+        "$ref": "https://inspirehep.net/api/institutions/907904"
+       }
+      }
+     ],
+     "deadline_date": "2027-02-28",
+     "control_number": 3236623,
+     "arxiv_categories": [
+      "hep-ex"
+     ],
+     "external_job_identifier": "IFAE2026/49_TD-Head",
+     "contact_details": [
+      {
+       "name": "Contact, A."
+      }
+     ]
+    }
+   },
+   {
+    "id": "3235759",
+    "metadata": {
+     "acquisition_source": {
+      "datetime": "2026-12-01T14:11:28.786570"
+     },
+     "self": {
+      "$ref": "https://inspirehep.net/api/jobs/3235759"
+     },
+     "ranks": [
+      "JUNIOR"
+     ],
+     "status": "open",
+     "$schema": "https://inspirehep.net/api/schemas/records/jobs.json",
+     "regions": [
+      "Europe"
+     ],
+     "position": "Associate Professor (Maître de Conférences) in Subatomic Physics",
+     "description": "<div><strong>Permanent faculty positions </strong>(<em>Maître/Maîtresse de conférences</em>, MCF, approximately equivalent to Assistant Professor)<strong> in Section 29 (Subatomic Physics)</strong> are expected to open at Université Paris-Saclay (IJCLab) during the 2027 recruitment campaign, subject to final institutional approval.</div><div>Interested candidates who have not yet obtained the required French national academic qualification (<em>qualification aux fonctions de maître de conférences</em>) are strongly encouraged to apply for it <strong>no later than Friday, December 11, 2026, at ",
+     "_collections": [
+      "Jobs"
+     ],
+     "institutions": [
+      {
+       "value": "U. Paris-Saclay",
+       "record": {
+        "$ref": "https://inspirehep.net/api/institutions/1404231"
+       }
+      }
+     ],
+     "deadline_date": "2026-12-11",
+     "control_number": 3235759,
+     "arxiv_categories": [
+      "hep-ph",
+      "hep-th",
+      "hep-lat",
+      "hep-ex",
+      "nucl-th"
+     ],
+     "contact_details": [
+      {
+       "name": "Contact, A."
+      }
+     ]
+    }
+   },
+   {
+    "id": "3235267",
+    "metadata": {
+     "acquisition_source": {
+      "datetime": "2026-12-01T05:56:58.816410"
+     },
+     "self": {
+      "$ref": "https://inspirehep.net/api/jobs/3235267"
+     },
+     "urls": [
+      {
+       "value": "https://itmp.msu.ru/en/mscgeometry/"
+      }
+     ],
+     "ranks": [
+      "MASTER"
+     ],
+     "status": "open",
+     "$schema": "https://inspirehep.net/api/schemas/records/jobs.json",
+     "regions": [
+      "Europe"
+     ],
+     "position": "Master’s degree program - Geometry and Quantum Fields",
+     "description": "<div><a href=\"https://itmp.msu.ru/en/\">The Institute for Theoretical and Mathematical Physics (ITMP)</a> of the <a href=\"https://math.msu.ru/\">M.V. Lomonosov Moscow State University (MSU)</a> invites applications for the Master’s degree program “Geometry and Quantum Fields”. Starting date: September, 2027.</div><div><br></div><div>Lomonosov Moscow State University (MSU) is the highest-ranked university in Russia, with a consistent position within the global top 150 of the world university ranking. Considered one of the most prestigious and international universities in Russia, it welcomes more",
+     "_collections": [
+      "Jobs"
+     ],
+     "institutions": [
+      {
+       "value": "Lomonosov Moscow State U.",
+       "record": {
+        "$ref": "https://inspirehep.net/api/institutions/914910"
+       }
+      }
+     ],
+     "deadline_date": "2027-03-01",
+     "control_number": 3235267,
+     "arxiv_categories": [
+      "math-ph",
+      "hep-th",
+      "math"
+     ],
+     "contact_details": [
+      {
+       "name": "Contact, A."
+      }
+     ]
+    }
+   }
+  ]
+ }
+}
