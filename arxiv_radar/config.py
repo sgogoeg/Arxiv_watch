@@ -14,6 +14,9 @@ class Topic(BaseModel):
     seed_ids: list[str] = Field(default_factory=list)
     keywords: list[str] = Field(default_factory=list)
     negative_keywords: list[str] = Field(default_factory=list)
+    # A broad overview of everything you read rather than one subject: every paper saved in any folder or
+    # marked "I care" is a positive for it, next to its own seed papers (which can reach outside the folders).
+    aggregate: bool = False
     # Set by the pipeline for a Library folder marked as a classifier category: the folder's papers are
     # this topic's positives. Never stored in settings.json or config.yaml.
     folder: str | None = None

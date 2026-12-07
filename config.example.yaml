@@ -9,6 +9,8 @@ categories:
 # seed_ids: 3–20 arXiv IDs of papers that are exactly what you want. They train the classifier
 #           and anchor the similarity ranking before you have saved anything.
 # keywords / negative_keywords: small score nudges (whole-word, case-insensitive).
+# aggregate: true makes it an overview of all your interests: every paper saved in any Library folder or marked
+#           "I care" trains it, next to its seed_ids. Use seeds from fields no folder covers to widen it.
 topics:
   - name: Example topic
     description: One or two sentences describing what you want to read about.

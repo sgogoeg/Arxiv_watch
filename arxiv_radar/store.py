@@ -10,7 +10,7 @@ Files the dashboard edits (through GitHub commits):
   authors.json    {"authors": [{"name", "openalex_id", "added"}]}
   my_papers.json  {"papers": [{"query", "label", "added"}]}
   settings.json   {"categories": [...], "topics": [{name, description, seed_ids, keywords,
-                   negative_keywords}],   (each overrides config.yaml when set)
+                   negative_keywords, aggregate}],   (each overrides config.yaml when set)
                    "jobs": {"categories": [...], "regions": [...], "ranks": [...]}}
                   ("jobs": Jobs tab filters, empty list = any; absent = no Jobs feed)
   jobs_feedback.json {"starred": {job_id: job snapshot}, "dismissed": {job_id: date}}

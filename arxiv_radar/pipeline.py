@@ -60,7 +60,8 @@ def topic_refs(cfg: Config, seeds: dict, saved, cache: EmbeddingCache, embedder)
                 items.append((sid, paper_text(seeds[sid])))
                 ids.append(sid)
         for paper, folder_topic, folder in saved:
-            linked = (folder_topic == t.name or (not folder_topic and t.name in paper.get("topics", []))
+            linked = (t.aggregate or folder_topic == t.name
+                      or (not folder_topic and t.name in paper.get("topics", []))
                       or (t.folder is not None and folder == t.folder))
             if linked and paper["id"] not in ids:
                 items.append((paper["id"], paper_text(paper)))
@@ -337,6 +338,12 @@ def retrain(cfg: Config) -> None:
     log.info("classifier status per topic: %s", dict(zip(cfg.topic_names, sources)))
 
 
+def topic_def(t: Topic) -> dict:
+    """A topic as the Settings editor writes it (app.js compares the two as JSON to drop no-op edits): no `folder`,
+    and `aggregate` only when it is set."""
+    return t.model_dump(exclude={"folder"} if t.aggregate else {"folder", "aggregate"})
+
+
 def build_site(cfg: Config, site_src: str = "site", out: str = "_site") -> Path:
     out_p = Path(out)
     if out_p.exists():
@@ -358,8 +365,8 @@ def build_site(cfg: Config, site_src: str = "site", out: str = "_site") -> Path:
         "categories": cfg.categories,
         "topics": effective_config(cfg, Store(cfg.data_dir)).topic_names,
         # The topic editor works on the user's own topics; folder categories are edited in the Library.
-        "topic_defs": [t.model_dump(exclude={"folder"}) for t in Store(cfg.data_dir).topics(cfg.topics)],
-        "config_topic_defs": [t.model_dump(exclude={"folder"}) for t in cfg.topics],
+        "topic_defs": [topic_def(t) for t in Store(cfg.data_dir).topics(cfg.topics)],
+        "config_topic_defs": [topic_def(t) for t in cfg.topics],
         "threshold": cfg.score_threshold,
         "min_positives": cfg.classifier.min_positives_per_topic,
     }, indent=1))

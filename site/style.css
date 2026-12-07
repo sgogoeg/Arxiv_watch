@@ -352,6 +352,8 @@ details.topic-ed > summary { cursor: pointer; font-weight: 600; color: var(--ink
 details.topic-ed[open] { display: flex; flex-direction: column; gap: 8px; padding-bottom: 10px; }
 details.topic-ed[open] > summary { margin-bottom: 2px; }
 details.topic-ed label { display: flex; flex-direction: column; gap: 3px; font-size: 12px; color: var(--dim); }
+details.topic-ed label.t-agg-row { flex-direction: row; align-items: center; gap: 6px; }
+details.topic-ed label.t-agg-row input { width: auto; margin: 0; }
 
 /* ------------------------------------------------------------ calendar */
 .btn.check-day.on { background: var(--good-tint); border-color: var(--good); color: var(--good); }
@@ -457,4 +459,73 @@ button.cal-cell:hover { border-color: var(--ink); }
 @media (max-width: 640px) {
   .card.job { grid-template-columns: 52px minmax(0, 1fr); padding-left: 0; }
   .dial { align-self: start; }
+}
+
+/* ------------------------------------------------------------ interests: the radar scope
+ * Direction = folder (sector), distance from the centre = 1 - overview score. Lit blips are inside the threshold
+ * ring (--signal, as everywhere). One beam sweep when a day is first opened; nothing else moves. */
+.interests { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 20px; align-items: start; margin-bottom: 6px; }
+.scope { position: relative; max-width: 460px; width: 100%; justify-self: center; }
+.scope-svg { display: block; width: 100%; height: auto; overflow: visible; }
+.sc-disc { fill: var(--face); stroke: var(--rule); stroke-width: 1.5; }
+.sc-ring { fill: none; stroke: var(--rule); stroke-width: 1; }
+.sc-spoke { stroke: var(--rule); stroke-width: 1; }
+.sc-wedge { fill: transparent; cursor: pointer; }
+.sc-wedge:hover { fill: var(--hover); }
+.sc-wedge.on { fill: var(--track); }
+.sc-thr { fill: none; stroke: var(--ink); stroke-width: 1.5; stroke-dasharray: 5 5; opacity: .55; }
+.sc-thr-label { font-size: 11px; fill: var(--dim); font-variant-numeric: tabular-nums; paint-order: stroke; stroke: var(--face); stroke-width: 4px; }
+.sc-centre { fill: var(--ink); }
+.sc-label {
+  font-size: 13px; font-weight: 600; font-stretch: 90%; fill: var(--dim); cursor: pointer;
+  paint-order: stroke; stroke: var(--face); stroke-width: 5px; stroke-linejoin: round;
+}
+.sc-label:hover, .sc-label.on { fill: var(--ink); }
+.blip { fill: var(--dim); opacity: .4; cursor: pointer; transform-box: fill-box; transform-origin: center; }
+.blip.lit { fill: var(--signal); opacity: 1; stroke: var(--face); stroke-width: 1.5; }
+.blip.dim { opacity: .12; }
+.blip.lit.dim { opacity: .3; }
+.blip:hover { stroke: var(--ink); stroke-width: 2; opacity: 1; }
+.beam { display: none; }
+.scope.sweep .beam {
+  display: block; position: absolute; inset: 3%; border-radius: 50%; pointer-events: none;
+  background: conic-gradient(from 0deg, transparent 0deg 290deg, color-mix(in srgb, var(--signal) 32%, transparent) 360deg);
+  animation: beam 1.4s linear forwards;
+}
+.scope.sweep .blip { animation: blip .45s ease-out both; }
+@keyframes beam { from { transform: rotate(0turn); opacity: 1; } 90% { opacity: 1; } to { transform: rotate(1turn); opacity: 0; } }
+@keyframes blip { from { opacity: 0; transform: scale(2.2); } }
+
+.ir-side { display: flex; flex-direction: column; gap: 12px; min-width: 0; padding-top: 6px; }
+.ir-lede { margin: 0; font-size: 21px; line-height: 1.3; font-stretch: 92%; font-weight: 450; max-width: 30ch; text-wrap: pretty; }
+.ir-lede b { font-weight: 700; font-variant-numeric: tabular-nums; color: var(--signal-ink); }
+.sector-list { display: flex; flex-direction: column; background: var(--face); border: 1px solid var(--rule); border-radius: 6px; overflow: hidden; }
+.sector-row {
+  display: flex; justify-content: space-between; gap: 10px; align-items: baseline; padding: 8px 12px; border: 0;
+  border-top: 1px solid var(--rule); background: none; color: var(--ink); text-align: left; cursor: pointer;
+}
+.sector-row:first-child { border-top: 0; }
+.sector-row:hover { background: var(--hover); }
+.sector-row.on { box-shadow: inset 3px 0 0 var(--signal); background: var(--hover); font-weight: 600; }
+.sector-row .name { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.sector-row .n { font-variant-numeric: tabular-nums; color: var(--dim); }
+.ir-key, .ir-note { margin: 0; }
+details.anchors { margin: 0; padding: 10px 14px; }
+details.anchors > summary { cursor: pointer; font-weight: 600; }
+details.anchors[open] > summary { margin-bottom: 6px; }
+details.anchors p { margin: 0 0 8px; }
+.anchor-list { margin: 0 0 10px; padding-left: 18px; font-size: 13px; }
+.anchor-list li { margin-bottom: 4px; }
+.anchor-list a { color: var(--ink); }
+.card.ping { animation: ping 1.2s ease-out; }
+@keyframes ping { from { box-shadow: inset 4px 0 0 var(--signal); background: var(--signal-tint); } }
+@media (max-width: 760px) {
+  .interests { grid-template-columns: minmax(0, 1fr); gap: 14px; }
+  .scope { max-width: 400px; }
+  .ir-lede { font-size: 19px; max-width: none; }
+}
+@media (pointer: coarse) { .sector-row { min-height: 44px; align-items: center; } }
+@media (prefers-reduced-motion: reduce) {
+  .scope.sweep .beam { display: none; }
+  .scope.sweep .blip, .card.ping { animation: none; }
 }

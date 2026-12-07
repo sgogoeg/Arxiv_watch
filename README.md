@@ -16,6 +16,7 @@ LaTeX in titles and abstracts is rendered with KaTeX.
 | --- | --- |
 | **Daily** | Today's papers ranked by score, each with a gauge showing its score against your threshold, why it matched, and the abstract. Papers that reached a topic's threshold (or have a followed author) come first; the rest are folded under *N papers below your threshold*. Filter by topic, text, and under **Filters** by category, minimum score, followed authors. Delete (with undo), mark *I care*, or save to a folder. Mark the day as checked when you're done. |
 | (Daily, top) | A one-line summary: how many papers were selected, and a bar of them by category. Open it for a pie chart, followed-author, saved, I care and deleted counts, and frequent terms. |
+| **Interests** | Your overview topic (*General interest*) as a radar scope. Each folder marked as a classifier category is a sector, and papers that fit none of them get their own sector at the top. The nearer the centre, the better the match; papers inside the dashed ring reached your threshold. Below the scope, those papers are listed by sector, starting with the ones outside your folders. Tap a sector to filter, or a dot to jump to its paper. *What General interest learns from* lists its example papers, with a link to edit them. |
 | **Calendar** | A month view of announcement days: which ones you've checked, which you haven't, and how many papers each had that reached your threshold (or have a followed author). Tap a day to open it in Daily. |
 | **Jobs** | Open INSPIRE-HEP job postings in your fields and regions (Settings → Jobs), refreshed every run. Filter by rank (PhD by default), region and text; sort by deadline, match to your topics, or newest. Postings that appeared since your last visit are marked *New*, deadlines within two weeks are highlighted. Star jobs to keep them (they stay listed after the posting closes) or dismiss them. |
 | **Stats** | Analytics for a day. *General*: everything fetched (categories, title terms, active authors, authors per paper, similarity to your topics). *Personalized*: what passed your filters (per-topic counts, score distribution, pass rate by category, top papers). |
@@ -37,6 +38,7 @@ RSS (today's IDs) → arXiv API (metadata, ≥3 s between requests)
   says which topics are still in this mode.
 * **Training data.** Positives are seed papers and saved papers. A saved paper counts for its folder's
   topic if the folder is linked to one, otherwise for the topics it was tagged with when you saved it.
+  An Overview topic takes every saved and *I care* paper.
   Negatives are deleted papers plus a random sample of papers that were never shortlisted.
 * **Classifier categories.** Tick *Classifier category* on a Library folder to make it a topic of its own, named
   after the folder. From the next run every paper gets a score for it, the shortlist includes papers close to it,
@@ -70,14 +72,20 @@ The workflow's push trigger and Pages deployment assume your default branch is `
 ### Topics
 
 Add, edit, rename or delete topics under **Settings → Topics**: a name, a description, example arXiv IDs (3+ so it can
-be trained) and keywords. They are stored in `data/settings.json` and override `topics` in `config.yaml` from the next run.
+be trained) and keywords.
+
+Specific subjects are easiest to keep as Library folders marked *Classifier category*, because they grow as you save
+papers. A topic marked **Overview** (`aggregate: true` in `config.yaml`) is the counterpart: a broad view of everything
+you read. Every paper you save in any folder or mark *I care* trains it, together with its own example papers, so give
+it examples from fields none of your folders cover yet to widen what it catches. This repo's `config.yaml` has one such
+topic, *General interest*. They are stored in `data/settings.json` and override `topics` in `config.yaml` from the next run.
 Folders linked to a renamed topic follow the new name.
 
 Daily's **Combined** ranking orders papers by the chance they match at least one topic (noisy-OR of the topic scores).
 With one topic it equals that topic's score, and papers that fit several topics rank higher. The **Category** filter
 narrows Daily to one arXiv category (primary or cross-list) or a whole archive (`astro-ph.*`).
 
-On a phone, Daily, Calendar and Library sit in a bar at the bottom of the screen; Stats, Authors and My papers are
+On a phone, Daily, Interests, Calendar and Library sit in a bar at the bottom of the screen; Stats, Authors and My papers are
 under **More**.
 
 ### Changing categories

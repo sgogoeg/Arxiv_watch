@@ -172,6 +172,7 @@ def test_category_folders_become_topics(cfg, sample_day, tmp_path):
     conf = json.loads((pipeline.build_site(cfg, site_src="site", out=str(tmp_path / "_site")) / "config.json").read_text())
     assert [t["name"] for t in conf["topic_defs"]] == ["Reinforcement learning", "LLM evaluation"]
     assert "folder" not in conf["topic_defs"][0] and "Judges" in conf["topics"]
+    assert "aggregate" not in conf["topic_defs"][0]  # the editor omits it unless ticked
 
 
 def test_backfill_index_adds_selected_to_old_days(cfg):
