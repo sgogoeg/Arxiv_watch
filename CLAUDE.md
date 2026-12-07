@@ -116,6 +116,11 @@ Check memory and step time before raising any of these.
   no threshold tick, `--signal` only within 7 days). Job scores are within-day ranks, so the "Strong match" text is
   shown only for the top 10% and no threshold applies. "New" compares `first_seen` with the previous visit, which
   is stored per browser in localStorage (`jobs-visit`). Starred jobs keep a snapshot in `jobs_feedback.json`.
+- Interests tab (`renderInterests` / `interestModel` / `scopeSvg`): the overview topic (`aggregate`) drawn as a radar
+  scope. Sectors are the classifier-category folders plus `OUTSIDE` (papers below threshold for every folder) at
+  12 o'clock. The radius is a rank, not the raw score: the threshold ring sits at half the radius, with ranked papers
+  inside and outside it, because SetFit scores bunch near 0 and 1. Days written before an overview topic existed use
+  `combinedScore`. The beam sweep plays once per day per page load (`S.sweptDay`) and is off with reduced motion.
 - Below 640px the tab nav becomes a bottom bar; `.tab-more` tabs move into the `#more-menu` sheet.
 
 ### Workflows

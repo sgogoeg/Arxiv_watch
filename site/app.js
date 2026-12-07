@@ -31,7 +31,7 @@ const S = {
   base: {}, view: {}, matches: { authors: {} }, citations: { papers: {} },
   jobs: { jobs: [] }, jobFilters: { rank: "PHD", region: "", sort: "deadline", q: "", showDismissed: false },
   pending: [], filters: { topic: "all", cat: "", min: null, q: "", showDeleted: false, followedOnly: false },
-  calMonth: null, folder: null, openAuthor: null, openCite: null, statsDay: null, statsTab: "general",
+  sector: "all", calMonth: null, folder: null, openAuthor: null, openCite: null, statsDay: null, statsTab: "general",
 };
 
 // ------------------------------------------------------------------ utils
@@ -920,6 +920,166 @@ function renderLibrary(v) {
   bindCards(v);
 }
 
+// ------------------------------------------------------------------ interests (the overview topic as a radar scope)
+// Sectors are the Library's classifier categories plus "Outside your folders" at 12 o'clock. Distance from the
+// centre is the paper's rank by overview score: the dashed ring at half the radius is the threshold, papers that
+// reached it spread inside by rank, the rest outside (classifier scores bunch up near 0 and 1, so raw scores would
+// pile everything on the centre and the rim). Old days scored before an overview topic existed use the combined score.
+const OUTSIDE = "__outside__";  // sector key for papers that fit no folder (kept out of HTML-unsafe characters)
+const sectorName = (s) => (s === OUTSIDE ? "Outside your folders" : s);
+function idFraction(id) {  // stable position of a paper inside its sector
+  let h = 2166136261;
+  for (const c of String(id)) { h ^= c.charCodeAt(0); h = Math.imul(h, 16777619); }
+  return ((h >>> 0) % 1000) / 1000;
+}
+
+function interestModel(d) {
+  const thr = S.index.threshold ?? 0.5;
+  const dayTopics = d.topics || [];
+  const overview = currentTopics().find((t) => t.aggregate && dayTopics.includes(t.name))?.name
+    || dayTopics.find((t) => currentTopics().some((x) => x.aggregate && x.name === t)) || null;
+  const lib = S.view["library.json"];
+  const folders = Object.keys(lib.folders).filter((n) => lib.folders[n].classify && dayTopics.includes(n) && n !== overview);
+  const deleted = S.view["feedback.json"].deleted;
+  const score = (p) => (overview ? p.scores?.[overview] ?? 0 : combinedScore(p));
+  const papers = d.papers.filter((p) => !deleted[p.id]).map((p) => {
+    let best = null, bestS = thr;
+    folders.forEach((f) => { const s = p.scores?.[f] ?? 0; if (s >= bestS) { best = f; bestS = s; } });
+    return { p, s: score(p), sector: best || OUTSIDE };
+  });
+  // radius as a fraction of the scope: inside the ring 0.1–0.5 by rank, outside 0.5–0.97
+  const place = (xs, lo, hi) => xs.sort((a, b) => b.s - a.s).forEach((x, k) => { x.r = lo + ((hi - lo) * (k + 0.5)) / xs.length; });
+  place(papers.filter((x) => x.s >= thr), 0.1, 0.5);
+  place(papers.filter((x) => x.s < thr), 0.5, 0.97);
+  return { thr, overview, sectors: [OUTSIDE, ...folders], papers };
+}
+
+function scopeSvg(m, active, sweep) {
+  const C = 200, R = 188, n = m.sectors.length, span = 360 / n;
+  const pt = (r, deg) => { const a = (deg * Math.PI) / 180; return [C + r * Math.sin(a), C - r * Math.cos(a)]; };
+  const xy = (r, deg) => pt(r, deg).map((v) => v.toFixed(1)).join(",");
+  const wedge = (i, r = R) => {
+    if (n === 1) return `M${C},${C - r} A${r},${r} 0 1 1 ${C - 0.01},${C - r} Z`;
+    return `M${C},${C} L${xy(r, i * span)} A${r},${r} 0 ${span > 180 ? 1 : 0} 1 ${xy(r, (i + 1) * span)} Z`;
+  };
+  const rings = [0.25, 0.5, 0.75].map((f) => `<circle cx="${C}" cy="${C}" r="${(R * f).toFixed(1)}" class="sc-ring"/>`).join("");
+  const spokes = n > 1 ? m.sectors.map((_, i) => `<line x1="${C}" y1="${C}" x2="${pt(R, i * span)[0].toFixed(1)}" y2="${pt(R, i * span)[1].toFixed(1)}" class="sc-spoke"/>`).join("") : "";
+  const hits = m.sectors.map((s, i) => `<path d="${wedge(i)}" class="sc-wedge ${active === s ? "on" : ""}" data-sector="${esc(s)}"><title>${esc(sectorName(s))}</title></path>`).join("");
+  const thrR = 0.5 * R;
+  const blips = m.papers.map(({ p, s, sector, r: rf }) => {
+    const i = m.sectors.indexOf(sector);
+    const deg = (i + 0.1 + 0.8 * idFraction(p.id)) * span;
+    const r = rf * R;
+    const [x, y] = pt(r, deg);
+    const lit = s >= m.thr;
+    const dim = active !== "all" && active !== sector;
+    const delay = sweep ? ` style="animation-delay:${((deg / 360) * 1.4).toFixed(2)}s"` : "";
+    return `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${lit ? 5 : 3.5}" class="blip ${lit ? "lit" : ""} ${dim ? "dim" : ""}" data-id="${esc(p.id)}" data-sector="${esc(sector)}"${delay}><title>${esc(p.title)} (${scoreText(s)})</title></circle>`;
+  }).join("");
+  const labels = m.sectors.map((s, i) => {
+    const [x, y] = pt(R - 18, (i + 0.5) * span);
+    const name = sectorName(s);
+    const short = name.length > 20 ? name.slice(0, 19) + "…" : name;
+    return `<text x="${x.toFixed(1)}" y="${(y + 4).toFixed(1)}" text-anchor="middle" class="sc-label ${active === s ? "on" : ""}" data-sector="${esc(s)}">${esc(short)}</text>`;
+  }).join("");
+  const [tx, ty] = pt(thrR, 180);
+  return `<svg class="scope-svg" viewBox="0 0 400 400" role="img" aria-label="Today's papers placed by folder (direction) and closeness to your interests (distance from the centre)">
+    <circle cx="${C}" cy="${C}" r="${R}" class="sc-disc"/>${hits}${rings}${spokes}
+    <circle cx="${C}" cy="${C}" r="${thrR.toFixed(1)}" class="sc-thr"/>
+    <text x="${tx.toFixed(1)}" y="${(ty + 14).toFixed(1)}" text-anchor="middle" class="sc-thr-label">threshold ${scoreText(m.thr)}</text>
+    <circle cx="${C}" cy="${C}" r="2.5" class="sc-centre"/>
+    ${blips}${labels}</svg>`;
+}
+
+async function renderInterests(v) {
+  if (!S.index.days.length) {
+    v.innerHTML = `<div class="empty">No days yet. The daily GitHub Action writes the first one after its next run.</div>`;
+    return;
+  }
+  S.day = S.day || S.index.days[0].date;
+  const [d, seeds] = await Promise.all([loadDay(S.day), S.seeds ? S.seeds : getJSON("data/seeds.json", {})]);
+  S.seeds = seeds;
+  if (!d) { v.innerHTML = `<div class="empty">Could not load ${esc(S.day)}.</div>`; return; }
+  const m = interestModel(d);
+  if (S.sector !== "all" && !m.sectors.includes(S.sector)) S.sector = "all";
+  S.sector = S.sector || "all";
+  const sweep = S.sweptDay !== S.day;
+  S.sweptDay = S.day;
+  const inRing = m.papers.filter((x) => x.s >= m.thr).sort((a, b) => b.s - a.s);
+  const bySector = Object.fromEntries(m.sectors.map((s) => [s, inRing.filter((x) => x.sector === s)]));
+  const outsideN = bySector[OUTSIDE].length;
+  const idx = S.index.days.findIndex((x) => x.date === S.day);
+  const defs = currentTopics();
+  const ti = defs.findIndex((t) => t.aggregate);
+  const ov = ti >= 0 ? defs[ti] : null;
+  const lib = S.view["library.json"], fb = S.view["feedback.json"];
+  const savedN = new Set(Object.values(lib.folders).flatMap((f) => f.papers)).size;
+  const caredN = Object.keys(fb.cared).length;
+  const notes = [];
+  if (!m.overview) notes.push(ov ? `This day was scored before ${esc(ov.name)} existed, so distance shows the combined score.` : "You have no overview topic yet, so distance shows the combined score. Tick “Overview” on a topic in Settings.");
+  else if ((d.score_source || {})[m.overview] !== "model") notes.push(`${esc(m.overview)} is still ranked by similarity within the day; it trains once it has ${S.cfg.min_positives || 3} examples.`);
+  if (m.sectors.length === 1) notes.push("Mark Library folders as classifier categories to split the scope into sectors.");
+  const readout = `<p class="ir-lede"><b>${inRing.length}</b> paper${inRing.length === 1 ? "" : "s"} reached ${m.overview ? esc(m.overview) : "your threshold"} on ${esc(fmtDay(S.day, true))}${m.sectors.length > 1 ? `, and <b>${outsideN}</b> of them fit none of your folders` : ""}.</p>`;
+  const rows = [["all", "All sectors", inRing.length], ...m.sectors.map((s) => [s, sectorName(s), bySector[s].length])];
+  const sectorList = `<div class="sector-list" role="group" aria-label="Sector">${rows.map(([s, name, n]) =>
+    `<button type="button" class="sector-row ${S.sector === s ? "on" : ""}" data-sector="${esc(s)}" aria-pressed="${S.sector === s}"><span class="name">${esc(name)}</span><span class="n">${n}</span></button>`).join("")}</div>`;
+  const shown = S.sector === "all" ? m.sectors : [S.sector];
+  cardPapers = Object.fromEntries(d.papers.map((p) => [p.id, p]));
+  const groups = shown.map((s) => {
+    const ps = bySector[s];
+    const empty = s === OUTSIDE ? "Nothing outside your folders reached the ring on this day." : `Nothing in ${esc(s)} reached the ring on this day.`;
+    return `<h2 class="group-h" id="sector-${esc(s === OUTSIDE ? "outside" : s)}">${esc(sectorName(s))}<span class="n">${ps.length}</span></h2>
+      <div class="cards">${ps.map((x) => card(x.p, { topic: m.overview || "all" })).join("") || `<div class="empty">${empty}</div>`}</div>`;
+  }).join("");
+  const seedIds = ov?.seed_ids || [];
+  const anchors = ov ? `<details class="anchors panel" ${ls.get("anchors-open", false) ? "open" : ""}>
+      <summary>What ${esc(ov.name)} learns from</summary>
+      <p class="muted small">Every paper you've saved (${savedN}) or marked I care (${caredN}), plus ${seedIds.length} example paper${seedIds.length === 1 ? "" : "s"}. Add examples from fields none of your folders cover to widen what it catches.</p>
+      <ul class="anchor-list">${seedIds.map((id) => `<li><a class="tex" href="https://arxiv.org/abs/${esc(id)}" target="_blank" rel="noopener">${esc(seeds[id]?.title || id)}</a>${seeds[id] ? ` <span class="muted small">${esc(seeds[id].primary_category || "")}</span>` : ` <span class="muted small">details after the next run</span>`}</li>`).join("")}</ul>
+      <button type="button" class="btn small" id="edit-anchors">Edit example papers</button>
+    </details>` : "";
+  v.innerHTML = `
+    <div class="toolbar day-bar">
+      <button class="btn small" id="i-prev" ${idx >= S.index.days.length - 1 ? "disabled" : ""} aria-label="Previous day">←</button>
+      <select id="i-day" aria-label="Day">${S.index.days.map((x) => `<option value="${esc(x.date)}" ${x.date === S.day ? "selected" : ""}>${esc(x.date)}${isChecked(x.date) ? " ✓" : ""}</option>`).join("")}</select>
+      <button class="btn small" id="i-next" ${idx <= 0 ? "disabled" : ""} aria-label="Next day">→</button>
+    </div>
+    <div class="interests">
+      <div class="scope ${sweep ? "sweep" : ""}">${scopeSvg(m, S.sector, sweep)}<span class="beam" aria-hidden="true"></span></div>
+      <div class="ir-side">
+        ${readout}
+        ${sectorList}
+        <p class="muted small ir-key">The nearer the centre, the better a paper matches${m.overview ? ` ${esc(m.overview)}` : ""}. Papers inside the dashed ring reached your threshold; tap one to find it below.</p>
+        ${notes.map((n) => `<p class="pending-note ir-note">${n}</p>`).join("")}
+        ${anchors}
+      </div>
+    </div>
+    ${groups}`;
+  const go = (day) => { S.day = day; render(); };
+  $("#i-day").onchange = (e) => go(e.target.value);
+  $("#i-prev").onclick = () => go(S.index.days[idx + 1].date);
+  $("#i-next").onclick = () => go(S.index.days[idx - 1].date);
+  const pick = (s) => { S.sector = S.sector === s && s !== "all" ? "all" : s; render(); };
+  v.querySelectorAll(".sector-row, .sc-wedge, .sc-label").forEach((el) => { el.addEventListener("click", () => pick(el.dataset.sector)); });
+  v.querySelectorAll(".blip").forEach((el) => {
+    el.addEventListener("click", async (ev) => {
+      ev.stopPropagation();
+      const id = el.dataset.id;
+      if (S.sector !== "all" && S.sector !== el.dataset.sector) { S.sector = el.dataset.sector; await render(); }
+      const target = [...v.querySelectorAll(".card")].find((c) => c.dataset.id === id);
+      if (!target) { toast("Below the threshold: open it in Daily under “below your threshold”"); return; }
+      target.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "center" });
+      target.classList.remove("ping"); void target.offsetWidth; target.classList.add("ping");
+      target.focus({ preventScroll: true });
+    });
+  });
+  const anc = v.querySelector("details.anchors");
+  if (anc) anc.ontoggle = () => ls.set("anchors-open", anc.open);
+  const edit = $("#edit-anchors");
+  if (edit) edit.onclick = () => { openSettings(); S.openTopic = ti; renderTopicEditor(); v.ownerDocument.querySelector(`.topic-ed[data-i="${ti}"]`)?.scrollIntoView({ block: "start" }); };
+  bindCards(v);
+}
+
 // ------------------------------------------------------------------ stats
 const fmt = (n) => Number(n).toLocaleString();
 const pct = (a, b) => (b ? `${Math.round((100 * a) / b)}%` : "–");
@@ -1307,7 +1467,7 @@ function addJobCategory() {
 }
 
 // ------------------------------------------------------------------ routing + settings
-const VIEWS = { daily: renderDaily, jobs: renderJobs, calendar: renderCalendar, stats: renderStats, authors: renderAuthors, "my-papers": renderMyPapers, library: renderLibrary };
+const VIEWS = { daily: renderDaily, interests: renderInterests, jobs: renderJobs, calendar: renderCalendar, stats: renderStats, authors: renderAuthors, "my-papers": renderMyPapers, library: renderLibrary };
 
 async function render() {
   const tab = (location.hash || "#daily").slice(1);
