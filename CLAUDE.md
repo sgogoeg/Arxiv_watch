@@ -55,6 +55,9 @@ Training signals, all read through `Store`:
   `pipeline.effective_config` appends it as a `Topic` with `folder` set (or tags an existing topic of that name), and
   the folder's papers are its positives in `topic_refs` and `build_training_set`. `build_site`'s `topic_defs` leaves
   them out, so the Settings topic editor never writes them to `settings.json`.
+- **Overview topics:** a topic with `aggregate: true` (config.yaml's *General interest*) takes every positive above,
+  from any folder or "I care", in both `topic_refs` and `build_training_set`. Its seeds deliberately reach into fields
+  outside the folder categories. The Settings topic editor writes the flag only when it is ticked.
 - **Negatives:** deleted papers, plus each recent day's `background` sample (never-shortlisted papers). The current
   day's background is excluded.
 

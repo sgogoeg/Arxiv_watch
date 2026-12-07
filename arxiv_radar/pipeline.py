@@ -60,7 +60,8 @@ def topic_refs(cfg: Config, seeds: dict, saved, cache: EmbeddingCache, embedder)
                 items.append((sid, paper_text(seeds[sid])))
                 ids.append(sid)
         for paper, folder_topic, folder in saved:
-            linked = (folder_topic == t.name or (not folder_topic and t.name in paper.get("topics", []))
+            linked = (t.aggregate or folder_topic == t.name
+                      or (not folder_topic and t.name in paper.get("topics", []))
                       or (t.folder is not None and folder == t.folder))
             if linked and paper["id"] not in ids:
                 items.append((paper["id"], paper_text(paper)))

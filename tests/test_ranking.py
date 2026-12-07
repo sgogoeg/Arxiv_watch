@@ -68,6 +68,30 @@ def test_category_folder_papers_are_positives():
     assert by == {"p1": {"A", "Misc"}, "p2": {"Misc"}}
 
 
+def test_aggregate_topic_takes_every_positive():
+    topics = [Topic(name="All", aggregate=True, seed_ids=["s1"]), Topic(name="A"), Topic(name="DM", folder="dm")]
+    seeds = {"s1": {"id": "s1", "title": "seed", "abstract": "x"}}
+    saved = [
+        ({"id": "p1", "title": "t1", "abstract": "a", "topics": ["A"]}, None, "inbox"),
+        ({"id": "p2", "title": "t2", "abstract": "a", "topics": []}, None, "dm"),
+        ({"id": "p3", "title": "t3", "abstract": "a", "topics": []}, None, None),  # "I care", untagged
+    ]
+    by = {e.key: e.labels for e in build_training_set(topics, seeds, saved, {"d1": {"title": "x"}}, [], 0)}
+    assert by == {"s1": {"All"}, "p1": {"A", "All"}, "p2": {"DM", "All"}, "p3": {"All"}, "d1": set()}
+
+
+def test_aggregate_topic_refs_include_every_positive(tmp_path):
+    from arxiv_radar.pipeline import topic_refs
+    from arxiv_radar.config import Config
+
+    cfg = Config(categories=["hep-ph"], topics=[Topic(name="All", aggregate=True), Topic(name="A")])
+    saved = [({"id": "p1", "title": "t1", "abstract": "a", "topics": []}, None, "misc"),
+             ({"id": "p2", "title": "t2", "abstract": "a", "topics": ["A"]}, None, None)]
+    cache = EmbeddingCache(tmp_path / "e.npz", "hashing")
+    refs = {r.name: r.ids for r in topic_refs(cfg, {}, saved, cache, HashingEmbedder())}
+    assert refs == {"All": ["topic:All", "p1", "p2"], "A": ["topic:A", "p2"]}
+
+
 def test_classify_falls_back_without_labels(cfg):
     fb = np.array([[0.2, 0.8]], dtype=np.float32)
     scores, sources = classify(cfg, cfg.topics, [], ["text"], fb, "/nonexistent")

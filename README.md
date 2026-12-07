@@ -37,6 +37,7 @@ RSS (today's IDs) → arXiv API (metadata, ≥3 s between requests)
   says which topics are still in this mode.
 * **Training data.** Positives are seed papers and saved papers. A saved paper counts for its folder's
   topic if the folder is linked to one, otherwise for the topics it was tagged with when you saved it.
+  An Overview topic takes every saved and *I care* paper.
   Negatives are deleted papers plus a random sample of papers that were never shortlisted.
 * **Classifier categories.** Tick *Classifier category* on a Library folder to make it a topic of its own, named
   after the folder. From the next run every paper gets a score for it, the shortlist includes papers close to it,
@@ -70,7 +71,13 @@ The workflow's push trigger and Pages deployment assume your default branch is `
 ### Topics
 
 Add, edit, rename or delete topics under **Settings → Topics**: a name, a description, example arXiv IDs (3+ so it can
-be trained) and keywords. They are stored in `data/settings.json` and override `topics` in `config.yaml` from the next run.
+be trained) and keywords.
+
+Specific subjects are easiest to keep as Library folders marked *Classifier category*, because they grow as you save
+papers. A topic marked **Overview** (`aggregate: true` in `config.yaml`) is the counterpart: a broad view of everything
+you read. Every paper you save in any folder or mark *I care* trains it, together with its own example papers, so give
+it examples from fields none of your folders cover yet to widen what it catches. This repo's `config.yaml` has one such
+topic, *General interest*. They are stored in `data/settings.json` and override `topics` in `config.yaml` from the next run.
 Folders linked to a renamed topic follow the new name.
 
 Daily's **Combined** ranking orders papers by the chance they match at least one topic (noisy-OR of the topic scores).

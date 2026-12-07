@@ -637,6 +637,7 @@ async function renderDaily(v) {
   const all = d.papers;
   const counts = { all: all.filter((p) => !deleted[p.id]).length };
   const dayTopics = d.topics || S.index.topics || [];
+  const overviewTopics = new Set(currentTopics().filter((t) => t.aggregate).map((t) => t.name));
   if (f.topic !== "all" && !dayTopics.includes(f.topic)) f.topic = "all";
   // category filter: every category on the day's papers (primary and cross-lists), plus whole archives
   const catCount = {};
@@ -687,7 +688,7 @@ async function renderDaily(v) {
     <div class="chip-row">
       <div class="chips" role="group" aria-label="Ranking">
         <button class="chip ${f.topic === "all" ? "on" : ""}" data-topic="all" aria-pressed="${f.topic === "all"}" title="Papers that match any of your topics, ranked by how well they match">Combined<span class="n">${counts.all}</span></button>
-        ${dayTopics.map((t) => `<button class="chip ${f.topic === t ? "on" : ""}" data-topic="${esc(t)}" aria-pressed="${f.topic === t}">${esc(t)}<span class="n">${counts[t]}</span></button>`).join("")}
+        ${dayTopics.map((t) => `<button class="chip ${f.topic === t ? "on" : ""}" data-topic="${esc(t)}" aria-pressed="${f.topic === t}"${overviewTopics.has(t) ? ` title="Overview of all your interests: trained on every paper you saved or marked I care, plus its example papers"` : ""}>${esc(t)}<span class="n">${counts[t]}</span></button>`).join("")}
       </div>
       <button class="btn small filters-btn" id="filters-btn" aria-expanded="${filtersOpen}" aria-controls="filters">Filters${active ? ` <span class="badge">${active}</span>` : ""}</button>
     </div>
@@ -1370,9 +1371,10 @@ function normalizeArxivId(raw) {
 function topicForm(t, i) {
   const isNew = i === -1;
   return `<details class="topic-ed" ${isNew || S.openTopic === i ? "open" : ""} data-i="${i}">
-    <summary>${isNew ? "New topic" : `${esc(t.name)} <span class="muted small">· ${t.seed_ids.length} example${t.seed_ids.length === 1 ? "" : "s"}</span>`}</summary>
+    <summary>${isNew ? "New topic" : `${esc(t.name)} <span class="muted small">· ${t.aggregate ? "overview · " : ""}${t.seed_ids.length} example${t.seed_ids.length === 1 ? "" : "s"}</span>`}</summary>
     <label>Name <input class="t-name" value="${esc(t.name)}" placeholder="e.g. Dark matter models"></label>
     <label>Description <textarea class="t-desc" rows="2" placeholder="One or two sentences on what you want to read">${esc(t.description)}</textarea></label>
+    <label class="check t-agg-row" title="Every paper you save in any folder or mark I care trains this topic, next to its example papers"><input type="checkbox" class="t-agg" ${t.aggregate ? "checked" : ""}> Overview of all my interests (every saved and I care paper trains it)</label>
     <label>Example papers (arXiv IDs, one per line) <textarea class="t-seeds" rows="3" placeholder="2305.02357&#10;2403.09816">${esc(t.seed_ids.join("\n"))}</textarea></label>
     <label>Keywords (comma-separated) <input class="t-kw" value="${esc(t.keywords.join(", "))}" placeholder="domain walls, phase transition"></label>
     <label>Exclude keywords <input class="t-nkw" value="${esc(t.negative_keywords.join(", "))}"></label>
@@ -1414,6 +1416,7 @@ function renderTopicEditor() {
         name, description: el.querySelector(".t-desc").value.trim(), seed_ids: [...new Set(ids)],
         keywords: splitList(el.querySelector(".t-kw").value), negative_keywords: splitList(el.querySelector(".t-nkw").value),
       };
+      if (el.querySelector(".t-agg").checked) topic.aggregate = true;
       const next = i === -1 ? [...topics, topic] : topics.map((t, k) => (k === i ? topic : t));
       const renames = i >= 0 && topics[i].name !== name ? { [topics[i].name]: name } : {};
       S.topicDraft = false;

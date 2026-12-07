@@ -4,7 +4,8 @@ Training data
   positives: topic seed papers, and papers saved into folders. A saved paper is a positive
              for its folder's topic if the folder has one, otherwise for the topics it was
              tagged with when it was saved. A folder marked as a classifier category is a
-             topic of its own, and its papers are positives for it as well.
+             topic of its own, and its papers are positives for it as well. An aggregate topic
+             (`aggregate: true`) takes every saved and "I care" paper as a positive.
   negatives: deleted papers, plus a random sample of papers that were never shortlisted.
 
 A topic with fewer than `min_positives_per_topic` positives is not trained; it keeps
@@ -44,6 +45,7 @@ def build_training_set(topics, seeds: dict[str, dict], saved, deleted: dict[str,
     for t in topics:
         if getattr(t, "folder", None):
             by_folder.setdefault(t.folder, set()).add(t.name)
+    aggregate = {t.name for t in topics if getattr(t, "aggregate", False)}  # every positive counts for these
     ex: dict[str, Example] = {}
 
     def add(key: str, paper: dict, labels: set[str]):
@@ -64,7 +66,7 @@ def build_training_set(topics, seeds: dict[str, dict], saved, deleted: dict[str,
             labels = {folder_topic}
         else:
             labels = {x for x in paper.get("topics", []) if x in names}
-        labels |= by_folder.get(folder, set())
+        labels |= by_folder.get(folder, set()) | aggregate
         if labels:
             add(paper["id"], paper, labels)
     for pid, paper in deleted.items():
