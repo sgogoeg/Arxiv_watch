@@ -11,6 +11,8 @@ README.md has the user-facing description of every feature.
 
 ## Commands
 
+Python 3.11+ (CI uses 3.11).
+
 ```bash
 python -m venv .venv && . .venv/bin/activate
 pip install -e '.[dev]'                       # enough for the fast tests
@@ -35,8 +37,8 @@ There is no linter configured.
 ## Architecture
 
 ### Pipeline (`pipeline.run`)
-1. **Fetch.** It reads the RSS feed of each of the user's categories. Metadata comes from the arXiv API in batches of 100. Every arXiv request goes
-   through one `ArxivClient` with a shared 3 s `RateLimiter`; keep it that way.
+1. **Fetch.** It reads the RSS feed of each of the user's categories. Metadata comes from the arXiv API in batches of
+   100. Every arXiv request goes through one `ArxivClient` with a shared 3 s `RateLimiter`; keep it that way.
 2. `fetch.filter_by_categories` narrows the listing to the user's categories and recomputes `announce_type`.
 3. Followed authors are matched by normalized name (`authors.name_key` / `same_person`).
 4. **Embed and pre-filter.** SPECTER2 embeddings, then `prefilter.score`: similarity to each topic's description,
@@ -62,7 +64,8 @@ Training signals, all read through `Store`:
   day's background is excluded.
 
 The model is cached in `.cache/model` and retrained only when `classify.training_hash` changes. The hash covers the
-sampled background negatives, so in practice it retrains on most days.
+sampled background negatives, so in practice it retrains on most days. On Actions, `.cache` and the Hugging Face cache
+are restored from a cache keyed on `config.yaml`'s hash (falling back to any older `radar-` entry).
 
 SetFit trains on the CPU of a 4-CPU / 16 GB runner, so the `classifier` defaults are tuned to fit it:
 - `batch_size: 8` and `max_seq_length: 256`. Batch 16 at 512 tokens runs out of memory, and the runner dies without
@@ -77,6 +80,8 @@ Check memory and step time before raising any of these.
 - **Dashboard-owned** (edited in the browser, committed on Sync): `feedback.json`, `library.json`, `authors.json`,
   `my_papers.json`, `settings.json`, `jobs_feedback.json`.
 - **Pipeline-owned:** `days/*`, `index.json`, `author_matches.json`, `citations.json`, `seeds.json`, `jobs.json`.
+  `seeds.json` caches arXiv metadata for topic `seed_ids` (`ensure_seeds`); a newly added seed has no title on the
+  dashboard until the next `run` fetches it.
 - **Jobs** (`jobs.py`): every run (and `refresh`) fetches all open postings from INSPIRE's `/api/jobs` (a few
   hundred) and filters them locally by `settings.json` `jobs` (fields, regions, ranks; absent = feature off). INSPIRE
   fields are coarse (`astro-ph`), so `field_match` matches on the archive. Jobs are scored with prefilter similarity
@@ -98,6 +103,9 @@ Check memory and step time before raising any of these.
   - `DEFAULTS` in both `store.py` and `app.js`
   - `OP_FILE`, `applyOp` and the `summarizeOps` labels
   - `push()`, only if repeated edits should collapse or cancel
+- `push()` drops a `topics_set` that equals the base by comparing JSON strings, so the topic editor's objects and
+  `pipeline.topic_def` (what `build_site` writes as `topic_defs`) must have the same keys in the same order. Optional
+  flags such as `aggregate` are present only when set, on both sides.
 - Day files keep the topic names that were current when they were written. The dashboard reads topics from
   `d.topics` / `p.scores`, not from `index.json`, so old days still render after a rename.
 - Some logic is mirrored between Python and JS: BibTeX (`bibtex.py` / `toBibtex`), combined score
@@ -127,9 +135,9 @@ Check memory and step time before raising any of these.
 `.github/workflows/daily.yml` has two modes:
 - `run`: scheduled, or `workflow_dispatch`.
 - `refresh`: on pushes to `main` that touch `site/**`, `arxiv_radar/**`, `config.yaml`, or the dashboard-owned data
-  files. It backfills authors, fills `selected` on `index.json` days written before that field existed, rechecks
-  INSPIRE, refreshes citations and redeploys,
-  without fetching papers.
+  files. Without fetching papers, it backfills authors, fills `selected` on `index.json` days written before that
+  field existed, rechecks INSPIRE, refreshes citations and jobs, and redeploys. It installs only the base package
+  (no ML extra), so ML imports on the refresh path must be lazy and survive `ImportError` (see `jobs.rank_jobs`).
 
 The bot's own data commits use `GITHUB_TOKEN`, so they don't retrigger the workflow. `test.yml` runs pytest and
 `node --check`.
