@@ -29,7 +29,7 @@ const OP_FILE = {
 const S = {
   cfg: {}, index: { days: [], topics: [] }, dayCache: {}, day: null,
   base: {}, view: {}, matches: { authors: {} }, citations: { papers: {} },
-  jobs: { jobs: [] }, jobFilters: { rank: "PHD", region: "", sort: "deadline", q: "", starredOnly: false, showDismissed: false },
+  jobs: { jobs: [] }, jobFilters: { rank: "PHD", region: "", sort: "deadline", q: "", showDismissed: false },
   pending: [], filters: { topic: "all", cat: "", min: null, q: "", showDeleted: false, followedOnly: false },
   calMonth: null, folder: null, openAuthor: null, openCite: null, statsDay: null, statsTab: "general",
 };
@@ -1096,45 +1096,62 @@ function daysLeft(d) {
   return Math.round((Date.parse(d) - Date.parse(today())) / 86400000);
 }
 
-function jobCard(j, isNew) {
+const DIAL_DAYS = 60;   // a full ring = this many days left to apply
+const RANK_MAIN = ["PHD", "MASTER", "POSTDOC"];  // chips; rarer ranks live in Filters
+
+// Deadline dial: the ring drains as the deadline nears; amber only in the last week.
+function deadlineDial(j) {
+  if (j.closed) return `<div class="dial closed" title="Posting closed on INSPIRE"><span class="dial-n">closed</span></div>`;
+  const left = daysLeft(j.deadline_date);
+  if (left == null) return `<div class="dial none" title="No deadline given"><span class="gauge" aria-hidden="true"></span><span class="dial-n small">open</span></div>`;
+  const urgent = left <= 7;
+  const v = Math.min(Math.max(left, 0) / DIAL_DAYS, 1);
+  const label = left < 0 ? "passed" : left === 0 ? "today" : left === 1 ? "day" : "days";
+  return `<div class="dial ${urgent ? "urgent" : ""}" title="Deadline ${esc(j.deadline_date)}">
+    <span class="gauge" style="--v:${v.toFixed(3)}" aria-hidden="true"></span>
+    <span class="dial-n"><span class="sr-only">Deadline in </span>${left > 0 ? left : ""}<small>${label}</small></span></div>`;
+}
+
+function jobCard(j, opts) {
   const fb = S.view["jobs_feedback.json"];
   const starred = !!fb.starred[j.id], dismissed = !!fb.dismissed[j.id];
-  const thr = S.index.threshold ?? 0.5;
-  const v = j.score;
-  const gauge = v == null ? "<div></div>" : `<div class="gauge-cell ${v >= thr ? "hit" : ""}" title="${esc(j.best_topic || "Topic")}: ${v.toFixed(2)} (rank among open jobs)">
-      <span class="gauge ${v >= thr ? "hit" : ""}" style="--v:${Math.min(Math.max(v, 0), 1).toFixed(3)};--t:${thr}" aria-hidden="true"></span>
-      <span class="gauge-n"><span class="sr-only">Score </span>${scoreText(v)}</span></div>`;
-  const left = daysLeft(j.deadline_date);
-  const deadline = j.deadline_date ? `<span class="deadline ${left != null && left <= 14 ? "soon" : ""}" title="Application deadline">Deadline ${esc(j.deadline_date)}${left != null ? ` · ${left < 0 ? "passed" : left === 0 ? "today" : `${left} day${left === 1 ? "" : "s"} left`}` : ""}</span>` : "";
-  const kw = Object.entries(j.why?.keywords || {}).map(([t, k]) => `Keywords (${esc(t)}): ${k.map(esc).join(", ")}`);
-  return `<article class="card job ${dismissed ? "deleted" : ""} ${v == null ? "no-gauge" : ""}" data-job="${esc(j.id)}" tabindex="-1">
-    ${gauge}
+  const wanted = jobSettings()?.categories || [];
+  const cats = j.arxiv_categories || [];
+  const mine = wanted.length ? cats.filter((c) => wanted.some((w) => c === w || w.split(".")[0] === c || c.split(".")[0] === w)) : cats;
+  const rest = cats.length - mine.length;
+  const fields = mine.length || rest ? `<span class="job-fields">${mine.map(esc).join(", ")}${rest ? ` <span class="more">+${rest}</span>` : ""}</span>` : "";
+  const place = [(j.institutions || []).join("; "), (j.regions || []).join(", ")].filter(Boolean).map(esc).join(" · ");
+  const match = opts.strong ? `<span class="job-match" title="Among the closest 10% of open jobs to this topic">Strong match: ${esc(j.best_topic)}</span>` : "";
+  const apply = (j.apply_urls || [])[0];
+  return `<article class="card job ${dismissed ? "deleted" : ""}" data-job="${esc(j.id)}" tabindex="-1">
+    ${deadlineDial(j)}
     <div class="body">
-      <h3><a href="${esc(j.url)}" target="_blank" rel="noopener" title="Open on INSPIRE">${esc(j.position || "(untitled position)")}</a></h3>
-      <div class="authors">${(j.institutions || []).map(esc).join("; ")}</div>
+      <h3>${opts.isNew ? `<span class="tag new">New</span> ` : ""}<a href="${esc(j.url)}" target="_blank" rel="noopener" title="Open on INSPIRE">${esc(j.position || "Untitled position")}</a></h3>
+      ${place ? `<div class="authors">${place}</div>` : ""}
       <div class="meta">
-        ${isNew ? `<span class="tag new">New</span>` : ""}
-        ${(j.ranks || []).map((r) => `<span class="tag">${esc(RANK_LABEL[r] || r)}</span>`).join("")}
-        ${(j.regions || []).map((r) => `<span class="tag">${esc(r)}</span>`).join("")}
-        ${(j.arxiv_categories || []).map((c) => `<span class="tag">${esc(c)}</span>`).join("")}
-        ${starred ? `<span class="tag cared">★ Starred</span>` : ""}
-        ${deadline}
+        ${(j.ranks || []).map((r) => `<span class="rank">${esc(RANK_LABEL[r] || r)}</span>`).join("")}
+        ${fields}
+        ${match}
+        ${j.deadline_date ? `<span class="muted" title="${esc(j.deadline_date)}">Apply by ${esc(fmtDay(j.deadline_date, true))}</span>` : ""}
       </div>
-      ${kw.length ? `<div class="why">${kw.join("; ")}</div>` : ""}
       ${j.description ? `<details class="abs"><summary>Description</summary><p class="job-desc">${esc(j.description)}</p>
         ${(j.contact || []).length ? `<p class="muted small">Contact: ${j.contact.map(esc).join(", ")}</p>` : ""}</details>` : ""}
       <div class="actions">
-        <button class="act ${starred ? "on" : ""}" data-jact="${starred ? "unstar" : "star"}" aria-pressed="${starred}"><span class="glyph" aria-hidden="true">${starred ? "★" : "☆"}</span>Star</button>
+        <button class="act ${starred ? "on" : ""}" data-jact="${starred ? "unstar" : "star"}" aria-pressed="${starred}"><span class="glyph" aria-hidden="true">${starred ? "★" : "☆"}</span>${starred ? "Starred" : "Star"}</button>
         ${dismissed ? `<button class="act" data-jact="undismiss"><span class="glyph" aria-hidden="true">↺</span>Restore</button>`
           : `<button class="act danger" data-jact="dismiss"><span class="glyph" aria-hidden="true">✕</span>Dismiss</button>`}
         <span class="act-links">
-          ${(j.apply_urls || []).slice(0, 1).map((u) => `<a class="act link" href="${esc(u)}" target="_blank" rel="noopener">Apply</a>`).join("")}
+          ${apply ? `<a class="act link primary-link" href="${esc(apply)}" target="_blank" rel="noopener">Apply</a>` : ""}
           <a class="act link" href="${esc(j.url)}" target="_blank" rel="noopener">INSPIRE</a>
         </span>
       </div>
     </div>
   </article>`;
 }
+
+// "7 Dec", with the year when it isn't this year (long = for deadlines).
+const fmtDay = (d, long) => new Date(d + "T00:00:00Z").toLocaleDateString(undefined,
+  { day: "numeric", month: "short", timeZone: "UTC", ...(long && d.slice(0, 4) !== today().slice(0, 4) ? { year: "numeric" } : {}) });
 
 function renderJobs(v) {
   if (S.jobsPrevVisit == null) {  // remember the previous visit for this session, then record this one
@@ -1150,28 +1167,32 @@ function renderJobs(v) {
   // Starred postings that INSPIRE closed stay visible from their snapshot.
   const all = [...live, ...Object.values(fb.starred).filter((j) => !liveIds.has(j.id)).map((j) => ({ ...j, closed: true }))];
   if (!all.length) {
-    v.innerHTML = `<div class="empty">${set ? "No open INSPIRE jobs match your Jobs settings yet. The list updates on the next daily run (or after you Sync settings)."
-      : "The Jobs feed is not set up. Choose fields and regions in Settings → Jobs, then Sync."}
-      <p><button class="btn small" id="jobs-setup">Open Jobs settings</button></p></div>`;
+    v.innerHTML = `<div class="empty">${set ? "No open INSPIRE jobs match your filters yet. The list updates on the next daily run, or after you Sync new filters."
+      : "Choose the fields and regions to follow, then Sync. Jobs appear after the next run."}
+      <p><button class="btn small" id="jobs-setup">${set ? "Edit job filters" : "Set up job filters"}</button></p></div>`;
     $("#jobs-setup").onclick = () => { openSettings(); $("#jobs-set")?.scrollIntoView(); };
     return;
   }
   const seen = jobsLastVisit();
   const isNew = (j) => !j.closed && !!seen && (j.first_seen || "") > seen;
-  const ranks = JOB_RANKS.filter((r) => all.some((j) => (j.ranks || []).includes(r)));
-  if (f.rank && !ranks.includes(f.rank)) f.rank = "";
+  // Strong match: top 10% of live jobs by score (scores are ranks within the day).
+  const scored = live.map((j) => j.score).filter((x) => x != null).sort((a, b) => b - a);
+  const cut = scored.length ? scored[Math.max(0, Math.ceil(scored.length * 0.1) - 1)] : Infinity;
+  const present = JOB_RANKS.filter((r) => all.some((j) => (j.ranks || []).includes(r)));
+  const rare = present.filter((r) => !RANK_MAIN.includes(r));
+  if (f.rank && f.rank !== "starred" && !present.includes(f.rank)) f.rank = "";
   const regions = JOB_REGIONS.filter((r) => all.some((j) => (j.regions || []).includes(r)));
   if (f.region && !regions.includes(f.region)) f.region = "";
   const q = f.q.toLowerCase();
   const base = all.filter((j) => {
     if (!f.showDismissed && fb.dismissed[j.id]) return false;
-    if (f.starredOnly && !fb.starred[j.id]) return false;
     if (f.region && !(j.regions || []).includes(f.region)) return false;
     if (q && !`${j.position} ${(j.institutions || []).join(" ")} ${j.description || ""}`.toLowerCase().includes(q)) return false;
     return true;
   });
-  const rankCount = (r) => base.filter((j) => !r || (j.ranks || []).includes(r)).length;
-  const list = base.filter((j) => !f.rank || (j.ranks || []).includes(f.rank));
+  const inRank = (j, r) => (r === "starred" ? !!fb.starred[j.id] : !r || (j.ranks || []).includes(r));
+  const count = (r) => base.filter((j) => inRank(j, r)).length;
+  const list = base.filter((j) => inRank(j, f.rank));
   const dl = (j) => j.deadline_date || "9999";
   const sorters = {
     deadline: (a, b) => dl(a).localeCompare(dl(b)) || (b.score ?? 0) - (a.score ?? 0),
@@ -1179,34 +1200,58 @@ function renderJobs(v) {
     newest: (a, b) => (b.first_seen || "").localeCompare(a.first_seen || "") || (b.created || "").localeCompare(a.created || ""),
   };
   list.sort(sorters[f.sort] || sorters.deadline);
-  const nNew = list.filter(isNew).length;
   S.jobCards = Object.fromEntries(all.map((j) => [j.id, j]));
+  const row = (j) => jobCard(j, { isNew: isNew(j), strong: !j.closed && j.score != null && j.score >= cut });
+  let body;
+  if (f.sort === "deadline" && list.length) {
+    const groups = [["Closing this week", (d) => d != null && d <= 7], ["Closing this month", (d) => d != null && d <= 31], ["Later", (d) => d != null], ["No deadline", () => true]];
+    const buckets = groups.map(() => []);
+    list.forEach((j) => { const d = j.closed ? null : daysLeft(j.deadline_date); buckets[groups.findIndex(([, t]) => t(d))].push(j); });
+    body = groups.map(([name], i) => buckets[i].length ? `<h2 class="group-h">${name} <span class="n">${buckets[i].length}</span></h2><div class="cards">${buckets[i].map(row).join("")}</div>` : "").join("");
+  } else {
+    body = `<div class="cards">${list.map(row).join("") || `<div class="empty">No jobs match these filters.</div>`}</div>`;
+  }
+  const nNew = list.filter(isNew).length;
+  const what = f.rank === "starred" ? "starred" : f.rank ? `${RANK_LABEL[f.rank] || f.rank}` : "";
+  const filtersOpen = ls.get("jobs-filters-open", false);
+  const active = [f.region, rare.includes(f.rank), f.showDismissed].filter(Boolean).length;
+  const chip = (r, label) => `<button class="chip ${f.rank === r ? "on" : ""}" data-rank="${r}" aria-pressed="${f.rank === r}">${label}<span class="n">${count(r)}</span></button>`;
   v.innerHTML = `
     <div class="toolbar">
       <input type="search" class="grow" id="jq" placeholder="Search position, institution, description" aria-label="Search jobs" value="${esc(f.q)}">
       <label class="check">Sort <select id="jsort">
-        <option value="deadline" ${f.sort === "deadline" ? "selected" : ""}>Deadline (soonest)</option>
-        <option value="score" ${f.sort === "score" ? "selected" : ""}>Match to my topics</option>
+        <option value="deadline" ${f.sort === "deadline" ? "selected" : ""}>Deadline</option>
+        <option value="score" ${f.sort === "score" ? "selected" : ""}>Best match</option>
         <option value="newest" ${f.sort === "newest" ? "selected" : ""}>Newest</option></select></label>
     </div>
     <div class="chip-row">
       <div class="chips" role="group" aria-label="Rank">
-        <button class="chip ${!f.rank ? "on" : ""}" data-rank="" aria-pressed="${!f.rank}">All ranks<span class="n">${rankCount("")}</span></button>
-        ${ranks.map((r) => `<button class="chip ${f.rank === r ? "on" : ""}" data-rank="${r}" aria-pressed="${f.rank === r}">${esc(RANK_LABEL[r] || r)}<span class="n">${rankCount(r)}</span></button>`).join("")}
+        ${RANK_MAIN.filter((r) => present.includes(r)).map((r) => chip(r, RANK_LABEL[r])).join("")}
+        ${chip("", "All ranks")}
+        ${chip("starred", "★ Starred")}
       </div>
+      <button class="btn small filters-btn" id="jfilters-btn" aria-expanded="${filtersOpen}" aria-controls="jfilters">Filters${active ? ` <span class="badge">${active}</span>` : ""}</button>
     </div>
-    <div class="toolbar">
+    <div class="filters" id="jfilters" ${filtersOpen ? "" : "hidden"}><div class="toolbar">
       <label class="check">Region <select id="jregion"><option value="">All regions</option>${regions.map((r) => `<option ${f.region === r ? "selected" : ""}>${esc(r)}</option>`).join("")}</select></label>
-      <label class="check"><input type="checkbox" id="jstar" ${f.starredOnly ? "checked" : ""}> Starred only</label>
+      ${rare.length ? `<label class="check">Other ranks <select id="jrare"><option value="">None</option>${rare.map((r) => `<option value="${r}" ${f.rank === r ? "selected" : ""}>${esc(RANK_LABEL[r])} (${count(r)})</option>`).join("")}</select></label>` : ""}
       <label class="check"><input type="checkbox" id="jdis" ${f.showDismissed ? "checked" : ""}> Show dismissed</label>
-    </div>
-    <div class="stat">${list.length} shown${nNew ? `, <b>${nNew} new</b> since your last visit` : ""} · ${live.length} open postings match your settings${set ? ` (${esc((set.categories || []).join(", ") || "all fields")}; ${esc((set.regions || []).join(", ") || "all regions")})` : ""}${S.jobs.generated ? ` · updated ${esc(S.jobs.generated.slice(0, 10))}` : ""}</div>
-    <div class="cards">${list.map((j) => jobCard(j, isNew(j))).join("") || `<div class="empty">No jobs match these filters.</div>`}</div>`;
+    </div></div>
+    <div class="stat job-stat">${list.length} ${what} job${list.length === 1 ? "" : "s"}${nNew ? ` · <b>${nNew} new</b> since ${esc(fmtDay(seen))}` : ""}
+      <button type="button" class="linklike" id="jedit">Edit job filters</button></div>
+    ${body}`;
   $("#jq").oninput = debounce((e) => { f.q = e.target.value; render().then(() => { const el = $("#jq"); el.focus(); el.setSelectionRange(el.value.length, el.value.length); }); }, 250);
   $("#jsort").onchange = (e) => { f.sort = e.target.value; render(); };
   $("#jregion").onchange = (e) => { f.region = e.target.value; render(); };
-  $("#jstar").onchange = (e) => { f.starredOnly = e.target.checked; render(); };
+  if ($("#jrare")) $("#jrare").onchange = (e) => { f.rank = e.target.value; render(); };
   $("#jdis").onchange = (e) => { f.showDismissed = e.target.checked; render(); };
+  $("#jedit").onclick = () => { openSettings(); $("#jobs-set")?.scrollIntoView(); };
+  $("#jfilters-btn").onclick = () => {
+    const open = !ls.get("jobs-filters-open", false);
+    ls.set("jobs-filters-open", open);
+    $("#jfilters").hidden = !open;
+    $("#jfilters-btn").setAttribute("aria-expanded", open);
+  };
   v.querySelectorAll("[data-rank]").forEach((b) => { b.onclick = () => { f.rank = b.dataset.rank; render(); }; });
   v.querySelectorAll("[data-jact]").forEach((b) => {
     b.onclick = () => {
