@@ -222,6 +222,24 @@
     "Phase Transitions",
     "GW"
    ]
+  },
+  "2612.07970": {
+   "date": "2026-12-07",
+   "title": "Bubble hydrodynamics with a conserved particle number",
+   "abstract": "The hydrodynamics of expanding bubbles in first-order phase transitions typically assumes a plasma in chemical equilibrium. We show that it changes qualitatively when the particle number is conserved during the transition, as in dark sectors with slow number-changing interactions. We construct the stationary fluid profiles for Bose, Fermi and Boltzmann gases whose particles acquire a mass inside the bubble. If these particles dominate the plasma and are sufficiently heavy, $m \\gtrsim 4 T_n$, they cannot enter the bubble. For strong phase transitions, $α> 1/3$, we then find piston-like solutions in which all the plasma is pushed ahead of the wall. This is the hydrodynamic counterpart of the filtering and trapping of dark matter. For weaker phase transitions the bubbles cannot expand steadily in this regime. In chemical equilibrium the flow through the wall persists up to masses that are orders of magnitude larger. We also consider entropy production at the wall and show that the second law of thermodynamics excludes a further range of wall velocities and masses. In contrast, we find that the kinetic energy fraction of the fluid, which sets the gravitational-wave signal, is only weakly sensitive to number conservation, with the strongest effect for bosons.",
+   "topics": [
+    "Phase transitions & GWs",
+    "Phase Transitions"
+   ]
+  },
+  "2612.06394": {
+   "date": "2026-12-07",
+   "title": "Dark Matter Annihilation Bursts from Compact Objects",
+   "abstract": "Dark matter captured by white dwarfs and neutron stars is commonly assumed either to annihilate steadily or to collapse into a black hole. We study the regime in between, in which the dark matter accumulates until it becomes self-gravitating, then collapses and annihilates in a burst before a black hole forms. If the annihilation produces long-lived mediators that decay into photons or neutrinos, the bursts become potentially observable. White dwarfs produce rare, bright bursts with durations and energies that existing transient searches do not cover, motivating broad, model-agnostic searches in the time domain, especially toward the Galactic Center. Neutron stars instead produce frequent, weak bursts that add up to a nearly steady flux, with the same time-average as in capture-annihilation equilibrium. Hence, Galactic Center searches previously interpreted under the equilibrium assumption also probe annihilation cross sections far below the equilibrium threshold.",
+   "topics": [
+    "Phase transitions & GWs",
+    "Dark Matter"
+   ]
   }
  },
  "checked": {
