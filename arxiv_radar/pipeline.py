@@ -10,7 +10,7 @@ from pathlib import Path
 
 import numpy as np
 
-from . import inspire, prefilter, stats
+from . import inspire, jobs, prefilter, stats
 from .authors import AuthorMatcher, backfill, update_matches
 from .citations import update_citations
 from .classify import build_training_set, classify
@@ -280,6 +280,8 @@ def _finish_side_tasks(cfg: Config, store: Store, writer: Store, client, followe
         inspire.recheck_recent(store, writer, cfg.inspire.recheck_days, skip=day)
     if cfg.citations.enabled and not skip_citations:
         refresh_citations(cfg, store, writer, day)
+    if client:
+        jobs.update_jobs(cfg, store, writer)
 
 
 def refresh_citations(cfg: Config, store: Store, writer: Store, day: str | None = None) -> dict:
@@ -305,6 +307,7 @@ def refresh(cfg: Config) -> None:
         inspire.recheck_recent(store, store, cfg.inspire.recheck_days)
     if cfg.citations.enabled:
         refresh_citations(cfg, store, store)
+    jobs.update_jobs(cfg, store, store)
 
 
 def restat(cfg: Config, day: str) -> dict:

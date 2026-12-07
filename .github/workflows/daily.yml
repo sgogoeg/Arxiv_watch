@@ -23,6 +23,7 @@ on:
       - data/settings.json
       - data/library.json
       - data/feedback.json
+      - data/jobs_feedback.json
 
 permissions:
   contents: write

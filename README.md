@@ -17,6 +17,7 @@ LaTeX in titles and abstracts is rendered with KaTeX.
 | **Daily** | Today's papers ranked by score, each with a gauge showing its score against your threshold, why it matched, and the abstract. Papers that reached a topic's threshold (or have a followed author) come first; the rest are folded under *N papers below your threshold*. Filter by topic, text, and under **Filters** by category, minimum score, followed authors. Delete (with undo), mark *I care*, or save to a folder. Mark the day as checked when you're done. |
 | (Daily, top) | A one-line summary: how many papers were selected, and a bar of them by category. Open it for a pie chart, followed-author, saved, I care and deleted counts, and frequent terms. |
 | **Calendar** | A month view of announcement days: which ones you've checked, which you haven't, and how many papers each had that reached your threshold (or have a followed author). Tap a day to open it in Daily. |
+| **Jobs** | Open INSPIRE-HEP job postings in your fields and regions (Settings → Jobs), refreshed every run. Filter by rank (PhD by default), region and text; sort by deadline, match to your topics, or newest. Postings that appeared since your last visit are marked *New*, deadlines within two weeks are highlighted. Star jobs to keep them (they stay listed after the posting closes) or dismiss them. |
 | **Stats** | Analytics for a day. *General*: everything fetched (categories, title terms, active authors, authors per paper, similarity to your topics). *Personalized*: what passed your filters (per-topic counts, score distribution, pass rate by category, top papers). |
 | **Authors** | Follow one name or paste a list. Their new papers are always shown in Daily; the last 30 days are backfilled when you add someone. |
 | **My papers** | Add your papers by arXiv ID, DOI or title. Shows citation counts over time, new citations since your last visit, and the citing papers. |
@@ -117,10 +118,12 @@ Tests: `pytest` (fast). `pytest -m slow` also trains a tiny SetFit model end to 
 | `author_matches.json` | pipeline | papers per followed author |
 | `citations.json` | pipeline | counts, history and citing works for your papers |
 | `seeds.json` | pipeline | metadata cache for topic seed papers |
+| `jobs.json` | pipeline | open INSPIRE job postings matching your Jobs settings, with topic scores and first-seen dates |
 | `feedback.json` | dashboard | deleted and "I care" papers, days you've checked |
 | `library.json` | dashboard | folders and saved papers |
 | `authors.json` | dashboard | followed authors |
 | `my_papers.json` | dashboard | papers to track citations for |
+| `jobs_feedback.json` | dashboard | starred and dismissed jobs |
 
 ## Limits and privacy
 

@@ -425,3 +425,36 @@ button.cal-cell:hover { border-color: var(--ink); }
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important; }
 }
+
+/* Jobs tab */
+.tag.new { color: var(--signal-ink); border-color: var(--signal); font-weight: 600; font-size: 12px; vertical-align: 2px; }
+/* Deadline dial: the sweep gauge measuring time left to apply (ring drains toward the deadline). */
+.dial { position: relative; width: 46px; height: 46px; justify-self: center; display: grid; place-items: center; }
+.dial .gauge { position: absolute; inset: 0; width: 46px; height: 46px; --fill: var(--ink); --tick: transparent; }
+.dial.urgent .gauge { --fill: var(--signal); }
+.dial.none .gauge { --fill: transparent; --track: transparent; -webkit-mask: none; mask: none; border: 2px dashed var(--rule); box-sizing: border-box; }
+.dial-n { position: relative; display: flex; flex-direction: column; align-items: center; font-weight: 700; font-size: 15px; line-height: 1; font-variant-numeric: tabular-nums; color: var(--ink); }
+.dial-n small { font-size: 9.5px; font-weight: 500; color: var(--dim); margin-top: 1px; }
+.dial.urgent .dial-n, .dial.urgent .dial-n small { color: var(--signal-ink); }
+.dial.closed .dial-n, .dial.none .dial-n { font-size: 11px; font-weight: 500; color: var(--dim); }
+.dial.closed .dial-n { text-decoration: line-through; }
+.job .meta { align-items: baseline; }
+.rank { font-weight: 650; font-size: 12px; color: var(--ink); background: var(--track); border-radius: 4px; padding: 0 6px; line-height: 18px; }
+.job-fields { color: var(--dim); }
+.job-fields .more { font-size: 12px; }
+.job-match { color: var(--signal-ink); font-weight: 600; }
+.act.link.primary-link { font-weight: 650; }
+.group-h { font-size: 14px; font-weight: 650; margin: 18px 2px 6px; color: var(--ink); }
+.group-h .n { color: var(--dim); font-weight: 500; margin-left: 4px; }
+.job-stat { margin-bottom: 4px; }
+.job-stat .linklike { margin-left: 10px; }
+.linklike { background: none; border: 0; padding: 0; color: var(--link); cursor: pointer; font: inherit; }
+.linklike:hover { text-decoration: underline; }
+.job-desc { white-space: pre-line; }
+.check-grid { display: flex; flex-wrap: wrap; gap: 4px 14px; }
+.check-grid label.check { display: inline-flex; flex-direction: row; align-items: center; gap: 6px; margin: 0; }
+.check-grid label.check input { width: auto; margin: 0; }
+@media (max-width: 640px) {
+  .card.job { grid-template-columns: 52px minmax(0, 1fr); padding-left: 0; }
+  .dial { align-self: start; }
+}
