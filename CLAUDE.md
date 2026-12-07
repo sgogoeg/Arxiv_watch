@@ -26,7 +26,7 @@ node --check site/app.js                      # the only check for the dashboard
 (cat tests/fixtures/config.test.yaml; echo "data_dir: /tmp/radar/data"; echo "cache_dir: /tmp/radar/cache") > /tmp/radar.yaml
 python -m arxiv_radar --config /tmp/radar.yaml run --offline tests/fixtures/sample_day --dry-run --out /tmp/radar/out
 
-python -m arxiv_radar run | refresh | citations | retrain | restat YYYY-MM-DD | export-bib FOLDER
+python -m arxiv_radar run | refresh | citations | jobs | retrain | restat YYYY-MM-DD | export-bib FOLDER
 python -m arxiv_radar build-site --out _site && python -m http.server -d _site   # dashboard locally
 ```
 
@@ -109,6 +109,10 @@ Check memory and step time before raising any of these.
 - `card()` renders one row of the ranked list: a sweep gauge (`.gauge`, `--v` score, `--t` threshold tick) and the
   body. `isSelected` (topic threshold reached or followed author) decides what Daily shows above the
   "below your threshold" group and what the summary strip counts.
+- Jobs tab (`renderJobs` / `jobCard`): the left `.dial` reuses `.gauge` to show days left to apply (`--v` = days/60,
+  no threshold tick, `--signal` only within 7 days). Job scores are within-day ranks, so the "Strong match" text is
+  shown only for the top 10% and no threshold applies. "New" compares `first_seen` with the previous visit, which
+  is stored per browser in localStorage (`jobs-visit`). Starred jobs keep a snapshot in `jobs_feedback.json`.
 - Below 640px the tab nav becomes a bottom bar; `.tab-more` tabs move into the `#more-menu` sheet.
 
 ### Workflows
