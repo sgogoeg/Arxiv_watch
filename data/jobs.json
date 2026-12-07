@@ -28,7 +28,19 @@
     "https://academicprogramsonline.org/ajo/jobs/33591"
    ],
    "created": "2026-12-03",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.426,
+    "Dark Matter": 0.836,
+    "Phase Transitions": 0.681,
+    "GW": 0.748
+   },
+   "score": 0.836,
+   "best_topic": "Dark Matter",
+   "why": {
+    "keywords": {},
+    "similarity": 0.933
+   }
   },
   {
    "id": "3237208",
@@ -57,7 +69,19 @@
    "apply_urls": [],
    "letter_urls": [],
    "created": "2026-12-03",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.722,
+    "Dark Matter": 0.921,
+    "Phase Transitions": 0.921,
+    "GW": 0.868
+   },
+   "score": 0.921,
+   "best_topic": "Dark Matter",
+   "why": {
+    "keywords": {},
+    "similarity": 0.939
+   }
   },
   {
    "id": "3237207",
@@ -88,7 +112,19 @@
    ],
    "letter_urls": [],
    "created": "2026-12-03",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.681,
+    "Dark Matter": 0.549,
+    "Phase Transitions": 0.505,
+    "GW": 0.47
+   },
+   "score": 0.681,
+   "best_topic": "Phase transitions & GWs",
+   "why": {
+    "keywords": {},
+    "similarity": 0.939
+   }
   },
   {
    "id": "3237129",
@@ -121,7 +157,19 @@
     "http://www.jobs.uct.ac.za"
    ],
    "created": "2026-12-03",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.095,
+    "Dark Matter": 0.06,
+    "Phase Transitions": 0.249,
+    "GW": 0.066
+   },
+   "score": 0.249,
+   "best_topic": "Phase Transitions",
+   "why": {
+    "keywords": {},
+    "similarity": 0.906
+   }
   },
   {
    "id": "3237127",
@@ -148,7 +196,19 @@
    "apply_urls": [],
    "letter_urls": [],
    "created": "2026-12-03",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.53,
+    "Dark Matter": 0.956,
+    "Phase Transitions": 0.666,
+    "GW": 0.552
+   },
+   "score": 0.956,
+   "best_topic": "Dark Matter",
+   "why": {
+    "keywords": {},
+    "similarity": 0.943
+   }
   },
   {
    "id": "3236658",
@@ -182,7 +242,19 @@
     "https://triumfoffice365.sharepoint.com/:f:/s/AQC-402-02/IgBfb_Q9j2GERYMvI8YMBGCdAcPO6mqgoGUsfB3FYIcYehM"
    ],
    "created": "2026-12-02",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.448,
+    "Dark Matter": 0.767,
+    "Phase Transitions": 0.315,
+    "GW": 0.095
+   },
+   "score": 0.767,
+   "best_topic": "Dark Matter",
+   "why": {
+    "keywords": {},
+    "similarity": 0.929
+   }
   },
   {
    "id": "3236655",
@@ -214,7 +286,19 @@
     "https://academicjobsonline.org/ajo/jobs/33585"
    ],
    "created": "2026-12-02",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.921,
+    "Dark Matter": 0.656,
+    "Phase Transitions": 0.596,
+    "GW": 0.413
+   },
+   "score": 0.921,
+   "best_topic": "Phase transitions & GWs",
+   "why": {
+    "keywords": {},
+    "similarity": 0.952
+   }
   },
   {
    "id": "3236643",
@@ -243,7 +327,19 @@
    ],
    "letter_urls": [],
    "created": "2026-12-02",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.864,
+    "Dark Matter": 0.552,
+    "Phase Transitions": 0.429,
+    "GW": 0.533
+   },
+   "score": 0.864,
+   "best_topic": "Phase transitions & GWs",
+   "why": {
+    "keywords": {},
+    "similarity": 0.949
+   }
   },
   {
    "id": "3236642",
@@ -274,7 +370,19 @@
     "https://academicjobsonline.org/ajo/jobs/32852"
    ],
    "created": "2026-12-02",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.785,
+    "Dark Matter": 0.801,
+    "Phase Transitions": 0.984,
+    "GW": 0.962
+   },
+   "score": 0.984,
+   "best_topic": "Phase Transitions",
+   "why": {
+    "keywords": {},
+    "similarity": 0.943
+   }
   },
   {
    "id": "3236641",
@@ -308,7 +416,19 @@
     "https://academicjobsonline.org/ajo/jobs/33508"
    ],
    "created": "2026-12-02",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.779,
+    "Dark Matter": 0.927,
+    "Phase Transitions": 0.767,
+    "GW": 0.691
+   },
+   "score": 0.927,
+   "best_topic": "Dark Matter",
+   "why": {
+    "keywords": {},
+    "similarity": 0.94
+   }
   },
   {
    "id": "3236623",
@@ -338,7 +458,19 @@
    ],
    "letter_urls": [],
    "created": "2026-12-02",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.123,
+    "Dark Matter": 0.104,
+    "Phase Transitions": 0.05,
+    "GW": 0.252
+   },
+   "score": 0.252,
+   "best_topic": "GW",
+   "why": {
+    "keywords": {},
+    "similarity": 0.908
+   }
   },
   {
    "id": "3236542",
@@ -368,7 +500,19 @@
     "https://academicjobsonline.org/ajo/edelivery/6121"
    ],
    "created": "2026-12-02",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.596,
+    "Dark Matter": 0.609,
+    "Phase Transitions": 0.618,
+    "GW": 0.174
+   },
+   "score": 0.618,
+   "best_topic": "Phase Transitions",
+   "why": {
+    "keywords": {},
+    "similarity": 0.919
+   }
   },
   {
    "id": "3236157",
@@ -397,7 +541,19 @@
    "apply_urls": [],
    "letter_urls": [],
    "created": "2026-12-02",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.186,
+    "Dark Matter": 0.297,
+    "Phase Transitions": 0.29,
+    "GW": 0.271
+   },
+   "score": 0.297,
+   "best_topic": "Dark Matter",
+   "why": {
+    "keywords": {},
+    "similarity": 0.911
+   }
   },
   {
    "id": "3235818",
@@ -425,7 +581,19 @@
    "apply_urls": [],
    "letter_urls": [],
    "created": "2026-12-02",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.826,
+    "Dark Matter": 0.457,
+    "Phase Transitions": 0.401,
+    "GW": 0.29
+   },
+   "score": 0.826,
+   "best_topic": "Phase transitions & GWs",
+   "why": {
+    "keywords": {},
+    "similarity": 0.946
+   }
   },
   {
    "id": "3235815",
@@ -453,7 +621,19 @@
    "apply_urls": [],
    "letter_urls": [],
    "created": "2026-12-01",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.899,
+    "Dark Matter": 0.915,
+    "Phase Transitions": 0.997,
+    "GW": 0.997
+   },
+   "score": 0.997,
+   "best_topic": "Phase Transitions",
+   "why": {
+    "keywords": {},
+    "similarity": 0.95
+   }
   },
   {
    "id": "3235787",
@@ -486,7 +666,19 @@
    ],
    "letter_urls": [],
    "created": "2026-12-01",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.666,
+    "Dark Matter": 0.435,
+    "Phase Transitions": 0.42,
+    "GW": 0.606
+   },
+   "score": 0.666,
+   "best_topic": "Phase transitions & GWs",
+   "why": {
+    "keywords": {},
+    "similarity": 0.939
+   }
   },
   {
    "id": "3235759",
@@ -517,7 +709,19 @@
    "apply_urls": [],
    "letter_urls": [],
    "created": "2026-12-01",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.243,
+    "Dark Matter": 0.379,
+    "Phase Transitions": 0.628,
+    "GW": 0.085
+   },
+   "score": 0.628,
+   "best_topic": "Phase Transitions",
+   "why": {
+    "keywords": {},
+    "similarity": 0.919
+   }
   },
   {
    "id": "3235757",
@@ -548,7 +752,19 @@
     "https://academicjobsonline.org/ajo/jobs/33564"
    ],
    "created": "2026-12-01",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.795,
+    "Dark Matter": 0.76,
+    "Phase Transitions": 0.811,
+    "GW": 0.568
+   },
+   "score": 0.811,
+   "best_topic": "Phase Transitions",
+   "why": {
+    "keywords": {},
+    "similarity": 0.926
+   }
   },
   {
    "id": "3235756",
@@ -575,7 +791,19 @@
    "apply_urls": [],
    "letter_urls": [],
    "created": "2026-12-01",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.76,
+    "Dark Matter": 0.814,
+    "Phase Transitions": 0.972,
+    "GW": 0.934
+   },
+   "score": 0.972,
+   "best_topic": "Phase Transitions",
+   "why": {
+    "keywords": {},
+    "similarity": 0.939
+   }
   },
   {
    "id": "3235755",
@@ -602,7 +830,19 @@
    "apply_urls": [],
    "letter_urls": [],
    "created": "2026-12-01",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.265,
+    "Dark Matter": 0.47,
+    "Phase Transitions": 0.325,
+    "GW": 0.3
+   },
+   "score": 0.47,
+   "best_topic": "Dark Matter",
+   "why": {
+    "keywords": {},
+    "similarity": 0.919
+   }
   },
   {
    "id": "3235754",
@@ -633,7 +873,19 @@
    ],
    "letter_urls": [],
    "created": "2026-12-01",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.568,
+    "Dark Matter": 0.445,
+    "Phase Transitions": 0.924,
+    "GW": 0.88
+   },
+   "score": 0.924,
+   "best_topic": "Phase Transitions",
+   "why": {
+    "keywords": {},
+    "similarity": 0.934
+   }
   },
   {
    "id": "3235746",
@@ -663,7 +915,19 @@
    ],
    "letter_urls": [],
    "created": "2026-12-01",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.303,
+    "Dark Matter": 0.543,
+    "Phase Transitions": 0.64,
+    "GW": 0.574
+   },
+   "score": 0.64,
+   "best_topic": "Phase Transitions",
+   "why": {
+    "keywords": {},
+    "similarity": 0.92
+   }
   },
   {
    "id": "3235267",
@@ -694,7 +958,19 @@
    ],
    "letter_urls": [],
    "created": "2026-12-01",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.158,
+    "Dark Matter": 0.098,
+    "Phase Transitions": 0.148,
+    "GW": 0.129
+   },
+   "score": 0.158,
+   "best_topic": "Phase transitions & GWs",
+   "why": {
+    "keywords": {},
+    "similarity": 0.913
+   }
   },
   {
    "id": "3235257",
@@ -727,7 +1003,19 @@
     "https://academicjobsonline.org/ajo/jobs/33539"
    ],
    "created": "2026-11-30",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.599,
+    "Dark Matter": 0.959,
+    "Phase Transitions": 0.656,
+    "GW": 0.785
+   },
+   "score": 0.959,
+   "best_topic": "Dark Matter",
+   "why": {
+    "keywords": {},
+    "similarity": 0.943
+   }
   },
   {
    "id": "3235253",
@@ -758,7 +1046,19 @@
     "https://www.kcl.ac.uk/study/postgraduate-research/areas/physics-research-mphil-phd/how-to-apply"
    ],
    "created": "2026-11-30",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.896,
+    "Dark Matter": 0.527,
+    "Phase Transitions": 0.205,
+    "GW": 0.511
+   },
+   "score": 0.896,
+   "best_topic": "Phase transitions & GWs",
+   "why": {
+    "keywords": {},
+    "similarity": 0.951
+   }
   },
   {
    "id": "3235252",
@@ -786,7 +1086,19 @@
    "apply_urls": [],
    "letter_urls": [],
    "created": "2026-11-30",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.77,
+    "Dark Matter": 0.845,
+    "Phase Transitions": 0.868,
+    "GW": 0.331
+   },
+   "score": 0.868,
+   "best_topic": "Phase Transitions",
+   "why": {
+    "keywords": {},
+    "similarity": 0.928
+   }
   },
   {
    "id": "3235250",
@@ -816,7 +1128,19 @@
    "apply_urls": [],
    "letter_urls": [],
    "created": "2026-11-30",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.3,
+    "Dark Matter": 0.047,
+    "Phase Transitions": 0.073,
+    "GW": 0.202
+   },
+   "score": 0.3,
+   "best_topic": "Phase transitions & GWs",
+   "why": {
+    "keywords": {},
+    "similarity": 0.921
+   }
   },
   {
    "id": "3235224",
@@ -843,7 +1167,19 @@
    "apply_urls": [],
    "letter_urls": [],
    "created": "2026-11-30",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.883,
+    "Dark Matter": 0.71,
+    "Phase Transitions": 0.347,
+    "GW": 0.404
+   },
+   "score": 0.883,
+   "best_topic": "Phase transitions & GWs",
+   "why": {
+    "keywords": {},
+    "similarity": 0.95
+   }
   },
   {
    "id": "3235219",
@@ -873,7 +1209,19 @@
    ],
    "letter_urls": [],
    "created": "2026-11-30",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.284,
+    "Dark Matter": 0.454,
+    "Phase Transitions": 0.407,
+    "GW": 0.379
+   },
+   "score": 0.454,
+   "best_topic": "Dark Matter",
+   "why": {
+    "keywords": {},
+    "similarity": 0.918
+   }
   },
   {
    "id": "3234751",
@@ -909,7 +1257,19 @@
    ],
    "letter_urls": [],
    "created": "2026-11-30",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.262,
+    "Dark Matter": 0.514,
+    "Phase Transitions": 0.536,
+    "GW": 0.804
+   },
+   "score": 0.804,
+   "best_topic": "GW",
+   "why": {
+    "keywords": {},
+    "similarity": 0.93
+   }
   },
   {
    "id": "3234741",
@@ -940,7 +1300,19 @@
    ],
    "letter_urls": [],
    "created": "2026-11-30",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.256,
+    "Dark Matter": 0.603,
+    "Phase Transitions": 0.309,
+    "GW": 0.852
+   },
+   "score": 0.852,
+   "best_topic": "GW",
+   "why": {
+    "keywords": {},
+    "similarity": 0.932
+   }
   },
   {
    "id": "3234311",
@@ -971,7 +1343,19 @@
    "apply_urls": [],
    "letter_urls": [],
    "created": "2026-11-29",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.416,
+    "Dark Matter": 0.237,
+    "Phase Transitions": 0.397,
+    "GW": 0.218
+   },
+   "score": 0.416,
+   "best_topic": "Phase transitions & GWs",
+   "why": {
+    "keywords": {},
+    "similarity": 0.928
+   }
   },
   {
    "id": "3234304",
@@ -1000,7 +1384,19 @@
    "apply_urls": [],
    "letter_urls": [],
    "created": "2026-11-28",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.965,
+    "Dark Matter": 0.363,
+    "Phase Transitions": 0.183,
+    "GW": 0.41
+   },
+   "score": 0.965,
+   "best_topic": "Phase transitions & GWs",
+   "why": {
+    "keywords": {},
+    "similarity": 0.957
+   }
   },
   {
    "id": "3234297",
@@ -1029,7 +1425,19 @@
    "apply_urls": [],
    "letter_urls": [],
    "created": "2026-11-27",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.625,
+    "Dark Matter": 0.934,
+    "Phase Transitions": 0.864,
+    "GW": 0.795
+   },
+   "score": 0.934,
+   "best_topic": "Dark Matter",
+   "why": {
+    "keywords": {},
+    "similarity": 0.94
+   }
   },
   {
    "id": "3234287",
@@ -1059,7 +1467,19 @@
    ],
    "letter_urls": [],
    "created": "2026-11-27",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.893,
+    "Dark Matter": 0.877,
+    "Phase Transitions": 0.899,
+    "GW": 0.823
+   },
+   "score": 0.899,
+   "best_topic": "Phase Transitions",
+   "why": {
+    "keywords": {},
+    "similarity": 0.931
+   }
   },
   {
    "id": "3234286",
@@ -1087,7 +1507,19 @@
    "apply_urls": [],
    "letter_urls": [],
    "created": "2026-11-27",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.669,
+    "Dark Matter": 0.918,
+    "Phase Transitions": 0.71,
+    "GW": 0.703
+   },
+   "score": 0.918,
+   "best_topic": "Dark Matter",
+   "why": {
+    "keywords": {},
+    "similarity": 0.939
+   }
   },
   {
    "id": "3234285",
@@ -1116,7 +1548,19 @@
    ],
    "letter_urls": [],
    "created": "2026-11-27",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.694,
+    "Dark Matter": 0.685,
+    "Phase Transitions": 0.839,
+    "GW": 0.546
+   },
+   "score": 0.839,
+   "best_topic": "Phase Transitions",
+   "why": {
+    "keywords": {},
+    "similarity": 0.927
+   }
   },
   {
    "id": "3234284",
@@ -1147,7 +1591,19 @@
    ],
    "letter_urls": [],
    "created": "2026-11-27",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.565,
+    "Dark Matter": 0.732,
+    "Phase Transitions": 0.612,
+    "GW": 0.539
+   },
+   "score": 0.732,
+   "best_topic": "Dark Matter",
+   "why": {
+    "keywords": {},
+    "similarity": 0.928
+   }
   },
   {
    "id": "3234261",
@@ -1181,7 +1637,19 @@
     "https://forms.gle/2nDLzLTc3y7aM6BH7"
    ],
    "created": "2026-11-27",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.688,
+    "Dark Matter": 0.779,
+    "Phase Transitions": 0.83,
+    "GW": 0.826
+   },
+   "score": 0.83,
+   "best_topic": "Phase Transitions",
+   "why": {
+    "keywords": {},
+    "similarity": 0.927
+   }
   },
   {
    "id": "3234259",
@@ -1218,7 +1686,19 @@
    ],
    "letter_urls": [],
    "created": "2026-11-27",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.543,
+    "Dark Matter": 0.776,
+    "Phase Transitions": 0.713,
+    "GW": 0.656
+   },
+   "score": 0.776,
+   "best_topic": "Dark Matter",
+   "why": {
+    "keywords": {},
+    "similarity": 0.93
+   }
   },
   {
    "id": "3234255",
@@ -1252,7 +1732,19 @@
     "https://academicjobsonline.org/ajo/jobs/33541"
    ],
    "created": "2026-11-27",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.697,
+    "Dark Matter": 0.703,
+    "Phase Transitions": 0.691,
+    "GW": 0.448
+   },
+   "score": 0.703,
+   "best_topic": "Dark Matter",
+   "why": {
+    "keywords": {},
+    "similarity": 0.926
+   }
   },
   {
    "id": "3234089",
@@ -1279,7 +1771,19 @@
    "apply_urls": [],
    "letter_urls": [],
    "created": "2026-11-26",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.215,
+    "Dark Matter": 0.353,
+    "Phase Transitions": 0.218,
+    "GW": 0.189
+   },
+   "score": 0.353,
+   "best_topic": "Dark Matter",
+   "why": {
+    "keywords": {},
+    "similarity": 0.913
+   }
   },
   {
    "id": "3234075",
@@ -1313,7 +1817,19 @@
     "https://academicjobsonline.org/ajo/jobs/33542"
    ],
    "created": "2026-11-26",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.732,
+    "Dark Matter": 0.562,
+    "Phase Transitions": 0.631,
+    "GW": 0.634
+   },
+   "score": 0.732,
+   "best_topic": "Phase transitions & GWs",
+   "why": {
+    "keywords": {},
+    "similarity": 0.941
+   }
   },
   {
    "id": "3234053",
@@ -1341,7 +1857,19 @@
    "apply_urls": [],
    "letter_urls": [],
    "created": "2026-11-26",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.174,
+    "Dark Matter": 0.139,
+    "Phase Transitions": 0.161,
+    "GW": 0.091
+   },
+   "score": 0.174,
+   "best_topic": "Phase transitions & GWs",
+   "why": {
+    "keywords": {},
+    "similarity": 0.915
+   }
   },
   {
    "id": "3233734",
@@ -1372,7 +1900,19 @@
    ],
    "letter_urls": [],
    "created": "2026-11-25",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.489,
+    "Dark Matter": 0.804,
+    "Phase Transitions": 0.227,
+    "GW": 0.628
+   },
+   "score": 0.804,
+   "best_topic": "Dark Matter",
+   "why": {
+    "keywords": {},
+    "similarity": 0.931
+   }
   },
   {
    "id": "3233724",
@@ -1404,7 +1944,19 @@
     "https://academicjobsonline.org/ajo/jobs/32558"
    ],
    "created": "2026-11-25",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.461,
+    "Dark Matter": 0.438,
+    "Phase Transitions": 0.697,
+    "GW": 0.647
+   },
+   "score": 0.697,
+   "best_topic": "Phase Transitions",
+   "why": {
+    "keywords": {},
+    "similarity": 0.923
+   }
   },
   {
    "id": "3233723",
@@ -1436,7 +1988,19 @@
     "https://academicjobsonline.org/ajo/jobs/33535"
    ],
    "created": "2026-11-25",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.662,
+    "Dark Matter": 0.41,
+    "Phase Transitions": 0.845,
+    "GW": 0.776
+   },
+   "score": 0.845,
+   "best_topic": "Phase Transitions",
+   "why": {
+    "keywords": {},
+    "similarity": 0.927
+   }
   },
   {
    "id": "3233709",
@@ -1468,7 +2032,19 @@
     "https://academicjobsonline.org/ajo/edelivery/5533"
    ],
    "created": "2026-11-25",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.937,
+    "Dark Matter": 0.826,
+    "Phase Transitions": 0.748,
+    "GW": 0.64
+   },
+   "score": 0.937,
+   "best_topic": "Phase transitions & GWs",
+   "why": {
+    "keywords": {},
+    "similarity": 0.953
+   }
   },
   {
    "id": "3233706",
@@ -1499,7 +2075,19 @@
    ],
    "letter_urls": [],
    "created": "2026-11-25",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.773,
+    "Dark Matter": 0.953,
+    "Phase Transitions": 0.558,
+    "GW": 0.71
+   },
+   "score": 0.953,
+   "best_topic": "Dark Matter",
+   "why": {
+    "keywords": {},
+    "similarity": 0.942
+   }
   },
   {
    "id": "3232782",
@@ -1526,7 +2114,19 @@
    "apply_urls": [],
    "letter_urls": [],
    "created": "2026-11-24",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.338,
+    "Dark Matter": 0.748,
+    "Phase Transitions": 0.502,
+    "GW": 0.609
+   },
+   "score": 0.748,
+   "best_topic": "Dark Matter",
+   "why": {
+    "keywords": {},
+    "similarity": 0.929
+   }
   },
   {
    "id": "3232712",
@@ -1557,7 +2157,19 @@
     "https://apply.interfolio.com/197984"
    ],
    "created": "2026-11-24",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.331,
+    "Dark Matter": 0.498,
+    "Phase Transitions": 0.123,
+    "GW": 0.675
+   },
+   "score": 0.675,
+   "best_topic": "GW",
+   "why": {
+    "keywords": {},
+    "similarity": 0.924
+   }
   },
   {
    "id": "3232706",
@@ -1590,7 +2202,19 @@
     "https://academicjobsonline.org/ajo/fellowship/33527"
    ],
    "created": "2026-11-24",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.659,
+    "Dark Matter": 0.868,
+    "Phase Transitions": 0.77,
+    "GW": 0.833
+   },
+   "score": 0.868,
+   "best_topic": "Dark Matter",
+   "why": {
+    "keywords": {},
+    "similarity": 0.935
+   }
   },
   {
    "id": "3232703",
@@ -1617,7 +2241,19 @@
    "apply_urls": [],
    "letter_urls": [],
    "created": "2026-11-24",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.293,
+    "Dark Matter": 0.558,
+    "Phase Transitions": 0.278,
+    "GW": 0.42
+   },
+   "score": 0.558,
+   "best_topic": "Dark Matter",
+   "why": {
+    "keywords": {},
+    "similarity": 0.921
+   }
   },
   {
    "id": "3232697",
@@ -1648,7 +2284,19 @@
     "https://academicjobsonline.org/ajo/jobs/32558"
    ],
    "created": "2026-11-24",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.508,
+    "Dark Matter": 0.328,
+    "Phase Transitions": 0.479,
+    "GW": 0.464
+   },
+   "score": 0.508,
+   "best_topic": "Phase transitions & GWs",
+   "why": {
+    "keywords": {},
+    "similarity": 0.932
+   }
   },
   {
    "id": "3232435",
@@ -1681,7 +2329,19 @@
     "https://recruiting.fz-juelich.de/jobposting/b1e57eb1b473ab2f630aa41c59a1d5de08be6a020"
    ],
    "created": "2026-11-24",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.237,
+    "Dark Matter": 0.161,
+    "Phase Transitions": 0.114,
+    "GW": 0.543
+   },
+   "score": 0.543,
+   "best_topic": "GW",
+   "why": {
+    "keywords": {},
+    "similarity": 0.919
+   }
   },
   {
    "id": "3232069",
@@ -1714,7 +2374,19 @@
     "https://academicjobsonline.org/ajo/jobs/33027"
    ],
    "created": "2026-11-24",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.189,
+    "Dark Matter": 0.174,
+    "Phase Transitions": 0.268,
+    "GW": 0.233
+   },
+   "score": 0.268,
+   "best_topic": "Phase Transitions",
+   "why": {
+    "keywords": {},
+    "similarity": 0.907
+   }
   },
   {
    "id": "3232048",
@@ -1743,7 +2415,19 @@
     "https://apply.interfolio.com/197558"
    ],
    "created": "2026-11-23",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.139,
+    "Dark Matter": 0.17,
+    "Phase Transitions": 0.192,
+    "GW": 0.123
+   },
+   "score": 0.192,
+   "best_topic": "Phase Transitions",
+   "why": {
+    "keywords": {},
+    "similarity": 0.904
+   }
   },
   {
    "id": "3231654",
@@ -1772,7 +2456,19 @@
    ],
    "letter_urls": [],
    "created": "2026-11-23",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.486,
+    "Dark Matter": 0.808,
+    "Phase Transitions": 0.785,
+    "GW": 0.401
+   },
+   "score": 0.808,
+   "best_topic": "Dark Matter",
+   "why": {
+    "keywords": {},
+    "similarity": 0.931
+   }
   },
   {
    "id": "3231653",
@@ -1802,7 +2498,19 @@
    "apply_urls": [],
    "letter_urls": [],
    "created": "2026-11-22",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.18,
+    "Dark Matter": 0.391,
+    "Phase Transitions": 0.58,
+    "GW": 0.808
+   },
+   "score": 0.808,
+   "best_topic": "GW",
+   "why": {
+    "keywords": {},
+    "similarity": 0.93
+   }
   },
   {
    "id": "3231652",
@@ -1834,7 +2542,19 @@
     "https://academicjobsonline.org/ajo/jobs/33369"
    ],
    "created": "2026-11-22",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.59,
+    "Dark Matter": 0.763,
+    "Phase Transitions": 0.637,
+    "GW": 0.549
+   },
+   "score": 0.763,
+   "best_topic": "Dark Matter",
+   "why": {
+    "keywords": {},
+    "similarity": 0.929
+   }
   },
   {
    "id": "3231648",
@@ -1865,7 +2585,19 @@
    ],
    "letter_urls": [],
    "created": "2026-11-22",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.457,
+    "Dark Matter": 0.492,
+    "Phase Transitions": 0.738,
+    "GW": 0.694
+   },
+   "score": 0.738,
+   "best_topic": "Phase Transitions",
+   "why": {
+    "keywords": {},
+    "similarity": 0.924
+   }
   },
   {
    "id": "3231642",
@@ -1896,7 +2628,19 @@
    ],
    "letter_urls": [],
    "created": "2026-11-21",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.025,
+    "Dark Matter": 0.079,
+    "Phase Transitions": 0.028,
+    "GW": 0.069
+   },
+   "score": 0.079,
+   "best_topic": "Dark Matter",
+   "why": {
+    "keywords": {},
+    "similarity": 0.891
+   }
   },
   {
    "id": "3231625",
@@ -1925,7 +2669,19 @@
    ],
    "letter_urls": [],
    "created": "2026-11-20",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.287,
+    "Dark Matter": 0.555,
+    "Phase Transitions": 0.155,
+    "GW": 0.536
+   },
+   "score": 0.555,
+   "best_topic": "Dark Matter",
+   "why": {
+    "keywords": {},
+    "similarity": 0.921
+   }
   },
   {
    "id": "3231606",
@@ -1956,7 +2712,19 @@
    ],
    "letter_urls": [],
    "created": "2026-11-20",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.943,
+    "Dark Matter": 0.924,
+    "Phase Transitions": 1.0,
+    "GW": 1.0
+   },
+   "score": 1.0,
+   "best_topic": "Phase Transitions",
+   "why": {
+    "keywords": {},
+    "similarity": 0.952
+   }
   },
   {
    "id": "3231603",
@@ -1985,7 +2753,19 @@
    ],
    "letter_urls": [],
    "created": "2026-11-20",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.621,
+    "Dark Matter": 0.789,
+    "Phase Transitions": 0.782,
+    "GW": 0.732
+   },
+   "score": 0.789,
+   "best_topic": "Dark Matter",
+   "why": {
+    "keywords": {},
+    "similarity": 0.93
+   }
   },
   {
    "id": "3231490",
@@ -2015,7 +2795,19 @@
    ],
    "letter_urls": [],
    "created": "2026-11-20",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.227,
+    "Dark Matter": 0.123,
+    "Phase Transitions": 0.363,
+    "GW": 0.35
+   },
+   "score": 0.363,
+   "best_topic": "Phase Transitions",
+   "why": {
+    "keywords": {},
+    "similarity": 0.912
+   }
   },
   {
    "id": "3231488",
@@ -2045,7 +2837,19 @@
     "https://academicjobsonline.org/ajo/edelivery/6447"
    ],
    "created": "2026-11-20",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.902,
+    "Dark Matter": 1.0,
+    "Phase Transitions": 0.959,
+    "GW": 0.95
+   },
+   "score": 1.0,
+   "best_topic": "Dark Matter",
+   "why": {
+    "keywords": {},
+    "similarity": 0.96
+   }
   },
   {
    "id": "3231478",
@@ -2073,7 +2877,19 @@
    "apply_urls": [],
    "letter_urls": [],
    "created": "2026-11-20",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.009,
+    "Dark Matter": 0.038,
+    "Phase Transitions": 0.025,
+    "GW": 0.006
+   },
+   "score": 0.038,
+   "best_topic": "Dark Matter",
+   "why": {
+    "keywords": {},
+    "similarity": 0.883
+   }
   },
   {
    "id": "3231477",
@@ -2100,7 +2916,19 @@
    "apply_urls": [],
    "letter_urls": [],
    "created": "2026-11-20",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.423,
+    "Dark Matter": 0.486,
+    "Phase Transitions": 0.603,
+    "GW": 0.11
+   },
+   "score": 0.603,
+   "best_topic": "Phase Transitions",
+   "why": {
+    "keywords": {},
+    "similarity": 0.918
+   }
   },
   {
    "id": "3231475",
@@ -2131,7 +2959,19 @@
    ],
    "letter_urls": [],
    "created": "2026-11-20",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.514,
+    "Dark Matter": 0.287,
+    "Phase Transitions": 0.17,
+    "GW": 0.05
+   },
+   "score": 0.514,
+   "best_topic": "Phase transitions & GWs",
+   "why": {
+    "keywords": {},
+    "similarity": 0.932
+   }
   },
   {
    "id": "3231470",
@@ -2158,7 +2998,19 @@
    "apply_urls": [],
    "letter_urls": [],
    "created": "2026-11-20",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.183,
+    "Dark Matter": 0.404,
+    "Phase Transitions": 0.3,
+    "GW": 0.126
+   },
+   "score": 0.404,
+   "best_topic": "Dark Matter",
+   "why": {
+    "keywords": {},
+    "similarity": 0.916
+   }
   },
   {
    "id": "3231022",
@@ -2192,7 +3044,19 @@
     "https://academicjobsonline.org/ajo/jobs/32628"
    ],
    "created": "2026-11-20",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.492,
+    "Dark Matter": 0.401,
+    "Phase Transitions": 0.521,
+    "GW": 0.479
+   },
+   "score": 0.521,
+   "best_topic": "Phase Transitions",
+   "why": {
+    "keywords": {},
+    "similarity": 0.916
+   }
   },
   {
    "id": "3231011",
@@ -2225,7 +3089,19 @@
     "https://academicjobsonline.org/ajo/jobs/33490"
    ],
    "created": "2026-11-19",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.615,
+    "Dark Matter": 0.577,
+    "Phase Transitions": 0.672,
+    "GW": 0.767
+   },
+   "score": 0.767,
+   "best_topic": "GW",
+   "why": {
+    "keywords": {},
+    "similarity": 0.927
+   }
   },
   {
    "id": "3231008",
@@ -2255,7 +3131,19 @@
    "apply_urls": [],
    "letter_urls": [],
    "created": "2026-11-19",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.82,
+    "Dark Matter": 0.719,
+    "Phase Transitions": 0.836,
+    "GW": 0.77
+   },
+   "score": 0.836,
+   "best_topic": "Phase Transitions",
+   "why": {
+    "keywords": {},
+    "similarity": 0.927
+   }
   },
   {
    "id": "3230975",
@@ -2286,7 +3174,19 @@
     "https://careers.msu.edu/jobs/postdoctoral-scholar-fixed-term-east-lansing-michigan-united-states-c3bd536b-c7db-487f-be9b-a42023b033ce"
    ],
    "created": "2026-11-19",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.259,
+    "Dark Matter": 0.303,
+    "Phase Transitions": 0.571,
+    "GW": 0.905
+   },
+   "score": 0.905,
+   "best_topic": "GW",
+   "why": {
+    "keywords": {},
+    "similarity": 0.938
+   }
   },
   {
    "id": "3230944",
@@ -2313,7 +3213,19 @@
    "apply_urls": [],
    "letter_urls": [],
    "created": "2026-11-19",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.757,
+    "Dark Matter": 0.356,
+    "Phase Transitions": 0.139,
+    "GW": 0.199
+   },
+   "score": 0.757,
+   "best_topic": "Phase transitions & GWs",
+   "why": {
+    "keywords": {},
+    "similarity": 0.942
+   }
   },
   {
    "id": "3230928",
@@ -2346,7 +3258,19 @@
    ],
    "letter_urls": [],
    "created": "2026-11-19",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.536,
+    "Dark Matter": 0.707,
+    "Phase Transitions": 0.555,
+    "GW": 0.571
+   },
+   "score": 0.707,
+   "best_topic": "Dark Matter",
+   "why": {
+    "keywords": {},
+    "similarity": 0.926
+   }
   },
   {
    "id": "3230927",
@@ -2379,7 +3303,19 @@
    ],
    "letter_urls": [],
    "created": "2026-11-19",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.552,
+    "Dark Matter": 0.688,
+    "Phase Transitions": 0.473,
+    "GW": 0.596
+   },
+   "score": 0.688,
+   "best_topic": "Dark Matter",
+   "why": {
+    "keywords": {},
+    "similarity": 0.926
+   }
   },
   {
    "id": "3230926",
@@ -2407,7 +3343,19 @@
    "apply_urls": [],
    "letter_urls": [],
    "created": "2026-11-19",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.038,
+    "Dark Matter": 0.136,
+    "Phase Transitions": 0.82,
+    "GW": 0.943
+   },
+   "score": 0.943,
+   "best_topic": "GW",
+   "why": {
+    "keywords": {},
+    "similarity": 0.941
+   }
   },
   {
    "id": "3230923",
@@ -2438,7 +3386,19 @@
     "https://academicjobsonline.org/ajo/jobs/33473"
    ],
    "created": "2026-11-19",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.278,
+    "Dark Matter": 0.199,
+    "Phase Transitions": 0.659,
+    "GW": 0.136
+   },
+   "score": 0.659,
+   "best_topic": "Phase Transitions",
+   "why": {
+    "keywords": {},
+    "similarity": 0.922
+   }
   },
   {
    "id": "3230921",
@@ -2468,7 +3428,19 @@
    ],
    "letter_urls": [],
    "created": "2026-11-19",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.246,
+    "Dark Matter": 0.158,
+    "Phase Transitions": 0.044,
+    "GW": 0.104
+   },
+   "score": 0.246,
+   "best_topic": "Phase transitions & GWs",
+   "why": {
+    "keywords": {},
+    "similarity": 0.92
+   }
   },
   {
    "id": "3230914",
@@ -2496,7 +3468,19 @@
    "apply_urls": [],
    "letter_urls": [],
    "created": "2026-11-19",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.325,
+    "Dark Matter": 0.18,
+    "Phase Transitions": 0.524,
+    "GW": 0.107
+   },
+   "score": 0.524,
+   "best_topic": "Phase Transitions",
+   "why": {
+    "keywords": {},
+    "similarity": 0.916
+   }
   },
   {
    "id": "3230869",
@@ -2527,7 +3511,19 @@
     "https://academicjobsonline.org/ajo/jobs/33323"
    ],
    "created": "2026-11-19",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.41,
+    "Dark Matter": 0.448,
+    "Phase Transitions": 0.792,
+    "GW": 0.738
+   },
+   "score": 0.792,
+   "best_topic": "Phase Transitions",
+   "why": {
+    "keywords": {},
+    "similarity": 0.926
+   }
   },
   {
    "id": "3230622",
@@ -2558,7 +3554,19 @@
    ],
    "letter_urls": [],
    "created": "2026-11-19",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.397,
+    "Dark Matter": 0.536,
+    "Phase Transitions": 0.823,
+    "GW": 0.757
+   },
+   "score": 0.823,
+   "best_topic": "Phase Transitions",
+   "why": {
+    "keywords": {},
+    "similarity": 0.927
+   }
   },
   {
    "id": "3230597",
@@ -2591,7 +3599,19 @@
     "https://academicjobsonline.org/ajo/jobs/32303"
    ],
    "created": "2026-11-19",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.909,
+    "Dark Matter": 0.991,
+    "Phase Transitions": 0.909,
+    "GW": 0.871
+   },
+   "score": 0.991,
+   "best_topic": "Dark Matter",
+   "why": {
+    "keywords": {},
+    "similarity": 0.951
+   }
   },
   {
    "id": "3230595",
@@ -2621,7 +3641,19 @@
    ],
    "letter_urls": [],
    "created": "2026-11-18",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.23,
+    "Dark Matter": 0.189,
+    "Phase Transitions": 0.467,
+    "GW": 0.287
+   },
+   "score": 0.467,
+   "best_topic": "Phase Transitions",
+   "why": {
+    "keywords": {},
+    "similarity": 0.915
+   }
   },
   {
    "id": "3230584",
@@ -2650,7 +3682,19 @@
     "https://academicjobsonline.org/ajo/jobs/33481"
    ],
    "created": "2026-11-18",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.145,
+    "Dark Matter": 0.032,
+    "Phase Transitions": 0.057,
+    "GW": 0.054
+   },
+   "score": 0.145,
+   "best_topic": "Phase transitions & GWs",
+   "why": {
+    "keywords": {},
+    "similarity": 0.912
+   }
   },
   {
    "id": "3230577",
@@ -2683,7 +3727,19 @@
    ],
    "letter_urls": [],
    "created": "2026-11-18",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.177,
+    "Dark Matter": 0.252,
+    "Phase Transitions": 0.457,
+    "GW": 0.842
+   },
+   "score": 0.842,
+   "best_topic": "GW",
+   "why": {
+    "keywords": {},
+    "similarity": 0.932
+   }
   },
   {
    "id": "3230362",
@@ -2712,7 +3768,19 @@
    "apply_urls": [],
    "letter_urls": [],
    "created": "2026-11-18",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.432,
+    "Dark Matter": 0.312,
+    "Phase Transitions": 0.23,
+    "GW": 0.082
+   },
+   "score": 0.432,
+   "best_topic": "Phase transitions & GWs",
+   "why": {
+    "keywords": {},
+    "similarity": 0.928
+   }
   },
   {
    "id": "3229811",
@@ -2743,7 +3811,19 @@
    ],
    "letter_urls": [],
    "created": "2026-11-17",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.735,
+    "Dark Matter": 0.968,
+    "Phase Transitions": 0.946,
+    "GW": 0.94
+   },
+   "score": 0.968,
+   "best_topic": "Dark Matter",
+   "why": {
+    "keywords": {},
+    "similarity": 0.945
+   }
   },
   {
    "id": "3229810",
@@ -2770,7 +3850,19 @@
    "apply_urls": [],
    "letter_urls": [],
    "created": "2026-11-17",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.634,
+    "Dark Matter": 0.64,
+    "Phase Transitions": 0.726,
+    "GW": 0.685
+   },
+   "score": 0.726,
+   "best_topic": "Phase Transitions",
+   "why": {
+    "keywords": {},
+    "similarity": 0.924
+   }
   },
   {
    "id": "3229806",
@@ -2799,7 +3891,19 @@
    "apply_urls": [],
    "letter_urls": [],
    "created": "2026-11-17",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.155,
+    "Dark Matter": 0.035,
+    "Phase Transitions": 0.019,
+    "GW": 0.098
+   },
+   "score": 0.155,
+   "best_topic": "Phase transitions & GWs",
+   "why": {
+    "keywords": {},
+    "similarity": 0.913
+   }
   },
   {
    "id": "3229775",
@@ -2828,7 +3932,19 @@
    ],
    "letter_urls": [],
    "created": "2026-11-17",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.729,
+    "Dark Matter": 0.524,
+    "Phase Transitions": 0.47,
+    "GW": 0.363
+   },
+   "score": 0.729,
+   "best_topic": "Phase transitions & GWs",
+   "why": {
+    "keywords": {},
+    "similarity": 0.941
+   }
   },
   {
    "id": "3229765",
@@ -2861,7 +3977,19 @@
     "https://academicjobsonline.org/ajo/jobs/33448"
    ],
    "created": "2026-11-17",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.521,
+    "Dark Matter": 0.729,
+    "Phase Transitions": 0.527,
+    "GW": 0.489
+   },
+   "score": 0.729,
+   "best_topic": "Dark Matter",
+   "why": {
+    "keywords": {},
+    "similarity": 0.928
+   }
   },
   {
    "id": "3229761",
@@ -2891,7 +4019,19 @@
    "apply_urls": [],
    "letter_urls": [],
    "created": "2026-11-17",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.022,
+    "Dark Matter": 0.044,
+    "Phase Transitions": 0.069,
+    "GW": 0.035
+   },
+   "score": 0.069,
+   "best_topic": "Phase Transitions",
+   "why": {
+    "keywords": {},
+    "similarity": 0.887
+   }
   },
   {
    "id": "3229756",
@@ -2922,7 +4062,19 @@
    ],
    "letter_urls": [],
    "created": "2026-11-17",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.363,
+    "Dark Matter": 0.205,
+    "Phase Transitions": 0.237,
+    "GW": 0.716
+   },
+   "score": 0.716,
+   "best_topic": "GW",
+   "why": {
+    "keywords": {},
+    "similarity": 0.925
+   }
   },
   {
    "id": "3229738",
@@ -2951,7 +4103,19 @@
    ],
    "letter_urls": [],
    "created": "2026-11-17",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.644,
+    "Dark Matter": 0.521,
+    "Phase Transitions": 0.565,
+    "GW": 0.473
+   },
+   "score": 0.644,
+   "best_topic": "Phase transitions & GWs",
+   "why": {
+    "keywords": {},
+    "similarity": 0.938
+   }
   },
   {
    "id": "3229578",
@@ -2982,7 +4146,19 @@
    "apply_urls": [],
    "letter_urls": [],
    "created": "2026-11-17",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.808,
+    "Dark Matter": 0.852,
+    "Phase Transitions": 0.849,
+    "GW": 0.779
+   },
+   "score": 0.852,
+   "best_topic": "Dark Matter",
+   "why": {
+    "keywords": {},
+    "similarity": 0.934
+   }
   },
   {
    "id": "3229551",
@@ -3011,7 +4187,19 @@
    ],
    "letter_urls": [],
    "created": "2026-11-17",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.309,
+    "Dark Matter": 0.483,
+    "Phase Transitions": 0.312,
+    "GW": 0.558
+   },
+   "score": 0.558,
+   "best_topic": "GW",
+   "why": {
+    "keywords": {},
+    "similarity": 0.92
+   }
   },
   {
    "id": "3229311",
@@ -3043,7 +4231,19 @@
    ],
    "letter_urls": [],
    "created": "2026-11-17",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.0,
+    "Dark Matter": 0.006,
+    "Phase Transitions": 0.003,
+    "GW": 0.009
+   },
+   "score": 0.009,
+   "best_topic": "GW",
+   "why": {
+    "keywords": {},
+    "similarity": 0.877
+   }
   },
   {
    "id": "3229309",
@@ -3074,7 +4274,19 @@
    ],
    "letter_urls": [],
    "created": "2026-11-17",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.12,
+    "Dark Matter": 0.268,
+    "Phase Transitions": 0.091,
+    "GW": 0.047
+   },
+   "score": 0.268,
+   "best_topic": "Dark Matter",
+   "why": {
+    "keywords": {},
+    "similarity": 0.909
+   }
   },
   {
    "id": "3229308",
@@ -3105,7 +4317,19 @@
    ],
    "letter_urls": [],
    "created": "2026-11-17",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.066,
+    "Dark Matter": 0.148,
+    "Phase Transitions": 0.054,
+    "GW": 0.073
+   },
+   "score": 0.148,
+   "best_topic": "Dark Matter",
+   "why": {
+    "keywords": {},
+    "similarity": 0.901
+   }
   },
   {
    "id": "3229305",
@@ -3134,7 +4358,19 @@
    "apply_urls": [],
    "letter_urls": [],
    "created": "2026-11-17",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.858,
+    "Dark Matter": 0.397,
+    "Phase Transitions": 0.211,
+    "GW": 0.303
+   },
+   "score": 0.858,
+   "best_topic": "Phase transitions & GWs",
+   "why": {
+    "keywords": {},
+    "similarity": 0.948
+   }
   },
   {
    "id": "3229287",
@@ -3162,7 +4398,19 @@
    "apply_urls": [],
    "letter_urls": [],
    "created": "2026-11-16",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.776,
+    "Dark Matter": 0.751,
+    "Phase Transitions": 0.744,
+    "GW": 0.344
+   },
+   "score": 0.776,
+   "best_topic": "Phase transitions & GWs",
+   "why": {
+    "keywords": {},
+    "similarity": 0.943
+   }
   },
   {
    "id": "3229286",
@@ -3197,7 +4445,19 @@
    ],
    "letter_urls": [],
    "created": "2026-11-16",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.656,
+    "Dark Matter": 0.606,
+    "Phase Transitions": 0.861,
+    "GW": 0.886
+   },
+   "score": 0.886,
+   "best_topic": "GW",
+   "why": {
+    "keywords": {},
+    "similarity": 0.935
+   }
   },
   {
    "id": "3229182",
@@ -3227,7 +4487,19 @@
    ],
    "letter_urls": [],
    "created": "2026-11-16",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.202,
+    "Dark Matter": 0.202,
+    "Phase Transitions": 0.11,
+    "GW": 0.492
+   },
+   "score": 0.492,
+   "best_topic": "GW",
+   "why": {
+    "keywords": {},
+    "similarity": 0.917
+   }
   },
   {
    "id": "3228911",
@@ -3257,7 +4529,19 @@
    ],
    "letter_urls": [],
    "created": "2026-11-16",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.678,
+    "Dark Matter": 0.675,
+    "Phase Transitions": 0.543,
+    "GW": 0.319
+   },
+   "score": 0.678,
+   "best_topic": "Phase transitions & GWs",
+   "why": {
+    "keywords": {},
+    "similarity": 0.939
+   }
   },
   {
    "id": "3228869",
@@ -3284,7 +4568,19 @@
    "apply_urls": [],
    "letter_urls": [],
    "created": "2026-11-16",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.467,
+    "Dark Matter": 0.309,
+    "Phase Transitions": 0.703,
+    "GW": 0.653
+   },
+   "score": 0.703,
+   "best_topic": "Phase Transitions",
+   "why": {
+    "keywords": {},
+    "similarity": 0.923
+   }
   },
   {
    "id": "3228867",
@@ -3315,7 +4611,19 @@
     "https://mperrint.web.cern.ch/Recruit/apply.php"
    ],
    "created": "2026-11-16",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.83,
+    "Dark Matter": 0.215,
+    "Phase Transitions": 0.145,
+    "GW": 0.58
+   },
+   "score": 0.83,
+   "best_topic": "Phase transitions & GWs",
+   "why": {
+    "keywords": {},
+    "similarity": 0.946
+   }
   },
   {
    "id": "3228866",
@@ -3348,7 +4656,19 @@
     "https://calls.ift.uam-csic.es/convocatoria/NjY="
    ],
    "created": "2026-11-16",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.88,
+    "Dark Matter": 0.59,
+    "Phase Transitions": 0.426,
+    "GW": 0.177
+   },
+   "score": 0.88,
+   "best_topic": "Phase transitions & GWs",
+   "why": {
+    "keywords": {},
+    "similarity": 0.95
+   }
   },
   {
    "id": "3228596",
@@ -3379,7 +4699,19 @@
    ],
    "letter_urls": [],
    "created": "2026-11-15",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.375,
+    "Dark Matter": 0.694,
+    "Phase Transitions": 0.779,
+    "GW": 0.729
+   },
+   "score": 0.779,
+   "best_topic": "Phase Transitions",
+   "why": {
+    "keywords": {},
+    "similarity": 0.926
+   }
   },
   {
    "id": "3228590",
@@ -3410,7 +4742,19 @@
    ],
    "letter_urls": [],
    "created": "2026-11-14",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.211,
+    "Dark Matter": 0.278,
+    "Phase Transitions": 0.871,
+    "GW": 0.517
+   },
+   "score": 0.871,
+   "best_topic": "Phase Transitions",
+   "why": {
+    "keywords": {},
+    "similarity": 0.928
+   }
   },
   {
    "id": "3228578",
@@ -3438,7 +4782,19 @@
    "apply_urls": [],
    "letter_urls": [],
    "created": "2026-11-14",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.142,
+    "Dark Matter": 0.12,
+    "Phase Transitions": 0.274,
+    "GW": 0.246
+   },
+   "score": 0.274,
+   "best_topic": "Phase Transitions",
+   "why": {
+    "keywords": {},
+    "similarity": 0.908
+   }
   },
   {
    "id": "3228577",
@@ -3470,7 +4826,19 @@
     "https://academicjobsonline.org/ajo/jobs/33276"
    ],
    "created": "2026-11-14",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.814,
+    "Dark Matter": 0.593,
+    "Phase Transitions": 0.978,
+    "GW": 0.937
+   },
+   "score": 0.978,
+   "best_topic": "Phase Transitions",
+   "why": {
+    "keywords": {},
+    "similarity": 0.939
+   }
   },
   {
    "id": "3228576",
@@ -3499,7 +4867,19 @@
    ],
    "letter_urls": [],
    "created": "2026-11-14",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.748,
+    "Dark Matter": 0.429,
+    "Phase Transitions": 0.902,
+    "GW": 0.83
+   },
+   "score": 0.902,
+   "best_topic": "Phase Transitions",
+   "why": {
+    "keywords": {},
+    "similarity": 0.931
+   }
   },
   {
    "id": "3228575",
@@ -3531,7 +4911,19 @@
     "https://academicjobsonline.org/ajo/HeDa/Math"
    ],
    "created": "2026-11-14",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.117,
+    "Dark Matter": 0.057,
+    "Phase Transitions": 0.252,
+    "GW": 0.192
+   },
+   "score": 0.252,
+   "best_topic": "Phase Transitions",
+   "why": {
+    "keywords": {},
+    "similarity": 0.906
+   }
   },
   {
    "id": "3228566",
@@ -3565,7 +4957,19 @@
    ],
    "letter_urls": [],
    "created": "2026-11-13",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.934,
+    "Dark Matter": 0.085,
+    "Phase Transitions": 0.107,
+    "GW": 0.161
+   },
+   "score": 0.934,
+   "best_topic": "Phase transitions & GWs",
+   "why": {
+    "keywords": {},
+    "similarity": 0.953
+   }
   },
   {
    "id": "3228565",
@@ -3594,7 +4998,19 @@
    ],
    "letter_urls": [],
    "created": "2026-11-13",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.24,
+    "Dark Matter": 0.249,
+    "Phase Transitions": 0.186,
+    "GW": 0.457
+   },
+   "score": 0.457,
+   "best_topic": "GW",
+   "why": {
+    "keywords": {},
+    "similarity": 0.915
+   }
   },
   {
    "id": "3228418",
@@ -3623,7 +5039,19 @@
    ],
    "letter_urls": [],
    "created": "2026-11-13",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.703,
+    "Dark Matter": 0.442,
+    "Phase Transitions": 0.492,
+    "GW": 0.555
+   },
+   "score": 0.703,
+   "best_topic": "Phase transitions & GWs",
+   "why": {
+    "keywords": {},
+    "similarity": 0.94
+   }
   },
   {
    "id": "3228417",
@@ -3652,7 +5080,19 @@
    ],
    "letter_urls": [],
    "created": "2026-11-13",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.17,
+    "Dark Matter": 0.293,
+    "Phase Transitions": 0.098,
+    "GW": 0.315
+   },
+   "score": 0.315,
+   "best_topic": "GW",
+   "why": {
+    "keywords": {},
+    "similarity": 0.91
+   }
   },
   {
    "id": "3228416",
@@ -3683,7 +5123,19 @@
    ],
    "letter_urls": [],
    "created": "2026-11-13",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.47,
+    "Dark Matter": 0.517,
+    "Phase Transitions": 0.735,
+    "GW": 0.688
+   },
+   "score": 0.735,
+   "best_topic": "Phase Transitions",
+   "why": {
+    "keywords": {},
+    "similarity": 0.924
+   }
   },
   {
    "id": "3227948",
@@ -3712,7 +5164,19 @@
    ],
    "letter_urls": [],
    "created": "2026-11-13",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.782,
+    "Dark Matter": 0.782,
+    "Phase Transitions": 0.833,
+    "GW": 0.498
+   },
+   "score": 0.833,
+   "best_topic": "Phase Transitions",
+   "why": {
+    "keywords": {},
+    "similarity": 0.927
+   }
   },
   {
    "id": "3227914",
@@ -3743,7 +5207,19 @@
    ],
    "letter_urls": [],
    "created": "2026-11-13",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.672,
+    "Dark Matter": 0.29,
+    "Phase Transitions": 0.423,
+    "GW": 0.167
+   },
+   "score": 0.672,
+   "best_topic": "Phase transitions & GWs",
+   "why": {
+    "keywords": {},
+    "similarity": 0.939
+   }
   },
   {
    "id": "3227844",
@@ -3770,7 +5246,19 @@
    "apply_urls": [],
    "letter_urls": [],
    "created": "2026-11-13",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.744,
+    "Dark Matter": 0.574,
+    "Phase Transitions": 0.874,
+    "GW": 0.221
+   },
+   "score": 0.874,
+   "best_topic": "Phase Transitions",
+   "why": {
+    "keywords": {},
+    "similarity": 0.928
+   }
   },
   {
    "id": "3227827",
@@ -3805,7 +5293,19 @@
     "https://academicjobsonline.org/ajo/jobs/33133"
    ],
    "created": "2026-11-13",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.319,
+    "Dark Matter": 0.625,
+    "Phase Transitions": 0.662,
+    "GW": 0.599
+   },
+   "score": 0.662,
+   "best_topic": "Phase Transitions",
+   "why": {
+    "keywords": {},
+    "similarity": 0.922
+   }
   },
   {
    "id": "3227787",
@@ -3835,7 +5335,19 @@
    "apply_urls": [],
    "letter_urls": [],
    "created": "2026-11-13",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.126,
+    "Dark Matter": 0.23,
+    "Phase Transitions": 0.022,
+    "GW": 0.306
+   },
+   "score": 0.306,
+   "best_topic": "GW",
+   "why": {
+    "keywords": {},
+    "similarity": 0.91
+   }
   },
   {
    "id": "3227544",
@@ -3869,7 +5381,19 @@
     "https://academicjobsonline.org/ajo/jobs/33426"
    ],
    "created": "2026-11-12",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.852,
+    "Dark Matter": 0.937,
+    "Phase Transitions": 0.962,
+    "GW": 0.896
+   },
+   "score": 0.962,
+   "best_topic": "Phase Transitions",
+   "why": {
+    "keywords": {},
+    "similarity": 0.939
+   }
   },
   {
    "id": "3227340",
@@ -3901,7 +5425,19 @@
    ],
    "letter_urls": [],
    "created": "2026-11-12",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.833,
+    "Dark Matter": 0.744,
+    "Phase Transitions": 0.934,
+    "GW": 0.89
+   },
+   "score": 0.934,
+   "best_topic": "Phase Transitions",
+   "why": {
+    "keywords": {},
+    "similarity": 0.935
+   }
   },
   {
    "id": "3227339",
@@ -3929,7 +5465,19 @@
    "apply_urls": [],
    "letter_urls": [],
    "created": "2026-11-12",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.341,
+    "Dark Matter": 0.167,
+    "Phase Transitions": 0.117,
+    "GW": 0.438
+   },
+   "score": 0.438,
+   "best_topic": "GW",
+   "why": {
+    "keywords": {},
+    "similarity": 0.915
+   }
   },
   {
    "id": "3227335",
@@ -3958,7 +5506,19 @@
    ],
    "letter_urls": [],
    "created": "2026-11-12",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.94,
+    "Dark Matter": 0.833,
+    "Phase Transitions": 0.814,
+    "GW": 0.845
+   },
+   "score": 0.94,
+   "best_topic": "Phase transitions & GWs",
+   "why": {
+    "keywords": {},
+    "similarity": 0.954
+   }
   },
   {
    "id": "3227319",
@@ -3993,7 +5553,19 @@
     "https://academicjobsonline.org/ajo/jobs/33399"
    ],
    "created": "2026-11-12",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.836,
+    "Dark Matter": 0.972,
+    "Phase Transitions": 0.95,
+    "GW": 0.909
+   },
+   "score": 0.972,
+   "best_topic": "Dark Matter",
+   "why": {
+    "keywords": {},
+    "similarity": 0.946
+   }
   },
   {
    "id": "3227318",
@@ -4024,7 +5596,19 @@
    ],
    "letter_urls": [],
    "created": "2026-11-12",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.587,
+    "Dark Matter": 0.196,
+    "Phase Transitions": 0.461,
+    "GW": 0.309
+   },
+   "score": 0.587,
+   "best_topic": "Phase transitions & GWs",
+   "why": {
+    "keywords": {},
+    "similarity": 0.935
+   }
   },
   {
    "id": "3227317",
@@ -4056,7 +5640,19 @@
    ],
    "letter_urls": [],
    "created": "2026-11-12",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.098,
+    "Dark Matter": 0.063,
+    "Phase Transitions": 0.047,
+    "GW": 0.032
+   },
+   "score": 0.098,
+   "best_topic": "Phase transitions & GWs",
+   "why": {
+    "keywords": {},
+    "similarity": 0.907
+   }
   },
   {
    "id": "3227306",
@@ -4087,7 +5683,19 @@
     "https://academicjobsonline.org/ajo/jobs/33415"
    ],
    "created": "2026-11-12",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.347,
+    "Dark Matter": 0.183,
+    "Phase Transitions": 0.271,
+    "GW": 0.353
+   },
+   "score": 0.353,
+   "best_topic": "GW",
+   "why": {
+    "keywords": {},
+    "similarity": 0.912
+   }
   },
   {
    "id": "3227141",
@@ -4115,7 +5723,19 @@
    "apply_urls": [],
    "letter_urls": [],
    "created": "2026-11-11",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.855,
+    "Dark Matter": 0.511,
+    "Phase Transitions": 0.189,
+    "GW": 0.666
+   },
+   "score": 0.855,
+   "best_topic": "Phase transitions & GWs",
+   "why": {
+    "keywords": {},
+    "similarity": 0.948
+   }
   },
   {
    "id": "3227121",
@@ -4143,7 +5763,19 @@
    "apply_urls": [],
    "letter_urls": [],
    "created": "2026-11-11",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.132,
+    "Dark Matter": 0.315,
+    "Phase Transitions": 0.243,
+    "GW": 0.145
+   },
+   "score": 0.315,
+   "best_topic": "Dark Matter",
+   "why": {
+    "keywords": {},
+    "similarity": 0.911
+   }
   },
   {
    "id": "3227094",
@@ -4177,7 +5809,19 @@
     "https://stonybrooku.taleo.net/careersection/2/jobdetail.ftl?job=2604198&tz=GMT-05%3A00&tzname=America%2FNew_York"
    ],
    "created": "2026-11-11",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.407,
+    "Dark Matter": 0.155,
+    "Phase Transitions": 0.132,
+    "GW": 0.142
+   },
+   "score": 0.407,
+   "best_topic": "Phase transitions & GWs",
+   "why": {
+    "keywords": {},
+    "similarity": 0.927
+   }
   },
   {
    "id": "3227083",
@@ -4219,7 +5863,19 @@
    "apply_urls": [],
    "letter_urls": [],
    "created": "2026-11-11",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.546,
+    "Dark Matter": 0.58,
+    "Phase Transitions": 0.59,
+    "GW": 0.615
+   },
+   "score": 0.615,
+   "best_topic": "GW",
+   "why": {
+    "keywords": {},
+    "similarity": 0.922
+   }
   },
   {
    "id": "3227082",
@@ -4253,7 +5909,19 @@
    ],
    "letter_urls": [],
    "created": "2026-11-11",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.65,
+    "Dark Matter": 0.697,
+    "Phase Transitions": 0.729,
+    "GW": 0.672
+   },
+   "score": 0.729,
+   "best_topic": "Phase Transitions",
+   "why": {
+    "keywords": {},
+    "similarity": 0.924
+   }
   },
   {
    "id": "3227079",
@@ -4283,7 +5951,19 @@
    ],
    "letter_urls": [],
    "created": "2026-11-11",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.574,
+    "Dark Matter": 0.678,
+    "Phase Transitions": 0.927,
+    "GW": 0.883
+   },
+   "score": 0.927,
+   "best_topic": "Phase Transitions",
+   "why": {
+    "keywords": {},
+    "similarity": 0.935
+   }
   },
   {
    "id": "3227078",
@@ -4316,7 +5996,19 @@
    ],
    "letter_urls": [],
    "created": "2026-11-11",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.603,
+    "Dark Matter": 0.89,
+    "Phase Transitions": 0.445,
+    "GW": 0.262
+   },
+   "score": 0.89,
+   "best_topic": "Dark Matter",
+   "why": {
+    "keywords": {},
+    "similarity": 0.936
+   }
   },
   {
    "id": "3226869",
@@ -4352,7 +6044,19 @@
     "https://academicjobsonline.org/ajo/jobs/33354"
    ],
    "created": "2026-11-11",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.918,
+    "Dark Matter": 0.334,
+    "Phase Transitions": 0.394,
+    "GW": 0.372
+   },
+   "score": 0.918,
+   "best_topic": "Phase transitions & GWs",
+   "why": {
+    "keywords": {},
+    "similarity": 0.952
+   }
   },
   {
    "id": "3226868",
@@ -4388,7 +6092,19 @@
     "https://academicjobsonline.org/ajo/jobs/33352"
    ],
    "created": "2026-11-11",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.584,
+    "Dark Matter": 0.621,
+    "Phase Transitions": 0.413,
+    "GW": 0.394
+   },
+   "score": 0.621,
+   "best_topic": "Dark Matter",
+   "why": {
+    "keywords": {},
+    "similarity": 0.924
+   }
   },
   {
    "id": "3226861",
@@ -4418,7 +6134,19 @@
    ],
    "letter_urls": [],
    "created": "2026-11-10",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.647,
+    "Dark Matter": 0.902,
+    "Phase Transitions": 0.647,
+    "GW": 0.801
+   },
+   "score": 0.902,
+   "best_topic": "Dark Matter",
+   "why": {
+    "keywords": {},
+    "similarity": 0.937
+   }
   },
   {
    "id": "3226834",
@@ -4457,7 +6185,19 @@
    "apply_urls": [],
    "letter_urls": [],
    "created": "2026-11-10",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.767,
+    "Dark Matter": 0.871,
+    "Phase Transitions": 0.852,
+    "GW": 0.953
+   },
+   "score": 0.953,
+   "best_topic": "GW",
+   "why": {
+    "keywords": {},
+    "similarity": 0.942
+   }
   },
   {
    "id": "3226779",
@@ -4486,7 +6226,19 @@
    ],
    "letter_urls": [],
    "created": "2026-11-10",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.199,
+    "Dark Matter": 0.284,
+    "Phase Transitions": 0.174,
+    "GW": 0.312
+   },
+   "score": 0.312,
+   "best_topic": "GW",
+   "why": {
+    "keywords": {},
+    "similarity": 0.91
+   }
   },
   {
    "id": "3226210",
@@ -4520,7 +6272,19 @@
     "https://academicjobsonline.org/ajo/jobs/33253"
    ],
    "created": "2026-11-10",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.42,
+    "Dark Matter": 0.259,
+    "Phase Transitions": 0.464,
+    "GW": 0.435
+   },
+   "score": 0.464,
+   "best_topic": "Phase Transitions",
+   "why": {
+    "keywords": {},
+    "similarity": 0.915
+   }
   },
   {
    "id": "3226174",
@@ -4552,7 +6316,19 @@
     "https://academicjobsonline.org/ajo/jobs/33225/apply"
    ],
    "created": "2026-11-09",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.013,
+    "Dark Matter": 0.022,
+    "Phase Transitions": 0.177,
+    "GW": 0.508
+   },
+   "score": 0.508,
+   "best_topic": "GW",
+   "why": {
+    "keywords": {},
+    "similarity": 0.917
+   }
   },
   {
    "id": "3225758",
@@ -4579,7 +6355,19 @@
    "apply_urls": [],
    "letter_urls": [],
    "created": "2026-11-09",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.249,
+    "Dark Matter": 0.265,
+    "Phase Transitions": 0.256,
+    "GW": 0.196
+   },
+   "score": 0.265,
+   "best_topic": "Dark Matter",
+   "why": {
+    "keywords": {},
+    "similarity": 0.909
+   }
   },
   {
    "id": "3225558",
@@ -4611,7 +6399,19 @@
     "https://www.mathjobs.org/jobs/list/29451"
    ],
    "created": "2026-11-08",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.104,
+    "Dark Matter": 0.413,
+    "Phase Transitions": 0.341,
+    "GW": 0.899
+   },
+   "score": 0.899,
+   "best_topic": "GW",
+   "why": {
+    "keywords": {},
+    "similarity": 0.937
+   }
   },
   {
    "id": "3225552",
@@ -4643,7 +6443,19 @@
    ],
    "letter_urls": [],
    "created": "2026-11-07",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.379,
+    "Dark Matter": 0.3,
+    "Phase Transitions": 0.574,
+    "GW": 0.521
+   },
+   "score": 0.574,
+   "best_topic": "Phase Transitions",
+   "why": {
+    "keywords": {},
+    "similarity": 0.918
+   }
   },
   {
    "id": "3225439",
@@ -4672,7 +6484,19 @@
    ],
    "letter_urls": [],
    "created": "2026-11-06",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.382,
+    "Dark Matter": 0.192,
+    "Phase Transitions": 0.085,
+    "GW": 0.483
+   },
+   "score": 0.483,
+   "best_topic": "GW",
+   "why": {
+    "keywords": {},
+    "similarity": 0.916
+   }
   },
   {
    "id": "3225407",
@@ -4702,7 +6526,19 @@
     "https://academicjobsonline.org/ajo/jobs/33358"
    ],
    "created": "2026-11-06",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.64,
+    "Dark Matter": 0.886,
+    "Phase Transitions": 0.905,
+    "GW": 0.915
+   },
+   "score": 0.915,
+   "best_topic": "GW",
+   "why": {
+    "keywords": {},
+    "similarity": 0.938
+   }
   },
   {
    "id": "3225405",
@@ -4730,7 +6566,19 @@
    "apply_urls": [],
    "letter_urls": [],
    "created": "2026-11-06",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.404,
+    "Dark Matter": 0.372,
+    "Phase Transitions": 0.798,
+    "GW": 0.139
+   },
+   "score": 0.798,
+   "best_topic": "Phase Transitions",
+   "why": {
+    "keywords": {},
+    "similarity": 0.926
+   }
   },
   {
    "id": "3225396",
@@ -4767,7 +6615,19 @@
     "https://academicjobsonline.org/ajo/jobs/33326"
    ],
    "created": "2026-11-06",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.58,
+    "Dark Matter": 0.722,
+    "Phase Transitions": 0.65,
+    "GW": 0.584
+   },
+   "score": 0.722,
+   "best_topic": "Dark Matter",
+   "why": {
+    "keywords": {},
+    "similarity": 0.927
+   }
   },
   {
    "id": "3225395",
@@ -4796,7 +6656,19 @@
    ],
    "letter_urls": [],
    "created": "2026-11-06",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.801,
+    "Dark Matter": 0.716,
+    "Phase Transitions": 0.435,
+    "GW": 0.76
+   },
+   "score": 0.801,
+   "best_topic": "Phase transitions & GWs",
+   "why": {
+    "keywords": {},
+    "similarity": 0.944
+   }
   },
   {
    "id": "3225295",
@@ -4828,7 +6700,19 @@
     "https://academicjobsonline.org/ajo/jobs/32558"
    ],
    "created": "2026-11-06",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.088,
+    "Dark Matter": 0.495,
+    "Phase Transitions": 0.375,
+    "GW": 0.946
+   },
+   "score": 0.946,
+   "best_topic": "GW",
+   "why": {
+    "keywords": {},
+    "similarity": 0.941
+   }
   },
   {
    "id": "3224107",
@@ -4859,7 +6743,19 @@
     "https://academicjobsonline.org/ajo/jobs/33245"
    ],
    "created": "2026-11-06",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.413,
+    "Dark Matter": 0.432,
+    "Phase Transitions": 0.24,
+    "GW": 0.284
+   },
+   "score": 0.432,
+   "best_topic": "Dark Matter",
+   "why": {
+    "keywords": {},
+    "similarity": 0.917
+   }
   },
   {
    "id": "3223147",
@@ -4891,7 +6787,19 @@
     "https://academicjobsonline.org/ajo/jobs/33336"
    ],
    "created": "2026-11-05",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.505,
+    "Dark Matter": 0.502,
+    "Phase Transitions": 0.495,
+    "GW": 0.158
+   },
+   "score": 0.505,
+   "best_topic": "Phase transitions & GWs",
+   "why": {
+    "keywords": {},
+    "similarity": 0.932
+   }
   },
   {
    "id": "3223142",
@@ -4918,7 +6826,19 @@
    "apply_urls": [],
    "letter_urls": [],
    "created": "2026-11-05",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.445,
+    "Dark Matter": 0.476,
+    "Phase Transitions": 0.287,
+    "GW": 0.259
+   },
+   "score": 0.476,
+   "best_topic": "Dark Matter",
+   "why": {
+    "keywords": {},
+    "similarity": 0.919
+   }
   },
   {
    "id": "3223141",
@@ -4946,7 +6866,19 @@
    "apply_urls": [],
    "letter_urls": [],
    "created": "2026-11-05",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.912,
+    "Dark Matter": 0.95,
+    "Phase Transitions": 0.842,
+    "GW": 0.874
+   },
+   "score": 0.95,
+   "best_topic": "Dark Matter",
+   "why": {
+    "keywords": {},
+    "similarity": 0.942
+   }
   },
   {
    "id": "3222744",
@@ -4978,7 +6910,19 @@
     "https://careers.msu.edu/jobs/postdoctoral-scholar-fixed-term-east-lansing-michigan-united-states-bec65303-8db5-49b2-bc49-9a69f03daabb"
    ],
    "created": "2026-11-04",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.221,
+    "Dark Matter": 0.407,
+    "Phase Transitions": 0.615,
+    "GW": 0.902
+   },
+   "score": 0.902,
+   "best_topic": "GW",
+   "why": {
+    "keywords": {},
+    "similarity": 0.938
+   }
   },
   {
    "id": "3222712",
@@ -5009,7 +6953,19 @@
    ],
    "letter_urls": [],
    "created": "2026-11-04",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.401,
+    "Dark Matter": 0.246,
+    "Phase Transitions": 0.754,
+    "GW": 0.7
+   },
+   "score": 0.754,
+   "best_topic": "Phase Transitions",
+   "why": {
+    "keywords": {},
+    "similarity": 0.925
+   }
   },
   {
    "id": "3222663",
@@ -5041,7 +6997,19 @@
     "https://academicjobsonline.org/ajo/jobs/32558"
    ],
    "created": "2026-11-04",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.29,
+    "Dark Matter": 0.385,
+    "Phase Transitions": 0.577,
+    "GW": 0.524
+   },
+   "score": 0.577,
+   "best_topic": "Phase Transitions",
+   "why": {
+    "keywords": {},
+    "similarity": 0.918
+   }
   },
   {
    "id": "3222662",
@@ -5070,7 +7038,19 @@
    ],
    "letter_urls": [],
    "created": "2026-11-04",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.653,
+    "Dark Matter": 0.634,
+    "Phase Transitions": 0.593,
+    "GW": 0.722
+   },
+   "score": 0.722,
+   "best_topic": "GW",
+   "why": {
+    "keywords": {},
+    "similarity": 0.925
+   }
   },
   {
    "id": "3222651",
@@ -5111,7 +7091,19 @@
    ],
    "letter_urls": [],
    "created": "2026-11-04",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.035,
+    "Dark Matter": 0.095,
+    "Phase Transitions": 0.095,
+    "GW": 0.237
+   },
+   "score": 0.237,
+   "best_topic": "GW",
+   "why": {
+    "keywords": {},
+    "similarity": 0.907
+   }
   },
   {
    "id": "3222647",
@@ -5140,7 +7132,19 @@
    ],
    "letter_urls": [],
    "created": "2026-11-04",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.268,
+    "Dark Matter": 0.319,
+    "Phase Transitions": 0.53,
+    "GW": 0.495
+   },
+   "score": 0.53,
+   "best_topic": "Phase Transitions",
+   "why": {
+    "keywords": {},
+    "similarity": 0.917
+   }
   },
   {
    "id": "3222096",
@@ -5171,7 +7175,19 @@
    "apply_urls": [],
    "letter_urls": [],
    "created": "2026-11-03",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.987,
+    "Dark Matter": 0.987,
+    "Phase Transitions": 0.981,
+    "GW": 0.959
+   },
+   "score": 0.987,
+   "best_topic": "Phase transitions & GWs",
+   "why": {
+    "keywords": {},
+    "similarity": 0.959
+   }
   },
   {
    "id": "3222095",
@@ -5202,7 +7218,19 @@
    "apply_urls": [],
    "letter_urls": [],
    "created": "2026-11-03",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.959,
+    "Dark Matter": 0.965,
+    "Phase Transitions": 0.956,
+    "GW": 0.924
+   },
+   "score": 0.965,
+   "best_topic": "Dark Matter",
+   "why": {
+    "keywords": {},
+    "similarity": 0.945
+   }
   },
   {
    "id": "3222091",
@@ -5237,7 +7265,19 @@
     "https://academicjobsonline.org/ajo/jobs/33198"
    ],
    "created": "2026-11-03",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.628,
+    "Dark Matter": 0.795,
+    "Phase Transitions": 0.804,
+    "GW": 0.751
+   },
+   "score": 0.804,
+   "best_topic": "Phase Transitions",
+   "why": {
+    "keywords": {},
+    "similarity": 0.926
+   }
   },
   {
    "id": "3222029",
@@ -5268,7 +7308,19 @@
     "https://www.jobs.cmich.edu/postings/45656"
    ],
    "created": "2026-11-03",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.473,
+    "Dark Matter": 0.785,
+    "Phase Transitions": 0.385,
+    "GW": 0.707
+   },
+   "score": 0.785,
+   "best_topic": "Dark Matter",
+   "why": {
+    "keywords": {},
+    "similarity": 0.93
+   }
   },
   {
    "id": "3222007",
@@ -5301,7 +7353,19 @@
    ],
    "letter_urls": [],
    "created": "2026-11-03",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.028,
+    "Dark Matter": 0.009,
+    "Phase Transitions": 0.035,
+    "GW": 0.003
+   },
+   "score": 0.035,
+   "best_topic": "Phase Transitions",
+   "why": {
+    "keywords": {},
+    "similarity": 0.88
+   }
   },
   {
    "id": "3221916",
@@ -5333,7 +7397,19 @@
    ],
    "letter_urls": [],
    "created": "2026-11-03",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.533,
+    "Dark Matter": 0.65,
+    "Phase Transitions": 0.893,
+    "GW": 0.855
+   },
+   "score": 0.893,
+   "best_topic": "Phase Transitions",
+   "why": {
+    "keywords": {},
+    "similarity": 0.93
+   }
   },
   {
    "id": "3221915",
@@ -5365,7 +7441,19 @@
    ],
    "letter_urls": [],
    "created": "2026-11-03",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.218,
+    "Dark Matter": 0.42,
+    "Phase Transitions": 0.599,
+    "GW": 0.527
+   },
+   "score": 0.599,
+   "best_topic": "Phase Transitions",
+   "why": {
+    "keywords": {},
+    "similarity": 0.918
+   }
   },
   {
    "id": "3221914",
@@ -5396,7 +7484,19 @@
    "apply_urls": [],
    "letter_urls": [],
    "created": "2026-11-03",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.707,
+    "Dark Matter": 0.565,
+    "Phase Transitions": 0.757,
+    "GW": 0.612
+   },
+   "score": 0.757,
+   "best_topic": "Phase Transitions",
+   "why": {
+    "keywords": {},
+    "similarity": 0.925
+   }
   },
   {
    "id": "3221541",
@@ -5427,7 +7527,19 @@
     "https://academicjobsonline.org/ajo/jobs/33290"
    ],
    "created": "2026-11-02",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.476,
+    "Dark Matter": 0.757,
+    "Phase Transitions": 0.517,
+    "GW": 0.476
+   },
+   "score": 0.757,
+   "best_topic": "Dark Matter",
+   "why": {
+    "keywords": {},
+    "similarity": 0.929
+   }
   },
   {
    "id": "3221537",
@@ -5454,7 +7566,19 @@
    "apply_urls": [],
    "letter_urls": [],
    "created": "2026-11-02",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.136,
+    "Dark Matter": 0.145,
+    "Phase Transitions": 0.066,
+    "GW": 0.227
+   },
+   "score": 0.227,
+   "best_topic": "GW",
+   "why": {
+    "keywords": {},
+    "similarity": 0.907
+   }
   },
   {
    "id": "3221534",
@@ -5483,7 +7607,19 @@
     "https://academicjobsonline.org/ajo/edelivery/6427"
    ],
    "created": "2026-11-02",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.479,
+    "Dark Matter": 0.681,
+    "Phase Transitions": 0.514,
+    "GW": 0.432
+   },
+   "score": 0.681,
+   "best_topic": "Dark Matter",
+   "why": {
+    "keywords": {},
+    "similarity": 0.926
+   }
   },
   {
    "id": "3221533",
@@ -5513,7 +7649,19 @@
     "https://academicjobsonline.org/ajo/edelivery/6427"
    ],
    "created": "2026-11-02",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.274,
+    "Dark Matter": 0.539,
+    "Phase Transitions": 0.382,
+    "GW": 0.334
+   },
+   "score": 0.539,
+   "best_topic": "Dark Matter",
+   "why": {
+    "keywords": {},
+    "similarity": 0.921
+   }
   },
   {
    "id": "3221532",
@@ -5547,7 +7695,19 @@
     "https://academicjobsonline.org/ajo/jobs/33283"
    ],
    "created": "2026-11-02",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.741,
+    "Dark Matter": 0.943,
+    "Phase Transitions": 0.546,
+    "GW": 0.741
+   },
+   "score": 0.943,
+   "best_topic": "Dark Matter",
+   "why": {
+    "keywords": {},
+    "similarity": 0.942
+   }
   },
   {
    "id": "3221126",
@@ -5578,7 +7738,19 @@
     "https://academicjobsonline.org/ajo/jobs/33188"
    ],
    "created": "2026-11-02",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.811,
+    "Dark Matter": 0.864,
+    "Phase Transitions": 0.606,
+    "GW": 0.502
+   },
+   "score": 0.864,
+   "best_topic": "Dark Matter",
+   "why": {
+    "keywords": {},
+    "similarity": 0.935
+   }
   },
   {
    "id": "3221097",
@@ -5607,7 +7779,19 @@
     "https://academicjobsonline.org/ajo/jobs/33264"
    ],
    "created": "2026-11-02",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.555,
+    "Dark Matter": 0.461,
+    "Phase Transitions": 0.625,
+    "GW": 0.486
+   },
+   "score": 0.625,
+   "best_topic": "Phase Transitions",
+   "why": {
+    "keywords": {},
+    "similarity": 0.919
+   }
   },
   {
    "id": "3221095",
@@ -5636,7 +7820,19 @@
    ],
    "letter_urls": [],
    "created": "2026-11-02",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.498,
+    "Dark Matter": 0.874,
+    "Phase Transitions": 0.306,
+    "GW": 0.662
+   },
+   "score": 0.874,
+   "best_topic": "Dark Matter",
+   "why": {
+    "keywords": {},
+    "similarity": 0.936
+   }
   },
   {
    "id": "3220954",
@@ -5669,7 +7865,19 @@
     "https://academicjobsonline.org/ajo/jobs/33306"
    ],
    "created": "2026-11-01",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.571,
+    "Dark Matter": 0.615,
+    "Phase Transitions": 0.388,
+    "GW": 0.341
+   },
+   "score": 0.615,
+   "best_topic": "Dark Matter",
+   "why": {
+    "keywords": {},
+    "similarity": 0.923
+   }
   },
   {
    "id": "3220940",
@@ -5700,7 +7908,19 @@
    ],
    "letter_urls": [],
    "created": "2026-11-01",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.991,
+    "Dark Matter": 0.467,
+    "Phase Transitions": 0.552,
+    "GW": 0.328
+   },
+   "score": 0.991,
+   "best_topic": "Phase transitions & GWs",
+   "why": {
+    "keywords": {},
+    "similarity": 0.96
+   }
   },
   {
    "id": "3220936",
@@ -5732,7 +7952,19 @@
    "apply_urls": [],
    "letter_urls": [],
    "created": "2026-11-01",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.306,
+    "Dark Matter": 0.568,
+    "Phase Transitions": 0.432,
+    "GW": 0.24
+   },
+   "score": 0.568,
+   "best_topic": "Dark Matter",
+   "why": {
+    "keywords": {},
+    "similarity": 0.922
+   }
   },
   {
    "id": "3220935",
@@ -5762,7 +7994,19 @@
    ],
    "letter_urls": [],
    "created": "2026-11-01",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.845,
+    "Dark Matter": 0.653,
+    "Phase Transitions": 0.508,
+    "GW": 0.59
+   },
+   "score": 0.845,
+   "best_topic": "Phase transitions & GWs",
+   "why": {
+    "keywords": {},
+    "similarity": 0.947
+   }
   },
   {
    "id": "3220930",
@@ -5797,7 +8041,19 @@
     "https://academicjobsonline.org/ajo/jobs/33304"
    ],
    "created": "2026-11-01",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.751,
+    "Dark Matter": 0.811,
+    "Phase Transitions": 0.621,
+    "GW": 0.375
+   },
+   "score": 0.811,
+   "best_topic": "Dark Matter",
+   "why": {
+    "keywords": {},
+    "similarity": 0.931
+   }
   },
   {
    "id": "3220858",
@@ -5831,7 +8087,19 @@
     "https://academicjobsonline.org/ajo/jobs/33303"
    ],
    "created": "2026-10-31",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.95,
+    "Dark Matter": 0.981,
+    "Phase Transitions": 0.968,
+    "GW": 0.927
+   },
+   "score": 0.981,
+   "best_topic": "Dark Matter",
+   "why": {
+    "keywords": {},
+    "similarity": 0.948
+   }
   },
   {
    "id": "3220857",
@@ -5862,7 +8130,19 @@
    "apply_urls": [],
    "letter_urls": [],
    "created": "2026-10-31",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.101,
+    "Dark Matter": 0.132,
+    "Phase Transitions": 0.259,
+    "GW": 0.117
+   },
+   "score": 0.259,
+   "best_topic": "Phase Transitions",
+   "why": {
+    "keywords": {},
+    "similarity": 0.907
+   }
   },
   {
    "id": "3220856",
@@ -5892,7 +8172,19 @@
    "apply_urls": [],
    "letter_urls": [],
    "created": "2026-10-31",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.612,
+    "Dark Matter": 0.896,
+    "Phase Transitions": 0.776,
+    "GW": 0.726
+   },
+   "score": 0.896,
+   "best_topic": "Dark Matter",
+   "why": {
+    "keywords": {},
+    "similarity": 0.937
+   }
   },
   {
    "id": "3220855",
@@ -5923,7 +8215,19 @@
    ],
    "letter_urls": [],
    "created": "2026-10-31",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.328,
+    "Dark Matter": 0.388,
+    "Phase Transitions": 0.356,
+    "GW": 0.325
+   },
+   "score": 0.388,
+   "best_topic": "Dark Matter",
+   "why": {
+    "keywords": {},
+    "similarity": 0.915
+   }
   },
   {
    "id": "3220839",
@@ -5956,7 +8260,19 @@
    ],
    "letter_urls": [],
    "created": "2026-10-31",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.517,
+    "Dark Matter": 0.101,
+    "Phase Transitions": 0.104,
+    "GW": 0.041
+   },
+   "score": 0.517,
+   "best_topic": "Phase transitions & GWs",
+   "why": {
+    "keywords": {},
+    "similarity": 0.932
+   }
   },
   {
    "id": "3220838",
@@ -5994,7 +8310,19 @@
     "https://academicjobsonline.org/ajo/jobs/33299"
    ],
    "created": "2026-10-31",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.606,
+    "Dark Matter": 0.893,
+    "Phase Transitions": 0.319,
+    "GW": 0.442
+   },
+   "score": 0.893,
+   "best_topic": "Dark Matter",
+   "why": {
+    "keywords": {},
+    "similarity": 0.936
+   }
   },
   {
    "id": "3220789",
@@ -6022,7 +8350,19 @@
    "apply_urls": [],
    "letter_urls": [],
    "created": "2026-10-30",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.905,
+    "Dark Matter": 0.975,
+    "Phase Transitions": 0.937,
+    "GW": 0.956
+   },
+   "score": 0.975,
+   "best_topic": "Dark Matter",
+   "why": {
+    "keywords": {},
+    "similarity": 0.947
+   }
   },
   {
    "id": "3220702",
@@ -6049,7 +8389,19 @@
    "apply_urls": [],
    "letter_urls": [],
    "created": "2026-10-30",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.016,
+    "Dark Matter": 0.019,
+    "Phase Transitions": 0.013,
+    "GW": 0.0
+   },
+   "score": 0.019,
+   "best_topic": "Dark Matter",
+   "why": {
+    "keywords": {},
+    "similarity": 0.871
+   }
   },
   {
    "id": "3220300",
@@ -6078,7 +8430,19 @@
    ],
    "letter_urls": [],
    "created": "2026-10-30",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.454,
+    "Dark Matter": 0.344,
+    "Phase Transitions": 0.855,
+    "GW": 0.782
+   },
+   "score": 0.855,
+   "best_topic": "Phase Transitions",
+   "why": {
+    "keywords": {},
+    "similarity": 0.928
+   }
   },
   {
    "id": "3220012",
@@ -6109,7 +8473,19 @@
     "https://academicjobsonline.org/ajo/jobs/33287"
    ],
    "created": "2026-10-30",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.968,
+    "Dark Matter": 0.905,
+    "Phase Transitions": 0.94,
+    "GW": 0.893
+   },
+   "score": 0.968,
+   "best_topic": "Phase transitions & GWs",
+   "why": {
+    "keywords": {},
+    "similarity": 0.958
+   }
   },
   {
    "id": "3219991",
@@ -6144,7 +8520,19 @@
    ],
    "letter_urls": [],
    "created": "2026-10-30",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.438,
+    "Dark Matter": 0.177,
+    "Phase Transitions": 0.451,
+    "GW": 0.426
+   },
+   "score": 0.451,
+   "best_topic": "Phase Transitions",
+   "why": {
+    "keywords": {},
+    "similarity": 0.915
+   }
   },
   {
    "id": "3219980",
@@ -6175,7 +8563,19 @@
    ],
    "letter_urls": [],
    "created": "2026-10-29",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.047,
+    "Dark Matter": 0.05,
+    "Phase Transitions": 0.12,
+    "GW": 0.088
+   },
+   "score": 0.12,
+   "best_topic": "Phase Transitions",
+   "why": {
+    "keywords": {},
+    "similarity": 0.898
+   }
   },
   {
    "id": "3219979",
@@ -6205,7 +8605,19 @@
    ],
    "letter_urls": [],
    "created": "2026-10-29",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.577,
+    "Dark Matter": 0.773,
+    "Phase Transitions": 0.789,
+    "GW": 0.735
+   },
+   "score": 0.789,
+   "best_topic": "Phase Transitions",
+   "why": {
+    "keywords": {},
+    "similarity": 0.926
+   }
   },
   {
    "id": "3219867",
@@ -6236,7 +8648,19 @@
     "https://academicjobsonline.org/ajo/jobs/32558"
    ],
    "created": "2026-10-29",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.391,
+    "Dark Matter": 0.35,
+    "Phase Transitions": 0.328,
+    "GW": 0.467
+   },
+   "score": 0.467,
+   "best_topic": "GW",
+   "why": {
+    "keywords": {},
+    "similarity": 0.916
+   }
   },
   {
    "id": "3219826",
@@ -6271,7 +8695,19 @@
     "https://academicjobsonline.org/ajo/jobs/33254"
    ],
    "created": "2026-10-29",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.798,
+    "Dark Matter": 0.839,
+    "Phase Transitions": 0.943,
+    "GW": 0.968
+   },
+   "score": 0.968,
+   "best_topic": "GW",
+   "why": {
+    "keywords": {},
+    "similarity": 0.943
+   }
   },
   {
    "id": "3219824",
@@ -6302,7 +8738,19 @@
    ],
    "letter_urls": [],
    "created": "2026-10-28",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.495,
+    "Dark Matter": 0.281,
+    "Phase Transitions": 0.416,
+    "GW": 0.397
+   },
+   "score": 0.495,
+   "best_topic": "Phase transitions & GWs",
+   "why": {
+    "keywords": {},
+    "similarity": 0.931
+   }
   },
   {
    "id": "3219812",
@@ -6333,7 +8781,19 @@
     "https://academicjobsonline.org/ajo/jobs/33259"
    ],
    "created": "2026-10-28",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.675,
+    "Dark Matter": 0.855,
+    "Phase Transitions": 0.975,
+    "GW": 0.931
+   },
+   "score": 0.975,
+   "best_topic": "Phase Transitions",
+   "why": {
+    "keywords": {},
+    "similarity": 0.939
+   }
   },
   {
    "id": "3219606",
@@ -6370,7 +8830,19 @@
     "https://academicjobsonline.org/ajo/jobs/33249"
    ],
    "created": "2026-10-28",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.539,
+    "Dark Matter": 0.82,
+    "Phase Transitions": 0.773,
+    "GW": 0.719
+   },
+   "score": 0.82,
+   "best_topic": "Dark Matter",
+   "why": {
+    "keywords": {},
+    "similarity": 0.932
+   }
   },
   {
    "id": "3219285",
@@ -6398,7 +8870,19 @@
    "apply_urls": [],
    "letter_urls": [],
    "created": "2026-10-28",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.978,
+    "Dark Matter": 0.394,
+    "Phase Transitions": 0.158,
+    "GW": 0.155
+   },
+   "score": 0.978,
+   "best_topic": "Phase transitions & GWs",
+   "why": {
+    "keywords": {},
+    "similarity": 0.958
+   }
   },
   {
    "id": "3219266",
@@ -6427,7 +8911,19 @@
    "apply_urls": [],
    "letter_urls": [],
    "created": "2026-10-28",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.082,
+    "Dark Matter": 0.025,
+    "Phase Transitions": 0.041,
+    "GW": 0.186
+   },
+   "score": 0.186,
+   "best_topic": "GW",
+   "why": {
+    "keywords": {},
+    "similarity": 0.905
+   }
   },
   {
    "id": "3219260",
@@ -6459,7 +8955,19 @@
     "https://academicjobsonline.org/ajo/jobs/33243"
    ],
    "created": "2026-10-27",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.483,
+    "Dark Matter": 0.637,
+    "Phase Transitions": 0.489,
+    "GW": 0.407
+   },
+   "score": 0.637,
+   "best_topic": "Dark Matter",
+   "why": {
+    "keywords": {},
+    "similarity": 0.924
+   }
   },
   {
    "id": "3219188",
@@ -6488,7 +8996,19 @@
    "apply_urls": [],
    "letter_urls": [],
    "created": "2026-10-27",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.685,
+    "Dark Matter": 0.584,
+    "Phase Transitions": 0.751,
+    "GW": 0.697
+   },
+   "score": 0.751,
+   "best_topic": "Phase Transitions",
+   "why": {
+    "keywords": {},
+    "similarity": 0.925
+   }
   },
   {
    "id": "3218307",
@@ -6520,7 +9040,19 @@
     "https://academicjobsonline.org/ajo/jobs/33221"
    ],
    "created": "2026-10-23",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.224,
+    "Dark Matter": 0.211,
+    "Phase Transitions": 0.18,
+    "GW": 0.12
+   },
+   "score": 0.224,
+   "best_topic": "Phase transitions & GWs",
+   "why": {
+    "keywords": {},
+    "similarity": 0.919
+   }
   },
   {
    "id": "3218253",
@@ -6556,7 +9088,19 @@
     "https://academicjobsonline.org/ajo/jobs/33210"
    ],
    "created": "2026-10-23",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.817,
+    "Dark Matter": 0.817,
+    "Phase Transitions": 0.965,
+    "GW": 0.921
+   },
+   "score": 0.965,
+   "best_topic": "Phase Transitions",
+   "why": {
+    "keywords": {},
+    "similarity": 0.939
+   }
   },
   {
    "id": "3218252",
@@ -6592,7 +9136,19 @@
     "https://academicjobsonline.org/ajo/jobs/33211"
    ],
    "created": "2026-10-23",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.71,
+    "Dark Matter": 0.713,
+    "Phase Transitions": 0.896,
+    "GW": 0.82
+   },
+   "score": 0.896,
+   "best_topic": "Phase Transitions",
+   "why": {
+    "keywords": {},
+    "similarity": 0.931
+   }
   },
   {
    "id": "3218241",
@@ -6622,7 +9178,19 @@
    "apply_urls": [],
    "letter_urls": [],
    "created": "2026-10-23",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.091,
+    "Dark Matter": 0.073,
+    "Phase Transitions": 0.142,
+    "GW": 0.164
+   },
+   "score": 0.164,
+   "best_topic": "GW",
+   "why": {
+    "keywords": {},
+    "similarity": 0.904
+   }
   },
   {
    "id": "3218240",
@@ -6651,7 +9219,19 @@
    "apply_urls": [],
    "letter_urls": [],
    "created": "2026-10-23",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.06,
+    "Dark Matter": 0.076,
+    "Phase Transitions": 0.101,
+    "GW": 0.063
+   },
+   "score": 0.101,
+   "best_topic": "Phase Transitions",
+   "why": {
+    "keywords": {},
+    "similarity": 0.894
+   }
   },
   {
    "id": "3217922",
@@ -6678,7 +9258,19 @@
    "apply_urls": [],
    "letter_urls": [],
    "created": "2026-10-23",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.192,
+    "Dark Matter": 0.151,
+    "Phase Transitions": 0.284,
+    "GW": 0.265
+   },
+   "score": 0.284,
+   "best_topic": "Phase Transitions",
+   "why": {
+    "keywords": {},
+    "similarity": 0.908
+   }
   },
   {
    "id": "3217911",
@@ -6707,7 +9299,19 @@
    ],
    "letter_urls": [],
    "created": "2026-10-22",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.196,
+    "Dark Matter": 0.571,
+    "Phase Transitions": 0.688,
+    "GW": 0.978
+   },
+   "score": 0.978,
+   "best_topic": "GW",
+   "why": {
+    "keywords": {},
+    "similarity": 0.944
+   }
   },
   {
    "id": "3217505",
@@ -6738,7 +9342,19 @@
     "https://academicjobsonline.org/ajo/jobs/33196"
    ],
    "created": "2026-10-22",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.789,
+    "Dark Matter": 0.849,
+    "Phase Transitions": 0.644,
+    "GW": 0.514
+   },
+   "score": 0.849,
+   "best_topic": "Dark Matter",
+   "why": {
+    "keywords": {},
+    "similarity": 0.933
+   }
   },
   {
    "id": "3217504",
@@ -6769,7 +9385,19 @@
     "https://academicjobsonline.org/ajo/jobs/33195"
    ],
    "created": "2026-10-22",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.637,
+    "Dark Matter": 0.691,
+    "Phase Transitions": 0.609,
+    "GW": 0.382
+   },
+   "score": 0.691,
+   "best_topic": "Dark Matter",
+   "why": {
+    "keywords": {},
+    "similarity": 0.926
+   }
   },
   {
    "id": "3217210",
@@ -6803,7 +9431,19 @@
     "https://academicjobsonline.org/ajo/edelivery/5490"
    ],
    "created": "2026-10-22",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.297,
+    "Dark Matter": 0.741,
+    "Phase Transitions": 0.448,
+    "GW": 0.423
+   },
+   "score": 0.741,
+   "best_topic": "Dark Matter",
+   "why": {
+    "keywords": {},
+    "similarity": 0.928
+   }
   },
   {
    "id": "3217080",
@@ -6833,7 +9473,19 @@
    "apply_urls": [],
    "letter_urls": [],
    "created": "2026-10-21",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.874,
+    "Dark Matter": 0.88,
+    "Phase Transitions": 0.953,
+    "GW": 0.912
+   },
+   "score": 0.953,
+   "best_topic": "Phase Transitions",
+   "why": {
+    "keywords": {},
+    "similarity": 0.938
+   }
   },
   {
    "id": "3217024",
@@ -6865,7 +9517,19 @@
     "https://academicjobsonline.org/ajo/jobs/32880"
    ],
    "created": "2026-10-21",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.502,
+    "Dark Matter": 0.666,
+    "Phase Transitions": 0.669,
+    "GW": 0.618
+   },
+   "score": 0.669,
+   "best_topic": "Phase Transitions",
+   "why": {
+    "keywords": {},
+    "similarity": 0.922
+   }
   },
   {
    "id": "3216444",
@@ -6898,7 +9562,19 @@
    ],
    "letter_urls": [],
    "created": "2026-10-20",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.89,
+    "Dark Matter": 0.861,
+    "Phase Transitions": 0.883,
+    "GW": 0.798
+   },
+   "score": 0.89,
+   "best_topic": "Phase transitions & GWs",
+   "why": {
+    "keywords": {},
+    "similarity": 0.95
+   }
   },
   {
    "id": "3216434",
@@ -6928,7 +9604,19 @@
    ],
    "letter_urls": [],
    "created": "2026-10-20",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.792,
+    "Dark Matter": 0.858,
+    "Phase Transitions": 0.801,
+    "GW": 0.965
+   },
+   "score": 0.965,
+   "best_topic": "GW",
+   "why": {
+    "keywords": {},
+    "similarity": 0.943
+   }
   },
   {
    "id": "3216433",
@@ -6958,7 +9646,19 @@
    ],
    "letter_urls": [],
    "created": "2026-10-20",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.877,
+    "Dark Matter": 0.931,
+    "Phase Transitions": 0.918,
+    "GW": 0.994
+   },
+   "score": 0.994,
+   "best_topic": "GW",
+   "why": {
+    "keywords": {},
+    "similarity": 0.95
+   }
   },
   {
    "id": "3216411",
@@ -6986,7 +9686,19 @@
    "apply_urls": [],
    "letter_urls": [],
    "created": "2026-10-20",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.334,
+    "Dark Matter": 0.208,
+    "Phase Transitions": 0.202,
+    "GW": 0.114
+   },
+   "score": 0.334,
+   "best_topic": "Phase transitions & GWs",
+   "why": {
+    "keywords": {},
+    "similarity": 0.924
+   }
   },
   {
    "id": "3216352",
@@ -7015,7 +9727,19 @@
    ],
    "letter_urls": [],
    "created": "2026-10-20",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.738,
+    "Dark Matter": 0.738,
+    "Phase Transitions": 0.89,
+    "GW": 0.817
+   },
+   "score": 0.89,
+   "best_topic": "Phase Transitions",
+   "why": {
+    "keywords": {},
+    "similarity": 0.93
+   }
   },
   {
    "id": "3216124",
@@ -7052,7 +9776,19 @@
     "https://academicjobsonline.org/ajo/jobs/33134"
    ],
    "created": "2026-10-20",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.716,
+    "Dark Matter": 0.659,
+    "Phase Transitions": 0.808,
+    "GW": 0.754
+   },
+   "score": 0.808,
+   "best_topic": "Phase Transitions",
+   "why": {
+    "keywords": {},
+    "similarity": 0.926
+   }
   },
   {
    "id": "3216122",
@@ -7084,7 +9820,19 @@
     "https://academicjobsonline.org/ajo/jobs/33141"
    ],
    "created": "2026-10-19",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.956,
+    "Dark Matter": 0.883,
+    "Phase Transitions": 0.987,
+    "GW": 0.972
+   },
+   "score": 0.987,
+   "best_topic": "Phase Transitions",
+   "why": {
+    "keywords": {},
+    "similarity": 0.943
+   }
   },
   {
    "id": "3216099",
@@ -7114,7 +9862,19 @@
    ],
    "letter_urls": [],
    "created": "2026-10-19",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.953,
+    "Dark Matter": 0.662,
+    "Phase Transitions": 0.716,
+    "GW": 0.659
+   },
+   "score": 0.953,
+   "best_topic": "Phase transitions & GWs",
+   "why": {
+    "keywords": {},
+    "similarity": 0.955
+   }
   },
   {
    "id": "3216098",
@@ -7147,7 +9907,19 @@
     "https://academicjobsonline.org/ajo/jobs/33128"
    ],
    "created": "2026-10-19",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.076,
+    "Dark Matter": 0.11,
+    "Phase Transitions": 0.126,
+    "GW": 0.044
+   },
+   "score": 0.126,
+   "best_topic": "Phase Transitions",
+   "why": {
+    "keywords": {},
+    "similarity": 0.898
+   }
   },
   {
    "id": "3215792",
@@ -7177,7 +9949,19 @@
    ],
    "letter_urls": [],
    "created": "2026-10-19",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.842,
+    "Dark Matter": 0.909,
+    "Phase Transitions": 0.795,
+    "GW": 0.789
+   },
+   "score": 0.909,
+   "best_topic": "Dark Matter",
+   "why": {
+    "keywords": {},
+    "similarity": 0.938
+   }
   },
   {
    "id": "3215730",
@@ -7207,7 +9991,19 @@
    ],
    "letter_urls": [],
    "created": "2026-10-17",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.558,
+    "Dark Matter": 0.612,
+    "Phase Transitions": 0.886,
+    "GW": 0.814
+   },
+   "score": 0.886,
+   "best_topic": "Phase Transitions",
+   "why": {
+    "keywords": {},
+    "similarity": 0.93
+   }
   },
   {
    "id": "3215724",
@@ -7238,7 +10034,19 @@
    ],
    "letter_urls": [],
    "created": "2026-10-17",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.281,
+    "Dark Matter": 0.227,
+    "Phase Transitions": 0.539,
+    "GW": 0.322
+   },
+   "score": 0.539,
+   "best_topic": "Phase Transitions",
+   "why": {
+    "keywords": {},
+    "similarity": 0.917
+   }
   },
   {
    "id": "3215692",
@@ -7269,7 +10077,19 @@
     "https://academicjobsonline.org/ajo/jobs/33109"
    ],
    "created": "2026-10-16",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.369,
+    "Dark Matter": 0.331,
+    "Phase Transitions": 0.36,
+    "GW": 0.293
+   },
+   "score": 0.369,
+   "best_topic": "Phase transitions & GWs",
+   "why": {
+    "keywords": {},
+    "similarity": 0.925
+   }
   },
   {
    "id": "3215405",
@@ -7301,7 +10121,19 @@
    ],
    "letter_urls": [],
    "created": "2026-10-16",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.754,
+    "Dark Matter": 0.946,
+    "Phase Transitions": 0.7,
+    "GW": 0.811
+   },
+   "score": 0.946,
+   "best_topic": "Dark Matter",
+   "why": {
+    "keywords": {},
+    "similarity": 0.942
+   }
   },
   {
    "id": "3214936",
@@ -7329,7 +10161,19 @@
    "apply_urls": [],
    "letter_urls": [],
    "created": "2026-10-15",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.388,
+    "Dark Matter": 0.341,
+    "Phase Transitions": 0.719,
+    "GW": 0.101
+   },
+   "score": 0.719,
+   "best_topic": "Phase Transitions",
+   "why": {
+    "keywords": {},
+    "similarity": 0.924
+   }
   },
   {
    "id": "3214851",
@@ -7370,7 +10214,19 @@
     "https://academicjobsonline.org/ajo/jobs/33023"
    ],
    "created": "2026-10-14",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.079,
+    "Dark Matter": 0.186,
+    "Phase Transitions": 0.533,
+    "GW": 0.621
+   },
+   "score": 0.621,
+   "best_topic": "GW",
+   "why": {
+    "keywords": {},
+    "similarity": 0.922
+   }
   },
   {
    "id": "3214626",
@@ -7398,7 +10254,19 @@
    "apply_urls": [],
    "letter_urls": [],
    "created": "2026-10-14",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.322,
+    "Dark Matter": 0.347,
+    "Phase Transitions": 0.707,
+    "GW": 0.281
+   },
+   "score": 0.707,
+   "best_topic": "Phase Transitions",
+   "why": {
+    "keywords": {},
+    "similarity": 0.923
+   }
   },
   {
    "id": "3214617",
@@ -7433,7 +10301,19 @@
     "https://academicjobsonline.org/ajo/jobs/33080"
    ],
    "created": "2026-10-14",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.271,
+    "Dark Matter": 0.505,
+    "Phase Transitions": 0.634,
+    "GW": 0.858
+   },
+   "score": 0.858,
+   "best_topic": "GW",
+   "why": {
+    "keywords": {},
+    "similarity": 0.933
+   }
   },
   {
    "id": "3213976",
@@ -7469,7 +10349,19 @@
     "https://academicjobsonline.org/ajo/jobs/33074"
    ],
    "created": "2026-10-13",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.252,
+    "Dark Matter": 0.479,
+    "Phase Transitions": 0.483,
+    "GW": 0.385
+   },
+   "score": 0.483,
+   "best_topic": "Phase Transitions",
+   "why": {
+    "keywords": {},
+    "similarity": 0.916
+   }
   },
   {
    "id": "3213974",
@@ -7504,7 +10396,19 @@
     "https://academicjobsonline.org/ajo/jobs/33073"
    ],
    "created": "2026-10-13",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.713,
+    "Dark Matter": 0.792,
+    "Phase Transitions": 0.741,
+    "GW": 0.577
+   },
+   "score": 0.792,
+   "best_topic": "Dark Matter",
+   "why": {
+    "keywords": {},
+    "similarity": 0.93
+   }
   },
   {
    "id": "3213935",
@@ -7540,7 +10444,19 @@
     "https://academicjobsonline.org/ajo/jobs/33058"
    ],
    "created": "2026-10-13",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.161,
+    "Dark Matter": 0.375,
+    "Phase Transitions": 0.678,
+    "GW": 0.839
+   },
+   "score": 0.839,
+   "best_topic": "GW",
+   "why": {
+    "keywords": {},
+    "similarity": 0.932
+   }
   },
   {
    "id": "3213122",
@@ -7570,7 +10486,19 @@
    ],
    "letter_urls": [],
    "created": "2026-10-09",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.924,
+    "Dark Matter": 0.596,
+    "Phase Transitions": 0.353,
+    "GW": 0.429
+   },
+   "score": 0.924,
+   "best_topic": "Phase transitions & GWs",
+   "why": {
+    "keywords": {},
+    "similarity": 0.952
+   }
   },
   {
    "id": "3212666",
@@ -7601,7 +10529,19 @@
     "https://academicjobsonline.org/ajo/edelivery/3904"
    ],
    "created": "2026-10-08",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.435,
+    "Dark Matter": 0.464,
+    "Phase Transitions": 0.486,
+    "GW": 0.23
+   },
+   "score": 0.486,
+   "best_topic": "Phase Transitions",
+   "why": {
+    "keywords": {},
+    "similarity": 0.916
+   }
   },
   {
    "id": "3211346",
@@ -7633,7 +10573,19 @@
    ],
    "letter_urls": [],
    "created": "2026-10-05",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.006,
+    "Dark Matter": 0.0,
+    "Phase Transitions": 0.016,
+    "GW": 0.016
+   },
+   "score": 0.016,
+   "best_topic": "Phase Transitions",
+   "why": {
+    "keywords": {},
+    "similarity": 0.871
+   }
   },
   {
    "id": "3210876",
@@ -7663,7 +10615,19 @@
    "apply_urls": [],
    "letter_urls": [],
    "created": "2026-10-04",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.511,
+    "Dark Matter": 0.423,
+    "Phase Transitions": 0.281,
+    "GW": 0.603
+   },
+   "score": 0.603,
+   "best_topic": "GW",
+   "why": {
+    "keywords": {},
+    "similarity": 0.921
+   }
   },
   {
    "id": "3210874",
@@ -7696,7 +10660,19 @@
    ],
    "letter_urls": [],
    "created": "2026-10-03",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.344,
+    "Dark Matter": 0.218,
+    "Phase Transitions": 0.366,
+    "GW": 0.356
+   },
+   "score": 0.366,
+   "best_topic": "Phase Transitions",
+   "why": {
+    "keywords": {},
+    "similarity": 0.913
+   }
   },
   {
    "id": "3210872",
@@ -7725,7 +10701,19 @@
    "apply_urls": [],
    "letter_urls": [],
    "created": "2026-10-03",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.868,
+    "Dark Matter": 0.669,
+    "Phase Transitions": 0.88,
+    "GW": 0.445
+   },
+   "score": 0.88,
+   "best_topic": "Phase Transitions",
+   "why": {
+    "keywords": {},
+    "similarity": 0.929
+   }
   },
   {
    "id": "3210747",
@@ -7757,7 +10745,19 @@
    ],
    "letter_urls": [],
    "created": "2026-10-02",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.148,
+    "Dark Matter": 0.256,
+    "Phase Transitions": 0.322,
+    "GW": 0.763
+   },
+   "score": 0.763,
+   "best_topic": "GW",
+   "why": {
+    "keywords": {},
+    "similarity": 0.927
+   }
   },
   {
    "id": "3210313",
@@ -7789,7 +10789,19 @@
    ],
    "letter_urls": [],
    "created": "2026-10-01",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.35,
+    "Dark Matter": 0.142,
+    "Phase Transitions": 0.136,
+    "GW": 0.025
+   },
+   "score": 0.35,
+   "best_topic": "Phase transitions & GWs",
+   "why": {
+    "keywords": {},
+    "similarity": 0.925
+   }
   },
   {
    "id": "3210154",
@@ -7820,7 +10832,19 @@
     "https://academicjobsonline.org/ajo/jobs/32303"
    ],
    "created": "2026-10-01",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.997,
+    "Dark Matter": 0.899,
+    "Phase Transitions": 0.877,
+    "GW": 0.669
+   },
+   "score": 0.997,
+   "best_topic": "Phase transitions & GWs",
+   "why": {
+    "keywords": {},
+    "similarity": 0.961
+   }
   },
   {
    "id": "3208715",
@@ -7852,7 +10876,19 @@
    "apply_urls": [],
    "letter_urls": [],
    "created": "2026-09-30",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.804,
+    "Dark Matter": 0.798,
+    "Phase Transitions": 0.858,
+    "GW": 0.625
+   },
+   "score": 0.858,
+   "best_topic": "Phase Transitions",
+   "why": {
+    "keywords": {},
+    "similarity": 0.928
+   }
   },
   {
    "id": "3208714",
@@ -7890,7 +10926,19 @@
     "https://academicjobsonline.org/ajo/jobs/32628"
    ],
    "created": "2026-09-30",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.36,
+    "Dark Matter": 0.599,
+    "Phase Transitions": 0.562,
+    "GW": 0.918
+   },
+   "score": 0.918,
+   "best_topic": "GW",
+   "why": {
+    "keywords": {},
+    "similarity": 0.938
+   }
   },
   {
    "id": "3208682",
@@ -7921,7 +10969,19 @@
    ],
    "letter_urls": [],
    "created": "2026-09-29",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.927,
+    "Dark Matter": 0.912,
+    "Phase Transitions": 0.994,
+    "GW": 0.984
+   },
+   "score": 0.994,
+   "best_topic": "Phase Transitions",
+   "why": {
+    "keywords": {},
+    "similarity": 0.947
+   }
   },
   {
    "id": "3207889",
@@ -7948,7 +11008,19 @@
    "apply_urls": [],
    "letter_urls": [],
    "created": "2026-09-27",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.385,
+    "Dark Matter": 0.426,
+    "Phase Transitions": 0.303,
+    "GW": 0.53
+   },
+   "score": 0.53,
+   "best_topic": "GW",
+   "why": {
+    "keywords": {},
+    "similarity": 0.919
+   }
   },
   {
    "id": "3205351",
@@ -7979,7 +11051,19 @@
    ],
    "letter_urls": [],
    "created": "2026-09-21",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.549,
+    "Dark Matter": 0.082,
+    "Phase Transitions": 0.063,
+    "GW": 0.057
+   },
+   "score": 0.549,
+   "best_topic": "Phase transitions & GWs",
+   "why": {
+    "keywords": {},
+    "similarity": 0.933
+   }
   },
   {
    "id": "3205065",
@@ -8010,7 +11094,19 @@
    ],
    "letter_urls": [],
    "created": "2026-09-20",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.871,
+    "Dark Matter": 0.644,
+    "Phase Transitions": 0.568,
+    "GW": 0.391
+   },
+   "score": 0.871,
+   "best_topic": "Phase transitions & GWs",
+   "why": {
+    "keywords": {},
+    "similarity": 0.949
+   }
   },
   {
    "id": "3205036",
@@ -8041,7 +11137,19 @@
     "https://academicjobsonline.org/ajo/jobs/32772"
    ],
    "created": "2026-09-18",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.931,
+    "Dark Matter": 0.978,
+    "Phase Transitions": 0.991,
+    "GW": 0.981
+   },
+   "score": 0.991,
+   "best_topic": "Phase Transitions",
+   "why": {
+    "keywords": {},
+    "similarity": 0.945
+   }
   },
   {
    "id": "3205033",
@@ -8073,7 +11181,19 @@
     "https://academicjobsonline.org/ajo/jobs/32695"
    ],
    "created": "2026-09-18",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.962,
+    "Dark Matter": 0.997,
+    "Phase Transitions": 0.826,
+    "GW": 0.975
+   },
+   "score": 0.997,
+   "best_topic": "Dark Matter",
+   "why": {
+    "keywords": {},
+    "similarity": 0.956
+   }
   },
   {
    "id": "3205015",
@@ -8107,7 +11227,19 @@
    ],
    "letter_urls": [],
    "created": "2026-09-18",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.003,
+    "Dark Matter": 0.003,
+    "Phase Transitions": 0.0,
+    "GW": 0.022
+   },
+   "score": 0.022,
+   "best_topic": "GW",
+   "why": {
+    "keywords": {},
+    "similarity": 0.881
+   }
   },
   {
    "id": "3204650",
@@ -8137,7 +11269,19 @@
    "apply_urls": [],
    "letter_urls": [],
    "created": "2026-09-17",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.631,
+    "Dark Matter": 0.489,
+    "Phase Transitions": 0.685,
+    "GW": 0.637
+   },
+   "score": 0.685,
+   "best_topic": "Phase Transitions",
+   "why": {
+    "keywords": {},
+    "similarity": 0.923
+   }
   },
   {
    "id": "3204632",
@@ -8166,7 +11310,19 @@
    "apply_urls": [],
    "letter_urls": [],
    "created": "2026-09-17",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.691,
+    "Dark Matter": 0.984,
+    "Phase Transitions": 0.76,
+    "GW": 0.792
+   },
+   "score": 0.984,
+   "best_topic": "Dark Matter",
+   "why": {
+    "keywords": {},
+    "similarity": 0.948
+   }
   },
   {
    "id": "3204329",
@@ -8203,7 +11359,19 @@
     "https://academicjobsonline.org/ajo/jobs/32732"
    ],
    "created": "2026-09-16",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 1.0,
+    "Dark Matter": 0.94,
+    "Phase Transitions": 0.915,
+    "GW": 0.864
+   },
+   "score": 1.0,
+   "best_topic": "Phase transitions & GWs",
+   "why": {
+    "keywords": {},
+    "similarity": 0.962
+   }
   },
   {
    "id": "3204309",
@@ -8235,7 +11403,19 @@
    ],
    "letter_urls": [],
    "created": "2026-09-16",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.205,
+    "Dark Matter": 0.243,
+    "Phase Transitions": 0.224,
+    "GW": 0.297
+   },
+   "score": 0.297,
+   "best_topic": "GW",
+   "why": {
+    "keywords": {},
+    "similarity": 0.91
+   }
   },
   {
    "id": "3203275",
@@ -8274,7 +11454,19 @@
    ],
    "letter_urls": [],
    "created": "2026-09-15",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.085,
+    "Dark Matter": 0.129,
+    "Phase Transitions": 0.442,
+    "GW": 0.208
+   },
+   "score": 0.442,
+   "best_topic": "Phase Transitions",
+   "why": {
+    "keywords": {},
+    "similarity": 0.914
+   }
   },
   {
    "id": "3202923",
@@ -8309,7 +11501,19 @@
    ],
    "letter_urls": [],
    "created": "2026-09-14",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.044,
+    "Dark Matter": 0.091,
+    "Phase Transitions": 0.032,
+    "GW": 0.076
+   },
+   "score": 0.091,
+   "best_topic": "Dark Matter",
+   "why": {
+    "keywords": {},
+    "similarity": 0.894
+   }
   },
   {
    "id": "3202263",
@@ -8339,7 +11543,19 @@
     "https://recruit.ap.uci.edu/JPF10126"
    ],
    "created": "2026-09-11",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.167,
+    "Dark Matter": 0.107,
+    "Phase Transitions": 0.076,
+    "GW": 0.366
+   },
+   "score": 0.366,
+   "best_topic": "GW",
+   "why": {
+    "keywords": {},
+    "similarity": 0.913
+   }
   },
   {
    "id": "3202250",
@@ -8372,7 +11588,19 @@
     "https://academicjobsonline.org/ajo/UofT/Dunlap/PDF_GAPS2026"
    ],
    "created": "2026-09-10",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.618,
+    "Dark Matter": 0.77,
+    "Phase Transitions": 0.498,
+    "GW": 0.877
+   },
+   "score": 0.877,
+   "best_topic": "GW",
+   "why": {
+    "keywords": {},
+    "similarity": 0.934
+   }
   },
   {
    "id": "3201559",
@@ -8402,7 +11630,19 @@
    "apply_urls": [],
    "letter_urls": [],
    "created": "2026-09-10",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.886,
+    "Dark Matter": 0.325,
+    "Phase Transitions": 0.151,
+    "GW": 0.256
+   },
+   "score": 0.886,
+   "best_topic": "Phase transitions & GWs",
+   "why": {
+    "keywords": {},
+    "similarity": 0.95
+   }
   },
   {
    "id": "3201552",
@@ -8434,7 +11674,19 @@
    ],
    "letter_urls": [],
    "created": "2026-09-09",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.763,
+    "Dark Matter": 0.473,
+    "Phase Transitions": 0.297,
+    "GW": 0.243
+   },
+   "score": 0.763,
+   "best_topic": "Phase transitions & GWs",
+   "why": {
+    "keywords": {},
+    "similarity": 0.942
+   }
   },
   {
    "id": "3201460",
@@ -8467,7 +11719,19 @@
    ],
    "letter_urls": [],
    "created": "2026-09-09",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.984,
+    "Dark Matter": 0.369,
+    "Phase Transitions": 0.334,
+    "GW": 0.06
+   },
+   "score": 0.984,
+   "best_topic": "Phase transitions & GWs",
+   "why": {
+    "keywords": {},
+    "similarity": 0.959
+   }
   },
   {
    "id": "3200674",
@@ -8499,7 +11763,19 @@
    ],
    "letter_urls": [],
    "created": "2026-09-08",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.107,
+    "Dark Matter": 0.53,
+    "Phase Transitions": 0.763,
+    "GW": 0.987
+   },
+   "score": 0.987,
+   "best_topic": "GW",
+   "why": {
+    "keywords": {},
+    "similarity": 0.947
+   }
   },
   {
    "id": "3200480",
@@ -8526,7 +11802,19 @@
    "apply_urls": [],
    "letter_urls": [],
    "created": "2026-09-08",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.7,
+    "Dark Matter": 0.546,
+    "Phase Transitions": 0.817,
+    "GW": 0.369
+   },
+   "score": 0.817,
+   "best_topic": "Phase Transitions",
+   "why": {
+    "keywords": {},
+    "similarity": 0.927
+   }
   },
   {
    "id": "3200328",
@@ -8555,7 +11843,19 @@
    "apply_urls": [],
    "letter_urls": [],
    "created": "2026-09-07",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.164,
+    "Dark Matter": 0.271,
+    "Phase Transitions": 0.438,
+    "GW": 0.454
+   },
+   "score": 0.454,
+   "best_topic": "GW",
+   "why": {
+    "keywords": {},
+    "similarity": 0.915
+   }
   },
   {
    "id": "3199926",
@@ -8587,7 +11887,19 @@
     "https://recruit.ap.uci.edu/JPF10427"
    ],
    "created": "2026-09-04",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.527,
+    "Dark Matter": 0.842,
+    "Phase Transitions": 0.584,
+    "GW": 0.347
+   },
+   "score": 0.842,
+   "best_topic": "Dark Matter",
+   "why": {
+    "keywords": {},
+    "similarity": 0.933
+   }
   },
   {
    "id": "3198871",
@@ -8616,7 +11928,19 @@
    "apply_urls": [],
    "letter_urls": [],
    "created": "2026-09-02",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.054,
+    "Dark Matter": 0.054,
+    "Phase Transitions": 0.079,
+    "GW": 0.249
+   },
+   "score": 0.249,
+   "best_topic": "GW",
+   "why": {
+    "keywords": {},
+    "similarity": 0.908
+   }
   },
   {
    "id": "3198297",
@@ -8646,7 +11970,19 @@
    "apply_urls": [],
    "letter_urls": [],
    "created": "2026-09-02",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.151,
+    "Dark Matter": 0.274,
+    "Phase Transitions": 0.208,
+    "GW": 0.148
+   },
+   "score": 0.274,
+   "best_topic": "Dark Matter",
+   "why": {
+    "keywords": {},
+    "similarity": 0.909
+   }
   },
   {
    "id": "3194728",
@@ -8674,7 +12010,19 @@
    "apply_urls": [],
    "letter_urls": [],
    "created": "2026-08-24",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.915,
+    "Dark Matter": 0.262,
+    "Phase Transitions": 0.129,
+    "GW": 0.211
+   },
+   "score": 0.915,
+   "best_topic": "Phase transitions & GWs",
+   "why": {
+    "keywords": {},
+    "similarity": 0.952
+   }
   },
   {
    "id": "3190489",
@@ -8704,7 +12052,19 @@
    "apply_urls": [],
    "letter_urls": [],
    "created": "2026-08-13",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.208,
+    "Dark Matter": 0.726,
+    "Phase Transitions": 0.167,
+    "GW": 0.587
+   },
+   "score": 0.726,
+   "best_topic": "Dark Matter",
+   "why": {
+    "keywords": {},
+    "similarity": 0.927
+   }
   },
   {
    "id": "3188948",
@@ -8736,7 +12096,19 @@
    ],
    "letter_urls": [],
    "created": "2026-08-10",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.946,
+    "Dark Matter": 0.823,
+    "Phase Transitions": 0.391,
+    "GW": 0.451
+   },
+   "score": 0.946,
+   "best_topic": "Phase transitions & GWs",
+   "why": {
+    "keywords": {},
+    "similarity": 0.954
+   }
   },
   {
    "id": "3188738",
@@ -8765,7 +12137,19 @@
    "apply_urls": [],
    "letter_urls": [],
    "created": "2026-08-10",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.719,
+    "Dark Matter": 0.587,
+    "Phase Transitions": 0.344,
+    "GW": 0.678
+   },
+   "score": 0.719,
+   "best_topic": "Phase transitions & GWs",
+   "why": {
+    "keywords": {},
+    "similarity": 0.941
+   }
   },
   {
    "id": "3184144",
@@ -8793,7 +12177,19 @@
    "apply_urls": [],
    "letter_urls": [],
    "created": "2026-07-29",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.442,
+    "Dark Matter": 0.322,
+    "Phase Transitions": 0.379,
+    "GW": 0.36
+   },
+   "score": 0.442,
+   "best_topic": "Phase transitions & GWs",
+   "why": {
+    "keywords": {},
+    "similarity": 0.929
+   }
   },
   {
    "id": "3183100",
@@ -8822,7 +12218,19 @@
    "apply_urls": [],
    "letter_urls": [],
    "created": "2026-07-25",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.073,
+    "Dark Matter": 0.221,
+    "Phase Transitions": 0.369,
+    "GW": 0.836
+   },
+   "score": 0.836,
+   "best_topic": "GW",
+   "why": {
+    "keywords": {},
+    "similarity": 0.931
+   }
   },
   {
    "id": "3182730",
@@ -8849,7 +12257,19 @@
    "apply_urls": [],
    "letter_urls": [],
    "created": "2026-07-24",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.233,
+    "Dark Matter": 0.028,
+    "Phase Transitions": 0.038,
+    "GW": 0.028
+   },
+   "score": 0.233,
+   "best_topic": "Phase transitions & GWs",
+   "why": {
+    "keywords": {},
+    "similarity": 0.919
+   }
   },
   {
    "id": "3181469",
@@ -8879,7 +12299,19 @@
    "apply_urls": [],
    "letter_urls": [],
    "created": "2026-07-20",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.041,
+    "Dark Matter": 0.041,
+    "Phase Transitions": 0.082,
+    "GW": 0.079
+   },
+   "score": 0.082,
+   "best_topic": "Phase Transitions",
+   "why": {
+    "keywords": {},
+    "similarity": 0.891
+   }
   },
   {
    "id": "3180298",
@@ -8911,7 +12343,19 @@
     "https://academicjobsonline.org/ajo/jobs/32303"
    ],
    "created": "2026-07-15",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.994,
+    "Dark Matter": 0.962,
+    "Phase Transitions": 0.912,
+    "GW": 0.849
+   },
+   "score": 0.994,
+   "best_topic": "Phase transitions & GWs",
+   "why": {
+    "keywords": {},
+    "similarity": 0.961
+   }
   },
   {
    "id": "3180297",
@@ -8947,7 +12391,19 @@
     "https://academicjobsonline.org/ajo/jobs/32305"
    ],
    "created": "2026-07-15",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.972,
+    "Dark Matter": 0.754,
+    "Phase Transitions": 0.372,
+    "GW": 0.388
+   },
+   "score": 0.972,
+   "best_topic": "Phase transitions & GWs",
+   "why": {
+    "keywords": {},
+    "similarity": 0.958
+   }
   },
   {
    "id": "3180296",
@@ -8982,7 +12438,19 @@
     "https://academicjobsonline.org/ajo/jobs/32304"
    ],
    "created": "2026-07-15",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.372,
+    "Dark Matter": 0.672,
+    "Phase Transitions": 0.587,
+    "GW": 0.861
+   },
+   "score": 0.861,
+   "best_topic": "GW",
+   "why": {
+    "keywords": {},
+    "similarity": 0.933
+   }
   },
   {
    "id": "3174989",
@@ -9021,7 +12489,19 @@
    ],
    "letter_urls": [],
    "created": "2026-06-30",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.524,
+    "Dark Matter": 0.628,
+    "Phase Transitions": 0.476,
+    "GW": 0.461
+   },
+   "score": 0.628,
+   "best_topic": "Dark Matter",
+   "why": {
+    "keywords": {},
+    "similarity": 0.924
+   }
   },
   {
    "id": "3171411",
@@ -9048,7 +12528,19 @@
    "apply_urls": [],
    "letter_urls": [],
    "created": "2026-06-23",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.849,
+    "Dark Matter": 0.994,
+    "Phase Transitions": 0.931,
+    "GW": 0.991
+   },
+   "score": 0.994,
+   "best_topic": "Dark Matter",
+   "why": {
+    "keywords": {},
+    "similarity": 0.953
+   }
   },
   {
    "id": "3162949",
@@ -9078,7 +12570,19 @@
    ],
    "letter_urls": [],
    "created": "2026-05-31",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.057,
+    "Dark Matter": 0.088,
+    "Phase Transitions": 0.262,
+    "GW": 0.205
+   },
+   "score": 0.262,
+   "best_topic": "Phase Transitions",
+   "why": {
+    "keywords": {},
+    "similarity": 0.907
+   }
   },
   {
    "id": "3153466",
@@ -9109,7 +12613,19 @@
    ],
    "letter_urls": [],
    "created": "2026-05-08",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.312,
+    "Dark Matter": 0.36,
+    "Phase Transitions": 0.265,
+    "GW": 0.224
+   },
+   "score": 0.36,
+   "best_topic": "Dark Matter",
+   "why": {
+    "keywords": {},
+    "similarity": 0.914
+   }
   },
   {
    "id": "3151973",
@@ -9138,7 +12654,19 @@
    "apply_urls": [],
    "letter_urls": [],
    "created": "2026-05-06",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.839,
+    "Dark Matter": 0.382,
+    "Phase Transitions": 0.215,
+    "GW": 0.18
+   },
+   "score": 0.839,
+   "best_topic": "Phase transitions & GWs",
+   "why": {
+    "keywords": {},
+    "similarity": 0.947
+   }
   },
   {
    "id": "3149734",
@@ -9167,7 +12695,19 @@
    "apply_urls": [],
    "letter_urls": [],
    "created": "2026-04-29",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.366,
+    "Dark Matter": 0.416,
+    "Phase Transitions": 0.331,
+    "GW": 0.416
+   },
+   "score": 0.416,
+   "best_topic": "Dark Matter",
+   "why": {
+    "keywords": {},
+    "similarity": 0.916
+   }
   },
   {
    "id": "3143302",
@@ -9199,7 +12739,19 @@
    "apply_urls": [],
    "letter_urls": [],
    "created": "2026-04-11",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.464,
+    "Dark Matter": 0.647,
+    "Phase Transitions": 0.35,
+    "GW": 0.773
+   },
+   "score": 0.773,
+   "best_topic": "GW",
+   "why": {
+    "keywords": {},
+    "similarity": 0.927
+   }
   },
   {
    "id": "3143299",
@@ -9232,7 +12784,19 @@
    "apply_urls": [],
    "letter_urls": [],
    "created": "2026-04-11",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.063,
+    "Dark Matter": 0.016,
+    "Phase Transitions": 0.006,
+    "GW": 0.013
+   },
+   "score": 0.063,
+   "best_topic": "Phase transitions & GWs",
+   "why": {
+    "keywords": {},
+    "similarity": 0.901
+   }
   },
   {
    "id": "3139129",
@@ -9264,7 +12828,19 @@
    "apply_urls": [],
    "letter_urls": [],
    "created": "2026-04-05",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.726,
+    "Dark Matter": 0.631,
+    "Phase Transitions": 0.732,
+    "GW": 0.681
+   },
+   "score": 0.732,
+   "best_topic": "Phase Transitions",
+   "why": {
+    "keywords": {},
+    "similarity": 0.924
+   }
   },
   {
    "id": "3138797",
@@ -9292,7 +12868,19 @@
    "apply_urls": [],
    "letter_urls": [],
    "created": "2026-04-03",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.032,
+    "Dark Matter": 0.069,
+    "Phase Transitions": 0.06,
+    "GW": 0.744
+   },
+   "score": 0.744,
+   "best_topic": "GW",
+   "why": {
+    "keywords": {},
+    "similarity": 0.926
+   }
   },
   {
    "id": "3137865",
@@ -9322,7 +12910,19 @@
    "apply_urls": [],
    "letter_urls": [],
    "created": "2026-04-01",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.05,
+    "Dark Matter": 0.066,
+    "Phase Transitions": 0.293,
+    "GW": 0.038
+   },
+   "score": 0.293,
+   "best_topic": "Phase Transitions",
+   "why": {
+    "keywords": {},
+    "similarity": 0.909
+   }
   },
   {
    "id": "3132348",
@@ -9353,7 +12953,19 @@
    "apply_urls": [],
    "letter_urls": [],
    "created": "2026-03-22",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.451,
+    "Dark Matter": 0.224,
+    "Phase Transitions": 0.41,
+    "GW": 0.151
+   },
+   "score": 0.451,
+   "best_topic": "Phase transitions & GWs",
+   "why": {
+    "keywords": {},
+    "similarity": 0.929
+   }
   },
   {
    "id": "3131172",
@@ -9383,7 +12995,19 @@
    "apply_urls": [],
    "letter_urls": [],
    "created": "2026-03-19",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.429,
+    "Dark Matter": 0.533,
+    "Phase Transitions": 0.196,
+    "GW": 0.505
+   },
+   "score": 0.533,
+   "best_topic": "Dark Matter",
+   "why": {
+    "keywords": {},
+    "similarity": 0.921
+   }
   },
   {
    "id": "3130950",
@@ -9413,7 +13037,19 @@
    "apply_urls": [],
    "letter_urls": [],
    "created": "2026-03-19",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.069,
+    "Dark Matter": 0.013,
+    "Phase Transitions": 0.009,
+    "GW": 0.019
+   },
+   "score": 0.069,
+   "best_topic": "Phase transitions & GWs",
+   "why": {
+    "keywords": {},
+    "similarity": 0.902
+   }
   },
   {
    "id": "3129038",
@@ -9442,7 +13078,19 @@
    "apply_urls": [],
    "letter_urls": [],
    "created": "2026-03-16",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.823,
+    "Dark Matter": 0.508,
+    "Phase Transitions": 0.722,
+    "GW": 0.338
+   },
+   "score": 0.823,
+   "best_topic": "Phase transitions & GWs",
+   "why": {
+    "keywords": {},
+    "similarity": 0.946
+   }
   },
   {
    "id": "3129032",
@@ -9475,7 +13123,19 @@
    ],
    "letter_urls": [],
    "created": "2026-03-14",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.129,
+    "Dark Matter": 0.164,
+    "Phase Transitions": 0.338,
+    "GW": 0.65
+   },
+   "score": 0.65,
+   "best_topic": "GW",
+   "why": {
+    "keywords": {},
+    "similarity": 0.923
+   }
   },
   {
    "id": "3122060",
@@ -9511,7 +13171,19 @@
    ],
    "letter_urls": [],
    "created": "2026-02-21",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.356,
+    "Dark Matter": 0.618,
+    "Phase Transitions": 0.454,
+    "GW": 0.274
+   },
+   "score": 0.618,
+   "best_topic": "Dark Matter",
+   "why": {
+    "keywords": {},
+    "similarity": 0.923
+   }
   },
   {
    "id": "3117190",
@@ -9541,7 +13213,19 @@
    ],
    "letter_urls": [],
    "created": "2026-02-07",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.114,
+    "Dark Matter": 0.114,
+    "Phase Transitions": 0.549,
+    "GW": 0.278
+   },
+   "score": 0.549,
+   "best_topic": "Phase Transitions",
+   "why": {
+    "keywords": {},
+    "similarity": 0.917
+   }
   },
   {
    "id": "3112248",
@@ -9577,7 +13261,19 @@
    "apply_urls": [],
    "letter_urls": [],
    "created": "2026-01-28",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.315,
+    "Dark Matter": 0.24,
+    "Phase Transitions": 0.221,
+    "GW": 0.565
+   },
+   "score": 0.565,
+   "best_topic": "GW",
+   "why": {
+    "keywords": {},
+    "similarity": 0.92
+   }
   },
   {
    "id": "3095733",
@@ -9610,7 +13306,19 @@
    "apply_urls": [],
    "letter_urls": [],
    "created": "2025-12-27",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.019,
+    "Dark Matter": 0.117,
+    "Phase Transitions": 0.233,
+    "GW": 0.268
+   },
+   "score": 0.268,
+   "best_topic": "GW",
+   "why": {
+    "keywords": {},
+    "similarity": 0.909
+   }
   },
   {
    "id": "3071868",
@@ -9641,7 +13349,19 @@
    ],
    "letter_urls": [],
    "created": "2025-10-22",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.593,
+    "Dark Matter": 0.7,
+    "Phase Transitions": 0.653,
+    "GW": 0.593
+   },
+   "score": 0.7,
+   "best_topic": "Dark Matter",
+   "why": {
+    "keywords": {},
+    "similarity": 0.926
+   }
   },
   {
    "id": "3071867",
@@ -9673,7 +13393,19 @@
    ],
    "letter_urls": [],
    "created": "2025-10-22",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.394,
+    "Dark Matter": 0.735,
+    "Phase Transitions": 0.694,
+    "GW": 0.644
+   },
+   "score": 0.735,
+   "best_topic": "Dark Matter",
+   "why": {
+    "keywords": {},
+    "similarity": 0.928
+   }
   },
   {
    "id": "3071866",
@@ -9705,7 +13437,19 @@
    ],
    "letter_urls": [],
    "created": "2025-10-22",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.562,
+    "Dark Matter": 0.338,
+    "Phase Transitions": 0.246,
+    "GW": 0.215
+   },
+   "score": 0.562,
+   "best_topic": "Phase transitions & GWs",
+   "why": {
+    "keywords": {},
+    "similarity": 0.934
+   }
   },
   {
    "id": "2946705",
@@ -9737,7 +13481,19 @@
    "apply_urls": [],
    "letter_urls": [],
    "created": "2025-07-16",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.861,
+    "Dark Matter": 0.306,
+    "Phase Transitions": 0.404,
+    "GW": 0.132
+   },
+   "score": 0.861,
+   "best_topic": "Phase transitions & GWs",
+   "why": {
+    "keywords": {},
+    "similarity": 0.949
+   }
   },
   {
    "id": "2915540",
@@ -9765,7 +13521,19 @@
    "apply_urls": [],
    "letter_urls": [],
    "created": "2025-04-27",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.981,
+    "Dark Matter": 0.83,
+    "Phase Transitions": 0.511,
+    "GW": 0.562
+   },
+   "score": 0.981,
+   "best_topic": "Phase transitions & GWs",
+   "why": {
+    "keywords": {},
+    "similarity": 0.959
+   }
   },
   {
    "id": "2765629",
@@ -9796,7 +13564,19 @@
    "apply_urls": [],
    "letter_urls": [],
    "created": "2024-03-06",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.609,
+    "Dark Matter": 0.451,
+    "Phase Transitions": 0.675,
+    "GW": 0.631
+   },
+   "score": 0.675,
+   "best_topic": "Phase Transitions",
+   "why": {
+    "keywords": {},
+    "similarity": 0.922
+   }
   },
   {
    "id": "2659197",
@@ -9838,7 +13618,19 @@
    ],
    "letter_urls": [],
    "created": "2023-05-12",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.353,
+    "Dark Matter": 0.366,
+    "Phase Transitions": 0.164,
+    "GW": 0.713
+   },
+   "score": 0.713,
+   "best_topic": "GW",
+   "why": {
+    "keywords": {},
+    "similarity": 0.925
+   }
   },
   {
    "id": "2049487",
@@ -9867,7 +13659,19 @@
    "apply_urls": [],
    "letter_urls": [],
    "created": "2022-03-11",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.975,
+    "Dark Matter": 0.233,
+    "Phase Transitions": 0.088,
+    "GW": 0.17
+   },
+   "score": 0.975,
+   "best_topic": "Phase transitions & GWs",
+   "why": {
+    "keywords": {},
+    "similarity": 0.958
+   }
   },
   {
    "id": "1753873",
@@ -9898,7 +13702,19 @@
    ],
    "letter_urls": [],
    "created": "2019-09-13",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-07",
+   "scores": {
+    "Phase transitions & GWs": 0.11,
+    "Dark Matter": 0.126,
+    "Phase Transitions": 0.199,
+    "GW": 0.183
+   },
+   "score": 0.199,
+   "best_topic": "Phase Transitions",
+   "why": {
+    "keywords": {},
+    "similarity": 0.904
+   }
   }
  ],
  "first_seen": {
@@ -10240,6 +14056,6 @@
   "Phase Transitions",
   "GW"
  ],
- "open_total": 365,
- "generated": "2026-12-07T09:56:26+00:00"
+ "open_total": 356,
+ "generated": "2026-12-07T10:38:06+00:00"
 }
