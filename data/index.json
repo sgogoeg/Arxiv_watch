@@ -1,6 +1,12 @@
 {
  "days": [
   {
+   "date": "2026-12-08",
+   "count": 150,
+   "fetched": 372,
+   "selected": 59
+  },
+  {
    "date": "2026-12-07",
    "count": 150,
    "fetched": 215,
@@ -122,11 +128,11 @@
   }
  ],
  "topics": [
-  "Phase transitions & GWs",
+  "General interest",
   "Dark Matter",
   "Phase Transitions",
   "GW"
  ],
  "threshold": 0.5,
- "generated": "2026-12-07T10:35:33+00:00"
+ "generated": "2026-12-08T12:29:44+00:00"
 }
