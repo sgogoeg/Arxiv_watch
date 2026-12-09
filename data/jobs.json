@@ -1,6 +1,408 @@
 {
  "jobs": [
   {
+   "id": "3239400",
+   "url": "https://inspirehep.net/jobs/3239400",
+   "position": "Competitive Data Scientist (Kaggle), remote AI training contract (micro1)",
+   "institutions": [
+    "micro1"
+   ],
+   "ranks": [
+    "POSTDOC"
+   ],
+   "regions": [
+    "North America"
+   ],
+   "arxiv_categories": [
+    "stat",
+    "hep-ex",
+    "astro-ph",
+    "cs",
+    "physics"
+   ],
+   "deadline_date": "2027-01-31",
+   "status": "open",
+   "description": "micro1 hires data scientists with a competition record on Kaggle or similar platforms to build tasks that a merely plausible answer cannot pass. Every task comes with a reproducible environment, a verified reference solution and dependable completion checks. Contributors also run coding agents on their tasks, study where the agents fail and revise the tasks. Physicists who competed in challenges such as the Higgs Boson Machine Learning Challenge or TrackML on Kaggle match the profile.\nListed pay: $60 to $120 per hour, about 15 hours a week on a flexible schedule, fully remote and global. The listing asks for Expert rank or above on Kaggle or a similar platform (DrivenData, Zindi, AIcrowd, Numerai, DataSource.ai, CodaLab or Codabench), strong problem solving with a clear understanding of the methods used, and enough programming to implement and verify your own solutions. Strong Python, including testing and debugging unfamiliar code, is preferred.\nThis post is by AI Trainer Guide, an independent site, not by micro1 or its recruiter. The apply link on our page is a referral link: if micro1 takes you on through it, we may be paid a referral fee. You can also apply directly at micro1.ai.",
+   "contact": [
+    "AI Trainer Guide"
+   ],
+   "apply_urls": [
+    "https://aitrainerguide.com/micro1-jobs/competitive-data-scientist-kaggle/?utm_source=inspire&utm_medium=job_board&utm_content=w5"
+   ],
+   "letter_urls": [],
+   "created": "2026-12-08",
+   "first_seen": "2026-12-09"
+  },
+  {
+   "id": "3239398",
+   "url": "https://inspirehep.net/jobs/3239398",
+   "position": "CUDA and GPU programming experts, remote AI training contracts (micro1)",
+   "institutions": [
+    "micro1"
+   ],
+   "ranks": [
+    "POSTDOC",
+    "STAFF"
+   ],
+   "regions": [
+    "North America"
+   ],
+   "arxiv_categories": [
+    "hep-lat",
+    "hep-ex",
+    "cs",
+    "physics",
+    "astro-ph"
+   ],
+   "deadline_date": "2027-01-31",
+   "status": "open",
+   "description": "micro1 hires GPU programmers on remote contracts for two related projects. People from lattice QCD, detector simulation and other HPC work who tune CUDA kernels match what the listings ask for.\nCUDA Engineering Expert: profile and speed up GPU kernels on a kernel-optimization project run with a leading AI lab, find bottlenecks, refactor C++ and CUDA code so it runs well across GPU architectures, add shader logic in GLSL and WebGPU, and write clear reports on what changed and how performance improved. AI experience is not required. The listing asks for proven CUDA performance tuning, advanced C++ and GPU profilers such as Nsight. Pay and hours are not stated.\nGPU Programming Software Engineer: design GPU programming tasks used to train large language models: write and tune code in CUDA, WebGPU or GLSL, profile kernels and shaders, and build the C++ host side. Background in scientific computing, HPC, graphics or ML acceleration is welcome. Paid per accepted task with a weekly minimum number of submissions; no rate is stated. Details: GPU Programming Software Engineer.\nBoth are remote with flexible hours, and the listings name countries across Asia, Europe, the Americas, the Middle East and Africa.\nThis post is by AI Trainer Guide, an independent site, not by micro1 or its recruiter. The apply links on our pages are referral links: if micro1 takes you on through one, we may be paid a referral fee. You can also apply directly at micro1.ai.",
+   "contact": [
+    "AI Trainer Guide"
+   ],
+   "apply_urls": [
+    "https://aitrainerguide.com/micro1-jobs/cuda-engineering-expert/?utm_source=inspire&utm_medium=job_board&utm_content=w5"
+   ],
+   "letter_urls": [],
+   "created": "2026-12-08",
+   "first_seen": "2026-12-09"
+  },
+  {
+   "id": "3239392",
+   "url": "https://inspirehep.net/jobs/3239392",
+   "position": "Data Scientist, remote AI evaluation contract",
+   "institutions": [
+    "micro1"
+   ],
+   "ranks": [
+    "OTHER",
+    "POSTDOC"
+   ],
+   "regions": [
+    "North America"
+   ],
+   "arxiv_categories": [
+    "stat",
+    "hep-ex",
+    "astro-ph",
+    "physics",
+    "cs"
+   ],
+   "deadline_date": "2027-01-31",
+   "status": "open",
+   "description": "micro1 hires experienced data scientists, applied scientists and analytics professionals on remote contracts to review documents, spreadsheets and slide decks produced by AI. The work is to check whether the analytical methods fit the question, whether the results are read correctly and whether the deliverable meets the standard a client would expect, then to write clear, actionable feedback.\nListed pay: $240 to $280 per hour as a remote contractor; weekly hours are not stated. The listing asks for at least 3 years of full-time professional experience in the past 5 years, strong written English, experience producing or reviewing complex client-facing deliverables, and a background in at least one of A/B testing reports, statistical analysis, forecasting or ML model evaluation. It suits people who have written or reviewed analysis reports and can explain where an analysis goes wrong, including physicists now working in data science. The listing names countries across Asia, Europe, the Americas, the Middle East and Africa.\nThis post is by AI Trainer Guide, an independent site, not by micro1 or its recruiter. The apply link on our page is a referral link: if micro1 takes you on through it, we may be paid a referral fee. You can also apply directly at micro1.ai.",
+   "contact": [
+    "AI Trainer Guide"
+   ],
+   "apply_urls": [
+    "https://aitrainerguide.com/micro1-jobs/data-scientist/?utm_source=inspire&utm_medium=job_board&utm_content=w4"
+   ],
+   "letter_urls": [],
+   "created": "2026-12-08",
+   "first_seen": "2026-12-09"
+  },
+  {
+   "id": "3239391",
+   "url": "https://inspirehep.net/jobs/3239391",
+   "position": "Postdoctoral Scholar Position in Experimental High Energy Physics",
+   "institutions": [
+    "UC, Irvine (main)"
+   ],
+   "ranks": [
+    "POSTDOC"
+   ],
+   "regions": [
+    "North America"
+   ],
+   "arxiv_categories": [
+    "hep-ex"
+   ],
+   "deadline_date": "2027-02-28",
+   "status": "open",
+   "description": "The experimental particle physics group at UC Irvine invites applications for a postdoctoral research position on the ATLAS experiment at the CERN Large Hadron Collider.\n\nThe UCI group consists of Profs. Andrew Lankford, Andre Frankenthal, Anyes Taffard and Daniel Whiteson. The group has a strong record in searches for physics beyond the Standard Model (Higgs sector, exotics, SUSY). The group is active in the operation and maintenance of the muon systems (New Small Wheel) and Trigger and Data Acquisition. It is also engaged in the High-Luminosity LHC (HL-LHC) upgrade of the Level-1 muon trigger, which uses the Monitored Drift Tube (MDT) chambers, and of Event Filter tracking (EFTracking). The group develops and applies machine learning (ML) and AI agentic workflows in both analysis and trigger development, and FPGAs, GPUs and heterogeneous computing platforms in the trigger upgrades.\n\nThe researcher is expected to make significant personal contributions to ATLAS physics analyses as well as the group’s HL-LHC trigger upgrade program and will work primarily with Prof. Anyes Taffard. The Level-1 muon trigger system completes production in 2027, followed by installation and commissioning, offering the opportunity to take a leading role in bringing a new trigger system into operation. The researcher will also have the opportunity to develop an independent research program within these activities. The applicant should have, or be about to receive, a Ph.D. in particle physics, and at least two years of active participation in a leading international particle physics experiment. The applicant should have expertise in data analysis techniques and software systems, including ML, used in high-energy physics as well as Unix operating systems, C++ programming language and Python. Location will be at UCI and/or CERN based on needs and mutual agreement.\n\nInterested candidates should apply online through UC Irvine’s application system, RECRUIT, at: https://recruit.ap.uci.edu/JPF10525\n\nFor general information about this position, please contact Prof. Anyes Taffard, ataffard@uci.edu.\nReview of applications will begin on December 30, 2026 and will continue until the position is filled.",
+   "contact": [
+    "Taffard, Anyes C."
+   ],
+   "apply_urls": [
+    "https://recruit.ap.uci.edu/JPF10525"
+   ],
+   "letter_urls": [
+    "https://recruit.ap.uci.edu/JPF10525"
+   ],
+   "created": "2026-12-08",
+   "first_seen": "2026-12-09"
+  },
+  {
+   "id": "3239379",
+   "url": "https://inspirehep.net/jobs/3239379",
+   "position": "Assistant Professor in Experimental Particle Physics",
+   "institutions": [
+    "UC, Santa Cruz (main)"
+   ],
+   "ranks": [
+    "JUNIOR"
+   ],
+   "regions": [
+    "North America"
+   ],
+   "arxiv_categories": [
+    "hep-ex"
+   ],
+   "deadline_date": "2027-01-18",
+   "status": "open",
+   "description": "The Department of Physics at the University of California, Santa Cruz (UCSC) invites applications for a tenure track position in Experimental Particle Physics at the Assistant Professor level. We seek researchers who address questions in particle physics and/or particle astrophysics, with an explicit track record in, and continuing focus on, instrumentation development.\n\nResearch in particle physics at UCSC is done in the context of the Santa Cruz Institute for Particle Physics (SCIPP), an Organized Research Unit that spans academic departments, including Astronomy & Astrophysics and Electrical and Computer Engineering, in addition to Physics. SCIPP has a long-standing tradition of leadership in particle physics and related fields, with close interplay between theory and experiment, connections to the national laboratories, on-campus instrumentation development in a highly cooperative environment, and opportunities for collaborative research by students at all levels.\n\nExisting facilities in which UCSC plays major roles include: ATLAS at the LHC (soon to be HL-LHC); the Vera C. Rubin Observatory; DESI; VERITAS, CTAO, and the Fermi Gamma-ray Space Telescope; various orbital and suborbital investigations in x-rays and cosmic rays; and a locally-developed platform for neuroscience using particle physics techniques. SCIPP has a long and successful history developing and applying silicon detectors in new ways, including most recently the pioneering work with low-gain avalanche diodes (LGADs) for simultaneous spatial and high-resolution temporal measurements in a variety of applications. Current opportunities at SCIPP in near-term and mid-term instrumentation include work on detector development for a broad range of applications, from accelerator-based measurements to particle astrophysics and beyond. Ideal candidates will have interest in contributing in one or more of the current areas, with a strong interest in leading in additional, new directions.\n\nPrimary responsibilities include: establishing and maintaining an active, externally funded research program; enthusiastic and effective teaching at all levels (introductory undergraduate, advanced undergraduate, and graduate) using practices that evolve along with the needs of our students; mentoring students and early-career researchers; and service to the university and the broader professional community.\n\nPhysics faculty and SCIPP researchers are collegial, collaborative, and engaged scientists who understand the importance of an intellectual climate in which everyone can thrive, with mutual respect among all faculty, staff, and students, and the multifaceted connections among teaching, mentoring, and research.\n\nUC Santa Cruz is a Hispanic-Serving Institution (HSI) and an Asian American and Native American Pacific Islander-Serving Institution (AANAPISI) with a high proportion of first-generation and low-income students. We welcome candidates who understand the historical barriers that exist in higher education and who can clearly articulate how their teaching, mentoring, creative/professional activity, and service contribute towards building a just scholarly community.\n\nInitial screening of applicants will be based solely on the research and teaching and mentorship statements. The Search Committee will be referring to this rubric in its initial reviews of these statements.",
+   "contact": [
+    "Steve Ritz"
+   ],
+   "apply_urls": [
+    "https://recruit.ucsc.edu/JPF02144"
+   ],
+   "letter_urls": [],
+   "created": "2026-12-08",
+   "first_seen": "2026-12-09"
+  },
+  {
+   "id": "3239357",
+   "url": "https://inspirehep.net/jobs/3239357",
+   "position": "Postdoctoral position in theoretical particle physics",
+   "institutions": [
+    "Charles U., Prague (main)"
+   ],
+   "ranks": [
+    "POSTDOC"
+   ],
+   "regions": [
+    "Europe"
+   ],
+   "arxiv_categories": [
+    "hep-ph",
+    "hep-th"
+   ],
+   "deadline_date": "2027-01-15",
+   "status": "open",
+   "description": "The BSM theory group of the Institute of Particle and Nuclear Physics of the Charles University in Prague has an opening for a postdoctoral position in theoretical particle physics starting from October 1, 2027. The position is intended for 2 years.\n\nApplicants should have research experience in theoretical particle physics and particle cosmology, beyond-Standard-Model physics, quantum field theory, unifications and their topological aspects and related areas.\n\nCV including list of publications and a research statement, together with at least two recommendation letters, should be submitted to michal.malinsky@matfyz.cuni.cz, with \"IPNP-BSM-PD-2027\" in the Subject field (important!).\n\nThe IPNP HEP theory group consists of 10 senior researchers (permanent staff & postdocs, with expertise in BSM physics, chiPT, advanced quantum field theory, group theory etc.) and several graduate and undergraduate students. It maintains strong ties with many international research institutes.\n\nA successful candidate will be assumed to take part in the group's research within the field of BSM phenomenology, with overlaps in cosmology (baryon and lepton number violation), neutrino physics etc.\n\nThe deadline for full consideration is January 15, 2027.",
+   "contact": [
+    "Malinský, Michal"
+   ],
+   "apply_urls": [],
+   "letter_urls": [],
+   "created": "2026-12-08",
+   "first_seen": "2026-12-09"
+  },
+  {
+   "id": "3239311",
+   "url": "https://inspirehep.net/jobs/3239311",
+   "position": "Postdoctoral position",
+   "institutions": [
+    "IRFU, Saclay"
+   ],
+   "ranks": [
+    "POSTDOC"
+   ],
+   "regions": [
+    "Europe"
+   ],
+   "arxiv_categories": [
+    "hep-ph",
+    "nucl-th",
+    "hep-lat"
+   ],
+   "deadline_date": "2027-01-03",
+   "status": "open",
+   "description": "The theory and phenomenology group of the Department of Nuclear Physics (DPhN) at CEA/Irfu - Université Paris-Saclay invites applications for a two-year post-doctoral position funded by the French National Research Agency (ANR) through the CompToN project and by the European Research Council through the HADaSTRaLS project. The expected start date for the position is approximately 1 October 2027, but starting dates as early as June 2027 are possible, depending on the hiring procedure.\n\nCandidates are expected to focus primarily on the study of theoretical and phenomenological aspects of generalised parton distributions (GPDs) and transverse-momentum distributions (TMDs) of interest to the DPhN theory and phenomenology group. Note that a strong collaboration with the main HADaSTRaLS team, based in CPT Marseille, is expected. External collaborations are also welcome. In this respect, the Paris-Saclay area hosts many institutions (IPhT Saclay, IJCLab, CPHT at École Polytechnique) active in the field of Quantum Chromodynamics (QCD) at large, providing a very dynamic scientific environment. Collaborations with other national and foreign partners will be equally welcome.\n\nApplicants are required to have defended a Ph.D. in theoretical or phenomenological hadron physics prior to the start date of the appointment. Applicants without previous postdoctoral experience are encouraged to apply. Experience in numerical analyses, independently of the scientific context, together with C++ coding skills will be greatly appreciated. The position features a competitive salary, proportionate to the experience of the appointee, which includes retirement benefits, health insurance, and subsidised lunches. Funding is also provided for attendance at conferences and workshops.\n\nApplications should be sent by e-mail to Cédric Mezrag (cedric.mezrag@cea.fr), Valerio Bertone (valerio.bertone@cea.fr), indicating in the subject the candidate’s full name and including:\n• a curriculum vitae,\n• a list of selected publications with explicit mention of the candidate's contributions,\n• a research statement (no longer than 2 pages) detailing scientific work, future plans and affinities with the local research group.\nApplicants should also arrange for two reference letters to be sent to the above addresses. Full consideration will be granted to applications submitted before 3 January 2027, 23:59 Paris time. Given the widespread use of large language models by applicants, short-listed candidates may be invited for an in-person interview on site, in which case travel expenses will be covered. Please note, however, that we will not sponsor visa applications for the interview stage: candidates must be able to enter the Schengen area without assistance, possibly on short notice. In exceptional cases, remote interviews may be arranged.\n\nFor additional information, please contact Cédric Mezrag (cedric.mezrag@cea.fr), Valerio Bertone (valerio.bertone@cea.fr).",
+   "contact": [
+    "Mezrag, Cédric"
+   ],
+   "apply_urls": [],
+   "letter_urls": [],
+   "created": "2026-12-08",
+   "first_seen": "2026-12-09"
+  },
+  {
+   "id": "3239310",
+   "url": "https://inspirehep.net/jobs/3239310",
+   "position": "Postdoc Position in Theoretical Particle Physics (ERC Project UPGREAT-LHC)",
+   "institutions": [
+    "Tech. U., Dortmund (main)"
+   ],
+   "ranks": [
+    "POSTDOC"
+   ],
+   "regions": [
+    "Europe"
+   ],
+   "arxiv_categories": [
+    "hep-ph"
+   ],
+   "deadline_date": "2026-12-20",
+   "status": "open",
+   "description": "Applications are invited for a three-year postdoctoral position funded by the ERC Consolidator Grant \"Ultimate Precision Generation of Recursive Events AT the Large Hadron Collider\" (UPGREAT-LHC) of Marius Wiesemann in the High-Energy Theory Group at the Department of Physics of TU Dortmund University. The anticipated starting date is in Fall 2027, with some flexibility.\n\nThe appointment is full-time for a period of three years, with a competitive salary according to the German TV-L (E13) pay scale, with the salary level determined by professional experience.\n\nThe scientific focus of the UPGREAT-LHC project is the development of a new generation of Monte Carlo event generators to provide robust and reliable theoretical predictions for the Large Hadron Collider. The project spans a variety of topics in collider phenomenology, including higher-order perturbative calculations, resummation, and Monte Carlo event generation. Candidates with expertise in any of these or related areas are encouraged to apply. Applicants should hold a PhD in theoretical particle physics or a related field by the starting date of the appointment and have research experience in at least one of the areas mentioned above or a closely related area. For further information about the project or the position, please do not hesitate to contact me at marius.wiesemann@tu-dortmund.de.\n\nThe Department of Physics at TU Dortmund University offers a vibrant and growing research environment with strong international visibility and close interaction between theoretical and experimental particle physics. Research interests in theoretical particle physics cover a broad range of topics, including precision collider phenomenology, perturbative QCD, flavor physics, effective field theories, and physics beyond the Standard Model. The department is actively involved in the ATLAS and LHCb experiments at CERN. Strong research collaborations exist with the University of Bonn, the University of Siegen, and Forschungszentrum Jülich through the Cluster of Excellence \"Color meets Flavor\". The successful candidate will also benefit from an extensive network of international collaborators within the UPGREAT-LHC project.\nThe position offers extensive opportunities for international collaboration, participation in workshops and conferences, and research visits, including potential stays at CERN, supported by the ERC project.\n\nTU Dortmund University promotes diversity and equal opportunities. In accordance with applicable legal provisions, applications from women will receive preferential consideration. Applications from suitably qualified candidates with severe disabilities are particularly welcome.\n\nApplication:\nApplicants should submit a curriculum vitae, a list of publications, and a brief description of their research interests and plans. A cover letter is optional. Three letters of recommendation should be sent separately by the referees to the email address indicated below.\nApplications and letters of recommendation should be sent by email to:\n\nmarius.wiesemann@tu-dortmund.de\n\nPreference will be given to applications received by December 20, 2026, when the review of applications will begin. However, applications will continue to be accepted until the final deadline of January 7, 2027.",
+   "contact": [
+    "Wiesemann, Marius"
+   ],
+   "apply_urls": [],
+   "letter_urls": [],
+   "created": "2026-12-08",
+   "first_seen": "2026-12-09"
+  },
+  {
+   "id": "3239309",
+   "url": "https://inspirehep.net/jobs/3239309",
+   "position": "Postdoctoral Fellow in primordial magnetic field evolution",
+   "institutions": [
+    "Nordita"
+   ],
+   "ranks": [
+    "POSTDOC"
+   ],
+   "regions": [
+    "Europe"
+   ],
+   "arxiv_categories": [
+    "astro-ph",
+    "physics"
+   ],
+   "deadline_date": "2026-12-31",
+   "status": "open",
+   "description": "The postdoc will work on end-to-end modelling of magnetic field evolution from the early Universe to the present epoch. In particular, the postdoc will focus on the dynamics during the recombination era. This is part of a joint effort within the ERC Synergy Grant COSMOMAG (2026-2032) with Andrii Neronov (APC and Lausanne), Chiara Caprini (CERN and CNRS), and Franco Vazza (U Bologna). Additional postdoc and PhD positions will be advertised in the following years. Frequent visits between the nodes of COSMOMAG are envisaged for discussions and joint coordination of the work.\nThe COSMOMAG project aims at pinning down the origin of cosmological magnetic fields by developing a unified framework tackling the problem from the initial conditions in the early universe up to observations in the present universe: we will study the magnetic field generation in the early universe, use numerical methods to evolve them throughout the universe and predict observable signatures today, to be tested mainly via gamma-ray, radio and gravitational waves observations.\nThis postdoc project consists of understanding the evolution of primordial magnetic fields through the epoch of Recombination. The phenomenology of magnetic field decay is still debated, and to firmly establish the correct decay laws, numerical simulations are essential. In this context, we will mainly use the Pencil Code to simulate the magnetic field evolution from generation to Recombination, complemented with analytical understanding to interpret the simulation results.\nSpecifically, the project will address a number of topics including the magnetic field evolution through the epoch of recombination, and its effects on the Hubble tension.\nImportant prerequisites for the position include some level of understanding of magnetohydrodynamic (MHD) turbulence, and numerical simulations of MHD turbulence on supercomputers. Some familiarity with GPUs will also be beneficial.\nThe successful candidate will work with Professor Axel Brandenburg at Nordita with the possibility of close collaborations with Professors Chiara Caprini, Andrii Neronov, and Franco Vazza. There will also be regular virtual and in-person meetings with other members of the synergy project, as well as members of the astrophysics group at Nordita.",
+   "contact": [
+    "Brandenburg, Axel"
+   ],
+   "apply_urls": [
+    "https://academicjobsonline.org/ajo/jobs/33372"
+   ],
+   "letter_urls": [
+    "https://academicjobsonline.org/ajo/jobs/33372"
+   ],
+   "created": "2026-12-08",
+   "first_seen": "2026-12-09"
+  },
+  {
+   "id": "3239308",
+   "url": "https://inspirehep.net/jobs/3239308",
+   "position": "PhD Studentship: Understanding the Largest Structures in the Universe",
+   "institutions": [
+    "University of Lancashire"
+   ],
+   "ranks": [
+    "PHD"
+   ],
+   "regions": [
+    "Europe"
+   ],
+   "arxiv_categories": [
+    "astro-ph"
+   ],
+   "deadline_date": "2027-01-03",
+   "status": "open",
+   "description": "The Lambda Cold Dark Matter (LCDM) model is the current concordance model of the Universe; it is based on the Cosmological Principle (CP) an assumption which states that our Universe is homogeneous (the same everywhere) and isotropic (in all directions) on large scales.\nObservational large-scale structure (LSS) is concerned with the physical distribution of matter in the Universe. The CP assumes that matter is distributed evenly on large scales. Observational studies remain in conflict, either showing that the matter is indeed homogeneous, or identifying ultra-large-scale structures (uLSSs) which appear to challenge the assumption of homogeneity. Part of the problem is the lack of agreement on what scale homogeneity should be reached.\nThe PhD candidate will review the current consensus of LSS in cosmology and the CP. In the first instance, the candidate will use the method of MgII absorbers tracing galaxies and galaxy clusters to map and analyse the largest structures in the Universe. They will examine how the strength of MgII absorbers correlates with the environment of the absorber. As part of the PhD project, the candidate will produce a comprehensive catalogue of potential uLSSs detected using the MgII absorbers. Individual candidate uLSSs will be investigated with follow-up analysis using independent corroborative data (e.g., galaxy, cluster, and quasar catalogues). The PhD candidate may also investigate CMB temperature / lensing maps along the LOS of uLSS candidates.\nThe candidate will consider the theoretical interpretation of uLSSs. For example, the candidate will make use of simulations of extremely large cosmological volumes (e.g., Flamingo simulations) and compare observational results with theoretical expectations. Any discrepancies identified will be considered further.\nAlternative cosmological scenarios may be considered. For example, Penrose’s Conformal Cyclic Cosmology is unique in naturally predicting rings in LSS (beyond the standard BAO scale). Making steps towards understanding how such uLSSs could form (especially those of unique morphology, such as rings) will be an underlying theme in this project.",
+   "contact": [
+    "Alexia Lopez"
+   ],
+   "apply_urls": [
+    "https://www.jobs.ac.uk/job/DTW162/phd-studentship-understanding-the-largest-structures-in-the-universe"
+   ],
+   "letter_urls": [],
+   "created": "2026-12-08",
+   "first_seen": "2026-12-09"
+  },
+  {
+   "id": "3239307",
+   "url": "https://inspirehep.net/jobs/3239307",
+   "position": "PhD Positions at Nanjing University",
+   "institutions": [
+    "Nanjing U. (main)"
+   ],
+   "ranks": [
+    "PHD"
+   ],
+   "regions": [
+    "Asia"
+   ],
+   "arxiv_categories": [
+    "hep-ex",
+    "hep-th",
+    "physics.acc-ph",
+    "physics.ins-det",
+    "hep-ph"
+   ],
+   "deadline_date": "2026-12-15",
+   "status": "open",
+   "description": "The School of Physics of Nanjing University, through the newly established Samuel C. C. Ting Institute (丁肇中研究所), is inviting applications for fully funded PhD positions starting in September 2027 in experimental and theoretical particle physics, accelerator physics, particle detector development, and fast electronics.\n\nThe Samuel Ting Institute was inaugurated at Nanjing University in November 2026. Led by Prof. Wang Yifang and built in close partnership with the Institute of High Energy Physics (IHEP) of the Chinese Academy of Sciences, the institute aims at bringing together internationally leading particle physicists to create a world-class hub integrating frontier fundamental research, advanced technology development, and talent cultivation. The School of Physics of Nanjing University is one of China's leading physics schools, with a long tradition of excellence in research and education.\n\nPhD projects will be available in research areas including:\nphysics analysis and detector operation for the JUNO (Jiangmen Underground Neutrino Observatory) neutrino experiment; physics studies and detector operation at BESIII (Beijing Spectrometer III); and participation in the AMS-02 experiment on the International Space Station; physics analysis and detector upgrade for ATLAS;\nphysics and detector pre-research for future collider facilities, in particular the Circular Electron-Positron Collider (CEPC/FCC);\naccelerator physics and technology, including future colliders, plasma-based acceleration, high-quality electron diffraction beams, compact light sources, klystron/RF technology, superconducting magnets, advanced radiation imaging technologies and artificial intelligence for accelerators and light sources ;\nparticle detector development, including novel photosensors (PMTs), silicon detectors, TOF-PET, cryogenic and radiation-hard sensor technologies;\nultrafast electronics, ASIC design, trigger and data-acquisition systems for large-scale experiments;\ntheoretical particle and nuclear physics, including neutrino physics, collider physics, physics beyond the Standard Model, QCD and hadron physics, particle astrophysics and cosmology, AI for theoretical physics.\n\nEligibility:\nApplicants should hold (or expect to obtain by September 2027) a Bachelor's degree and a Master's degree in physics.\n\nDeadline:\nApplications should submit materials by 15 December 2026.\n\nContact:\nFor academic questions, practical questions about applications and eligibility, please contact Jinfei WU: wujf@ihep.ac.cn.\n\nSubmitting an application:\nApplications: https://physics-nju.xht100.cn/wlzsbss/. Please submit a CV, university transcripts, and a statement of research interests, and arrange for two letters of recommendation. Applicants are encouraged to indicate their preferred research direction(s) and to contact prospective supervisors informally before applying.\n\nNanjing University is an equal-opportunity institution. We welcome applications from all qualified candidates regardless of nationality, gender, or background.",
+   "contact": [
+    "Wu, Jinfei"
+   ],
+   "apply_urls": [],
+   "letter_urls": [
+    "https://physics-nju.xht100.cn/wlzsbss/"
+   ],
+   "created": "2026-12-08",
+   "first_seen": "2026-12-09"
+  },
+  {
+   "id": "3238961",
+   "url": "https://inspirehep.net/jobs/3238961",
+   "position": "PhD Studentships in Physics – 2027 Intake",
+   "institutions": [
+    "Shandong U."
+   ],
+   "ranks": [
+    "PHD"
+   ],
+   "regions": [
+    "Asia"
+   ],
+   "arxiv_categories": [
+    "hep-ph",
+    "hep-ex",
+    "cond-mat",
+    "quant-ph"
+   ],
+   "deadline_date": "2027-02-06",
+   "status": "open",
+   "description": "The School of Physics at Shandong University (SDU) invites applications from outstanding international students for four-year, English-taught PhD programmes in physics commencing in 2027.\n\nFounded in 1930, the School of Physics is one of the oldest academic units at Shandong University, with a distinguished tradition of excellence in education and scientific research. Shandong University is a leading research-intensive university in China. Physics is one of its national key disciplines, with particular strengths in particle and nuclear physics, condensed matter physics, and optics.\n\nPhD research opportunities are available in the following areas:\n\n1.Particle and Nuclear Physics: theoretical particle physics, high-energy phenomenology, quantum field theory, quantum chromodynamics (QCD), precision collider physics, nuclear physics, and experimental neutrino physics at JUNO.\n\n2.Condensed Matter Physics: theoretical and experimental condensed matter physics, quantum materials, and strongly correlated systems.\n\n3.Optics and Photonics: integrated photonics, topological photonics, micro- and nanophotonics, nonlinear optics, optoelectronics, organic optoelectronics, and femtosecond laser micro- and nanofabrication.\n\nSuccessful candidates will have the opportunity to conduct frontier research under the supervision of experienced faculty members, participate in international research collaborations, and engage in academic exchanges, seminars, workshops, and conferences.\n\nWe welcome highly motivated candidates with a strong academic background in physics or closely related disciplines and a keen interest in pursuing cutting-edge scientific research.\n\nEligibility\nApplicants should be non-Chinese citizens in good physical and mental health, with no criminal record, and hold a master's degree from an institution accredited by the Chinese Ministry of Education.\nApplicants whose native language is not English should provide proof of English proficiency: IELTS 6.0 or above, TOEFL 80 or above (SDU DI code: C296), TOEFL MyBest Scores 80 or above, TOEFL Essentials 8 points or above, or equivalent proof. Applicants whose previous highest-level education was taught in English may submit proof of the language of instruction instead.\n\nDeadline\nApplications for the Chinese Government Scholarship should be submitted by 6 February 2027.\n\nSubmitting an application\nApplications should be submitted through the Shandong University Application System for International Students: http://www.apply.sdu.edu.cn\nApplication materials and detailed instructions: https://istudy.sdu.edu.cn/info/1291/4056.htm\n\nContact\nAdmissions Office for International Students, Shandong University\nTel: +86-531-88364854\nEmail: admission@email.sdu.edu.cn\nWebsite: http://www.istudy.sdu.edu.cn",
+   "contact": [
+    "Admissions Office for International Students"
+   ],
+   "apply_urls": [
+    "http://www.en.phy.sdu.edu.cn/"
+   ],
+   "letter_urls": [],
+   "created": "2026-12-08",
+   "first_seen": "2026-12-09"
+  },
+  {
+   "id": "3238949",
+   "url": "https://inspirehep.net/jobs/3238949",
+   "position": "Joint Postdoctoral Position in Theoretical Particle Physics (with Cornell University）",
+   "institutions": [
+    "UCAS, Beijing"
+   ],
+   "ranks": [
+    "POSTDOC"
+   ],
+   "regions": [
+    "Asia"
+   ],
+   "arxiv_categories": [
+    "hep-ph",
+    "hep-th"
+   ],
+   "deadline_date": "2027-02-01",
+   "status": "open",
+   "description": "The International Centre for Theoretical Physics Asia-Pacific (ICTP-AP) in Beijing, in collaboration with the theoretical particle physics group in the Department of Physics at Cornell University, invites applications for one joint postdoctoral position. Applicants should hold a PhD in physics or a closely related field by the start date and have research experience in theoretical particle physics.\n\nWe particularly welcome applicants with interests in axion physics, strong dynamics, physics beyond the Standard Model, or effective field theory.\n\nThe successful candidate will work with Prof. Teng Ma at ICTP-AP https://inspirehep.net/authors/1064170 and Prof. Csaba Csáki, John A. Newman Professor of Physical Sciences at Cornell University. Prof.Csaba Csáki’s research focuses on theoretical particle physics beyond the Standard Model. The position is based at ICTP-AP in Beijing. The successful candidate is expected to spend approximately three months each year at Cornell University in Ithaca, New York, subject to obtaining any required U.S. visa. The initial appointment is for two years, with the possibility of extension for a third year.\n\nThe salary is approximately CNY 320,000 per year before tax. ICTP-AP provides benefits and additional funding for research travel. The successful candidate will be encouraged to apply for university-level postdoctoral fellowships, which may provide additional salary support.\n\nAbout ICTP-AP\nICTP-AP is based in Beijing and affiliated with the University of Chinese Academy of Sciences (UCAS). It is a Category 2 Centre under the auspices of UNESCO and works in cooperation with the Chinese Academy of Sciences (CAS), the National Natural Science Foundation of China (NSFC), and the Abdus Salam International Centre for Theoretical Physics (ICTP) in Trieste, Italy.\n\nOnline Application\nApplicants should submit the following materials through AcademicJobsOnline link: https://academicjobsonline.org/ajo/jobs/33545\n• A cover letter and curriculum vitae\n• A research statement\n• Three letters of recommendation\n• A list of publications\nFor inquiries, please contact Prof. Teng Ma (mateng@ucas.ac.cn) or Prof. Csaba Csáki (csaki@cornell.edu) with the subject line “PD_joint.”\n\nReview of applications will begin on Jan 10th, 2027 and continue until the position is filled. The start date is flexible, and an early start is welcome.",
+   "contact": [
+    "Ma, Teng",
+    "Csaki, Csaba"
+   ],
+   "apply_urls": [],
+   "letter_urls": [
+    "https://academicjobsonline.org/ajo/jobs/33545"
+   ],
+   "created": "2026-12-08",
+   "first_seen": "2026-12-09"
+  },
+  {
    "id": "3238907",
    "url": "https://inspirehep.net/jobs/3238907",
    "position": "Postdoctoral position in gravitational-wave searches with pulsar timing and astrometry",
@@ -120,13 +522,13 @@
    ],
    "deadline_date": "2026-12-31",
    "status": "open",
-   "description": "The experimental high-energy physics group at Texas A&M University invites applications for postdoctoral research associate positions to work on the CMS experiment at the Large Hadron Collider (LHC).\n\nThe TAMU CMS group is actively engaged in physics analyses focusing on Higgs and searches for physics beyond the Standard Model, particularly in scenarios with new physics coupling to the Higgs sector. The group is particularly active in detector and electronics R&D, muon (CSC and GEM), tracker and trigger upgrades, as well as detector operations. For more information on the TAMU-CMS group, visit https://u.tamu.edu/tamu-cms.\n\nCandidates should anticipate taking leading roles in physics analyses as well as detector upgrade R&D and/or operations and should expect a non-negligible amount of travel, including internationally. Primary locations for the positions can potentially include CERN, Texas A&M University, or Fermilab and are negotiable depending on individual circumstances and specific projects; primary location may change over time as projects evolve. Candidates must possess an earned Ph.D. in experimental particle physics or a related field and must have demonstrated abilities pertinent to the anticipated activities. While we anticipate successful candidates to join the group as soon as possible, the actual start date may be negotiable. Salary will be commensurate with experience.\n\nTo apply, upload a single PDF with a cover letter, CV, publication list, and a brief statement of research interests (maximum five pages) https://tamus.wd1.myworkdayjobs.com/en-US/TAMU_External/job/Postdoctoral-Research-Associate_R-078519 (Postdoctoral Research Associate). As part of the application process, applicants will be asked to request at least three letters of reference through Xref; this will be initiated by the Department of Physics and Astronomy for every applicant. For full consideration, applications must be received by December 31, 2026; however, applications will be considered until the positions are filled. For more information, please contact Prof. Safonov (safonov@tamu.edu) or Dr. Androsov (androsov@tamu.edu).\n\nTexas A&M University is an Equal Opportunity/Affirmative Action/Veterans/Disability Employer committed to diversity.",
+   "description": "The experimental high-energy physics group at Texas A&M University invites applications for postdoctoral research associate positions to work on the CMS experiment at the Large Hadron Collider (LHC).\n\nThe TAMU CMS group is actively engaged in physics analyses focusing on Higgs and searches for physics beyond the Standard Model, particularly in scenarios with new physics coupling to the Higgs sector. The group is particularly active in detector and electronics R&D, muon (CSC and GEM), tracker and trigger upgrades, as well as detector operations. For more information on the TAMU-CMS group, visit https://u.tamu.edu/tamu-cms.\n\nCandidates should anticipate taking leading roles in physics analyses as well as detector upgrade R&D and/or operations and should expect a non-negligible amount of travel, including internationally. Primary locations for the positions can potentially include CERN, Texas A&M University, or Fermilab and are negotiable depending on individual circumstances and specific projects; primary location may change over time as projects evolve. Candidates must possess an earned Ph.D. in experimental particle physics or a related field and must have demonstrated abilities pertinent to the anticipated activities. While we anticipate successful candidates to join the group as soon as possible, the actual start date may be negotiable. Salary will be commensurate with experience.\n\nTo apply, upload a single PDF with a cover letter, CV, publication list, and a brief statement of research interests (maximum five pages) https://tamus.wd1.myworkdayjobs.com/TAMU_External/job/College-Station-TX/Postdoctoral-Research-Associate_R-098711-1 (Postdoctoral Research Associate). As part of the application process, applicants will be asked to request at least three letters of reference through Xref; this will be initiated by the Department of Physics and Astronomy for every applicant. For full consideration, applications must be received by December 31, 2026; however, applications will be considered until the positions are filled. For more information, please contact Prof. Safonov (safonov@tamu.edu) or Dr. Androsov (androsov@tamu.edu).\n\nTexas A&M University is an Equal Opportunity/Affirmative Action/Veterans/Disability Employer committed to diversity.",
    "contact": [
     "Alexei Safonov",
     "Konstantin Androsov"
    ],
    "apply_urls": [
-    "https://tamus.wd1.myworkdayjobs.com/en-US/TAMU_External/job/Postdoctoral-Research-Associate_R-078519"
+    "https://tamus.wd1.myworkdayjobs.com/TAMU_External/job/College-Station-TX/Postdoctoral-Research-Associate_R-098711-1"
    ],
    "letter_urls": [],
    "created": "2026-12-07",
@@ -595,7 +997,7 @@
    ],
    "deadline_date": "2027-01-15",
    "status": "open",
-   "description": "We invite applications for a PhD position in cosmology and astrophysics at the University of Geneva, starting in April 2027.\n\nThe candidate must have completed a Master degree in physics or equivalent by the starting date. The position is funded for 4 years. The gross salary ranges from CHF 51'000 to CHF 59'000 per annum. PhD students are required to participate in academic activities such as teaching or the organisation of seminars.\n\nProject: The project will be supervised by Prof. Camille Bonvin and Dr Martin Millon, and in collaboration with Prof. Martin Kunz. It will combine galaxy-scale strong lensing and weak gravitational lensing from Euclid. The goal is to measure the Weyl potential, i.e. the potential that deflects light, from the kpc scales of Einstein rings to the linear scales used in cosmology. The Weyl potential across scales will then be used to test the properties of dark matter and the validity of General Relativity. The project will involve theoretical developments and data analysis.\n\nGroup: The Cosmology and Astroparticle physics group is strongly involved in galaxy clustering, weak and strong gravitational lensing, gravitational waves, dark matter, dark energy, and modified gravity, see http://cosmology.unige.ch/. Senior members of the group are: Camille Bonvin, Martin Kunz, Michele Maggiore, Martin Millon and Antonio Riotto.\n\nApplication: Applications should be submitted via academicjobsonline: by January 15 2027. Please submit a CV, a transcript of all courses with grades, and a personal statement (maximum 1 page) describing your interest in the projects. Please also submit the name and email address of two referees, who will be contacted for letters of recommendation. Candidates are also encouraged to submit their master's thesis or a scientific report resulting from their previous research activities.",
+   "description": "We invite applications for a PhD position in cosmology and astrophysics at the University of Geneva, starting in April 2027. A later starting date may be agreed upon, but no later than June 2027.\n\nThe candidate must have completed a Master degree in physics or equivalent by the starting date. The position is funded for 4 years. The gross salary ranges from CHF 51'000 to CHF 59'000 per annum. PhD students are required to participate in academic activities such as teaching or the organisation of seminars.\n\nProject: The project will be supervised by Prof. Camille Bonvin and Dr Martin Millon, and in collaboration with Prof. Martin Kunz. It will combine galaxy-scale strong lensing and weak gravitational lensing from Euclid. The goal is to measure the Weyl potential, i.e. the potential that deflects light, from the kpc scales of Einstein rings to the linear scales used in cosmology. The Weyl potential across scales will then be used to test the properties of dark matter and the validity of General Relativity. The project will involve theoretical developments and data analysis.\n\nGroup: The Cosmology and Astroparticle physics group is strongly involved in galaxy clustering, weak and strong gravitational lensing, gravitational waves, dark matter, dark energy, and modified gravity, see http://cosmology.unige.ch/. Senior members of the group are: Camille Bonvin, Martin Kunz, Michele Maggiore, Martin Millon and Antonio Riotto.\n\nApplication: Applications should be submitted via academicjobsonline: by January 15 2027. Please submit a CV, a transcript of all courses with grades, and a personal statement (maximum 1 page) describing your interest in the projects. Please also submit the name and email address of two referees, who will be contacted for letters of recommendation. Candidates are also encouraged to submit their master's thesis or a scientific report resulting from their previous research activities.",
    "contact": [
     "Bonvin, Camille",
     "Millon, Martin"
@@ -11220,49 +11622,6 @@
    }
   },
   {
-   "id": "3208682",
-   "url": "https://inspirehep.net/jobs/3208682",
-   "position": "Postdoctoral position in lattice simulations of cosmic inflation with gauge fields (m/f/d)",
-   "institutions": [
-    "Garching, Max Planck Inst."
-   ],
-   "ranks": [
-    "POSTDOC"
-   ],
-   "regions": [
-    "Europe"
-   ],
-   "arxiv_categories": [
-    "astro-ph",
-    "hep-lat",
-    "gr-qc"
-   ],
-   "deadline_date": "2026-12-08",
-   "status": "open",
-   "description": "Category: Post-doctoral Positions and Fellowships\nInstitution: Max Planck Institute for Astrophysics\nDepartment: Physical Cosmology\nNumber of Positions Available: 1\nDuration: 4 Years\nCould the duration be extended? No\nWork Arrangement: In-Person\nIn-Person Location(s): Garching, Germany\n\nPostdoctoral position in lattice simulations of cosmic inflation with gauge fields\n\nWe are seeking to fill one postdoctoral position within the ERC Advanced Grant project NewPhysCMB (Finding New Physics from the Polarized Light of the Cosmic Microwave Background), which aims to establish cosmological parity violation as a new probe of the physics behind dark matter, dark energy, and cosmic inflation. Within this program, Work Package 3 (WP3) uses pioneering lattice simulations of scalar and gauge fields during inflation to study primordial parity violation, including chiral and non-Gaussian primordial gravitational waves and parity-violating non-Gaussian density fluctuations.\n\nThe position is funded by the ERC Advanced Grant 2025 program NewPhysCMB and the successful candidate will work closely with Prof. Dr. Eiichiro Komatsu, Director of the Department of Physical Cosmology at the Max Planck Institute for Astrophysics (MPA) and Dr. Drew Jamieson, a postdoctoral Fellow at the Perimeter Institute.\n\nThe intended research projects include, but are not limited to, the development, analysis, and interpretation of lattice simulations of cosmic inflation with gauge fields. Some of the addressed science topics include:\n\n• Analysis of primordial density fluctuations sourced by the nonlinear dynamics of gauge fields during inflation, going beyond linear and semi-analytical treatments\n• Extension of the team’s existing lattice inflation code from Abelian to non-Abelian (e.g. SU(2)) gauge fields\n• Calculation of the statistical properties of chiral, non-Gaussian, and non-scale-invariant primordial gravitational waves from simulation outputs, and their signatures for CMB and direct gravitational-wave experiments\n• Generation of “ab initio” simulated realizations of CMB and large-scale structure observables using lattice-simulation outputs as initial conditions\nWithin these areas, we seek to fill one postdoctoral position intended for a promising young scientist who completed their PhD within the last six years. The term of employment is four years. The nominal starting date is 1 September 2027, but earlier start dates are also possible if the selected candidate is available. The appointed candidate is expected to interact closely with other members of the Physical Cosmology department and with collaborators working on lattice methods for inflation.\n\nApplicants are expected to have a strong numerical / computational background and experience with early-universe cosmology, field theory in an expanding universe, and/or high-performance lattice simulations. Familiarity with gauge fields in inflation, primordial non-Gaussianity, or gravitational-wave phenomenology is an advantage.\n\nSalaries are paid at German civil service rates (the gross annual pre-tax income includes a special annual payment and depends on prior post-doctoral experience). The position comes with 30 days holiday entitlement, social security insurance (e.g. health insurance), and social benefits according to the regulations for public service.\n\nThe MPA (https://www.mpa-garching.mpg.de/) is a major German institution dedicated to theoretical, computational, and interpretational research in astrophysics and cosmology. We are situated north of Munich on a research campus which hosts the largest European concentration of astronomers. The campus is directly connected to central Munich by subway. The Institute offers a vibrant research community, runs a vigorous visitor programme and is housed in an attractive, specially designed building with excellent infrastructure, including powerful MPA-owned parallel computing clusters. It has also privileged access to supercomputers at the Max Planck Computing",
-   "contact": [
-    "Komatsu, Eiichiro"
-   ],
-   "apply_urls": [
-    "https://wwwmpa.mpa-garching.mpg.de/appl/lat2026/register.php"
-   ],
-   "letter_urls": [],
-   "created": "2026-09-29",
-   "first_seen": "2026-12-07",
-   "scores": {
-    "General interest": 0.916,
-    "Dark Matter": 0.916,
-    "Phase Transitions": 0.991,
-    "GW": 0.981
-   },
-   "score": 0.991,
-   "best_topic": "Phase Transitions",
-   "why": {
-    "keywords": {},
-    "similarity": 0.947
-   }
-  },
-  {
    "id": "3207889",
    "url": "https://inspirehep.net/jobs/3207889",
    "position": "Postdoc position on Belle II experiment",
@@ -14278,7 +14637,20 @@
   "3237758": "2026-12-08",
   "3237266": "2026-12-08",
   "3237265": "2026-12-08",
-  "3237264": "2026-12-08"
+  "3237264": "2026-12-08",
+  "3239400": "2026-12-09",
+  "3239398": "2026-12-09",
+  "3239392": "2026-12-09",
+  "3239391": "2026-12-09",
+  "3239379": "2026-12-09",
+  "3239357": "2026-12-09",
+  "3239311": "2026-12-09",
+  "3239310": "2026-12-09",
+  "3239309": "2026-12-09",
+  "3239308": "2026-12-09",
+  "3239307": "2026-12-09",
+  "3238961": "2026-12-09",
+  "3238949": "2026-12-09"
  },
  "settings": {
   "categories": [
@@ -14299,6 +14671,6 @@
   "Phase Transitions",
   "GW"
  ],
- "open_total": 361,
- "generated": "2026-12-08T12:32:30+00:00"
+ "open_total": 375,
+ "generated": "2026-12-09T10:14:59+00:00"
 }
