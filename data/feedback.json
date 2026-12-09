@@ -240,6 +240,24 @@
     "Phase transitions & GWs",
     "Dark Matter"
    ]
+  },
+  "2612.11411": {
+   "date": "2026-12-09",
+   "title": "Finite-temperature boson stars",
+   "abstract": "The complex scalar field describing a boson star is often interpreted as the order parameter of a Bose-Einstein condensate in the low-temperature regime. Standard statistical-mechanic arguments imply that, in the presence of self-interactions, such condensates should exhibit superfluid behavior. After confirming this expectation through a Landau-type argument, we construct a thermodynamically consistent two-component model for boson-star dynamics, in which the scalar field acts as a Gross-Pitaevskii order parameter while hydrodynamic variables describe the excitations. Finally, we determine the finite-temperature corrections to spherically symmetric equilibrium boson-star configurations. Our results suggest that these corrections manifest themselves as a shell of thermal pressure enclosing the boson star's bulk, which can destabilize it above a certain temperature. In particular, we find evidence that no stable, self-interacting boson stars can exist above a critical temperature that varies with the interaction strength, but that attains a global maximum.",
+   "topics": [
+    "General interest",
+    "Phase Transitions"
+   ]
+  },
+  "2612.10954": {
+   "date": "2026-12-09",
+   "title": "Distinguishability of Neutron Star Equations of State with Next-Generation Gravitational-Wave Detectors",
+   "abstract": "The tidal deformability of neutron stars, first constrained by the binary neutron star merger GW170817, provides a direct probe of the dense matter equation of state. In this work, we construct neutron star equations of state from three relativistic mean field parameter sets, Liu, NL3, and QMC, and examine how well they can be distinguished through the binary tidal deformability $\\tildeΛ$ with the second-generation LIGO A$+$ and the third-generation Einstein Telescope. The posterior probability density functions of $\\tildeΛ$ are obtained for a GW170817-like signal using Fisher matrix analysis with the TaylorF2 waveform. For LIGO A$+$, only the NL3 posterior is clearly separated, while those of Liu and QMC are only marginally resolved; with the Einstein Telescope the posteriors become much narrower and all three equations of state are mutually distinguishable. Taking the Liu-QMC pair as the limiting case, the two models can be distinguished at the $1σ$ level out to approximately 100 Mpc with LIGO A$+$, whereas the Einstein Telescope extends this range to approximately 700 Mpc.",
+   "topics": [
+    "General interest",
+    "GW"
+   ]
   }
  },
  "checked": {
@@ -261,6 +279,7 @@
   "2026-11-30": "2026-11-30",
   "2026-12-01": "2026-12-02",
   "2026-12-02": "2026-12-03",
-  "2026-12-03": "2026-12-07"
+  "2026-12-03": "2026-12-07",
+  "2026-12-07": "2026-12-07"
  }
 }

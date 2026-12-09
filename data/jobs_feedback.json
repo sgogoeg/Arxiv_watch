@@ -1,11 +1,11 @@
 {
  "starred": {
-  "3222096": {
-   "id": "3222096",
-   "url": "https://inspirehep.net/jobs/3222096",
-   "position": "Multiple PhD Positions in Theoretical Particle Physics, Cosmology, and Astroparticle Physics",
+  "3235787": {
+   "id": "3235787",
+   "url": "https://inspirehep.net/jobs/3235787",
+   "position": "KSETA Europe: PhD positions in theoretical and experimental (astro-)particle physics and enabling technologies",
    "institutions": [
-    "Astrocent Institute (International Institute for Particle Astrophysics of the Polish Academy of Sciences)"
+    "KIT, Karlsruhe"
    ],
    "ranks": [
     "PHD"
@@ -13,20 +13,40 @@
    "regions": [
     "Europe"
    ],
-   "deadline_date": "2026-12-10",
+   "deadline_date": "2027-01-31",
    "arxiv_categories": [
     "hep-ph",
+    "hep-ex",
     "astro-ph",
-    "hep-th",
-    "physics"
+    "physics.acc-ph",
+    "physics.ins-det"
    ],
-   "starred": "2026-12-07"
+   "starred": "2026-12-09"
   }
  },
  "dismissed": {
+  "3122060": "2026-12-09",
+  "3204632": "2026-12-09",
+  "3216433": "2026-12-09",
+  "3218241": "2026-12-09",
+  "3219824": "2026-12-09",
   "3220940": "2026-12-07",
+  "3222096": "2026-12-09",
+  "3222662": "2026-12-09",
+  "3225395": "2026-12-09",
+  "3226834": "2026-12-09",
+  "3227318": "2026-12-09",
+  "3227844": "2026-12-09",
+  "3227914": "2026-12-09",
   "3229756": "2026-12-07",
   "3230914": "2026-12-07",
-  "3230923": "2026-12-07"
+  "3230921": "2026-12-09",
+  "3230923": "2026-12-07",
+  "3232435": "2026-12-09",
+  "3234285": "2026-12-09",
+  "3235219": "2026-12-09",
+  "3236642": "2026-12-09",
+  "3236643": "2026-12-09",
+  "3237211": "2026-12-09"
  }
 }
