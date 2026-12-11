@@ -11,15 +11,23 @@ Files the dashboard edits (through GitHub commits):
   my_papers.json  {"papers": [{"query", "label", "added"}]}
   settings.json   {"categories": [...], "topics": [{name, description, seed_ids, keywords,
                    negative_keywords, aggregate}],   (each overrides config.yaml when set)
-                   "jobs": {"categories": [...], "regions": [...], "ranks": [...]}}
-                  ("jobs": Jobs tab filters, empty list = any; absent = no Jobs feed)
-  jobs_feedback.json {"starred": {job_id: job snapshot}, "dismissed": {job_id: date}}
+                   "jobs": {"categories": [...], "regions": [...], "ranks": [...], "sources": [...]}}
+                  ("jobs": Jobs tab filters, empty list = any; absent = no Jobs feed. "sources": "inspire", "ajo";
+                   written only when a source is left out)
+  jobs_feedback.json {"starred": {job_id: job snapshot}, "dismissed": {job_id: date},
+                   "duplicates": {job_id: id of the posting it repeats}, "distinct": {job_id: date}}
+                  ("duplicates": flagged on the dashboard; "distinct": a pipeline `duplicate_of` the user undid.
+                   The dashboard applies both; the pipeline ignores them)
 
 Files the pipeline writes:
   days/YYYY-MM-DD.json, index.json, author_matches.json, citations.json, jobs.json
-  jobs.json       {"jobs": [{"id", "url", "position", "institutions", "ranks", "regions", "arxiv_categories",
-                   "deadline_date", "description", "contact", "apply_urls", "first_seen", "scores", "score",
-                   "best_topic", "why"}], "first_seen": {job_id: date}, "settings", "topics", "generated"}
+  jobs.json       {"jobs": [{"id", "source", "url", "position", "institutions", "ranks", "regions",
+                   "arxiv_categories", "deadline_date", "description", "contact", "apply_urls", "first_seen",
+                   "scores", "score", "best_topic", "why"}], "first_seen": {job_id: date}, "settings", "topics",
+                   "open_total", "open_by_source", "generated"}
+                  (AcademicJobsOnline jobs: id "ajo:<n>", plus "department", "location", "disciplines", "end_date";
+                   missing "source" = "inspire". Duplicates: an INSPIRE job's "also" lists the AJO ads it links to,
+                   which are left out; a likely AJO copy found by institution and title stays, with "duplicate_of")
   index.json      {"days": [{"date", "count" (shortlisted), "fetched", "selected" (reached a topic's
                    threshold or has a followed author)}], "topics", "threshold", "generated"}
 """
@@ -35,7 +43,7 @@ DEFAULTS: dict[str, Any] = {
     "authors.json": {"authors": []},
     "my_papers.json": {"papers": []},
     "settings.json": {},
-    "jobs_feedback.json": {"starred": {}, "dismissed": {}},
+    "jobs_feedback.json": {"starred": {}, "dismissed": {}, "duplicates": {}, "distinct": {}},
     "jobs.json": {"jobs": [], "first_seen": {}, "generated": None},
     "author_matches.json": {"authors": {}, "backfilled": []},
     "citations.json": {"papers": {}, "updated": None},

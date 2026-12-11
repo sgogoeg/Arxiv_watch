@@ -12,6 +12,8 @@ FIX = Path(__file__).parent / "fixtures" / "inspire_jobs.json"
 
 def _http(pages: list[dict], seen: list | None = None) -> Http:
     def handler(req: httpx.Request) -> httpx.Response:
+        if req.url.host == "academicjobsonline.org":  # AJO is covered in test_jobs_ajo.py
+            return httpx.Response(404)
         if seen is not None:
             seen.append(dict(req.url.params))
         k = int(req.url.params.get("page", 1)) - 1

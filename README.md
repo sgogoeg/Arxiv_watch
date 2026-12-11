@@ -18,7 +18,7 @@ LaTeX in titles and abstracts is rendered with KaTeX.
 | (Daily, top) | A one-line summary: how many papers were selected, and a bar of them by category. Open it for a pie chart, followed-author, saved, I care and deleted counts, and frequent terms. |
 | **Interests** | Your overview topic (*General interest*) as a radar scope. Each folder marked as a classifier category is a sector, and papers that fit none of them get their own sector at the top. The nearer the centre, the better the match; papers inside the dashed ring reached your threshold. Below the scope, those papers are listed by sector, starting with the ones outside your folders. Tap a sector to filter, or a dot to jump to its paper. *What General interest learns from* lists its example papers, with a link to edit them. |
 | **Calendar** | A month view of announcement days: which ones you've checked, which you haven't, and how many papers each had that reached your threshold (or have a followed author). Tap a day to open it in Daily. |
-| **Jobs** | Open INSPIRE-HEP job postings in your fields and regions (Settings → Jobs), refreshed every run. Filter by rank (PhD by default), region and text; sort by deadline, match to your topics, or newest. Postings that appeared since your last visit are marked *New*, deadlines within two weeks are highlighted. Star jobs to keep them (they stay listed after the posting closes) or dismiss them. |
+| **Jobs** | Open job postings from INSPIRE-HEP and AcademicJobsOnline in your fields and regions (Settings → Jobs, where either source can be switched off), refreshed every run. An ad listed on both sites is shown once: when INSPIRE links to the AJO ad, or when the institution and title match (the card then says *Also listed on…*, and *Not the same job* splits a wrong match). Mark any other repeat with *Same as…* on its card. AcademicJobsOnline has no API: its RSS feeds are read, and an ad's field and rank are inferred from its title, department and disciplines (ads whose field can't be told are kept and ranked by your topics). Filter by rank (PhD by default), region and text; sort by deadline, match to your topics, or newest. Postings that appeared since your last visit are marked *New*, deadlines within two weeks are highlighted. Star jobs to keep them (they stay listed after the posting closes) or dismiss them. |
 | **Stats** | Analytics for a day. *General*: everything fetched (categories, title terms, active authors, authors per paper, similarity to your topics). *Personalized*: what passed your filters (per-topic counts, score distribution, pass rate by category, top papers). |
 | **Authors** | Follow one name or paste a list. Their new papers are always shown in Daily; the last 30 days are backfilled when you add someone. |
 | **My papers** | Add your papers by arXiv ID, DOI or title. Shows citation counts over time, new citations since your last visit, and the citing papers. |
@@ -126,12 +126,12 @@ Tests: `pytest` (fast). `pytest -m slow` also trains a tiny SetFit model end to 
 | `author_matches.json` | pipeline | papers per followed author |
 | `citations.json` | pipeline | counts, history and citing works for your papers |
 | `seeds.json` | pipeline | metadata cache for topic seed papers |
-| `jobs.json` | pipeline | open INSPIRE job postings matching your Jobs settings, with topic scores and first-seen dates |
+| `jobs.json` | pipeline | open INSPIRE-HEP and AcademicJobsOnline job postings matching your Jobs settings, with topic scores and first-seen dates |
 | `feedback.json` | dashboard | deleted and "I care" papers, days you've checked |
 | `library.json` | dashboard | folders and saved papers |
 | `authors.json` | dashboard | followed authors |
 | `my_papers.json` | dashboard | papers to track citations for |
-| `jobs_feedback.json` | dashboard | starred and dismissed jobs |
+| `jobs_feedback.json` | dashboard | starred and dismissed jobs, and postings you marked as the same (or not) |
 
 ## Limits and privacy
 

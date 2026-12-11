@@ -83,8 +83,21 @@ Check memory and step time before raising any of these.
   `seeds.json` caches arXiv metadata for topic `seed_ids` (`ensure_seeds`); a newly added seed has no title on the
   dashboard until the next `run` fetches it.
 - **Jobs** (`jobs.py`): every run (and `refresh`) fetches all open postings from INSPIRE's `/api/jobs` (a few
-  hundred) and filters them locally by `settings.json` `jobs` (fields, regions, ranks; absent = feature off). INSPIRE
-  fields are coarse (`astro-ph`), so `field_match` matches on the archive. Jobs are scored with prefilter similarity
+  hundred) and AcademicJobsOnline (`jobs_ajo.py`), and filters them locally by `settings.json` `jobs` (fields, regions,
+  ranks, sources; absent = feature off). INSPIRE fields are coarse (`astro-ph`), so `field_match` matches on the
+  archive.
+  - AJO has no API. `jobs_ajo` reads the RSS 1.0 `--all` feed of the AJO discipline group covering the user's
+    archives (group 1 = physics, ~2 MB; robots.txt asks for a 5 s crawl delay). It infers archives and ranks from
+    title, department and disciplines with regexes, and regions from the country code. IDs are `ajo:<n>`.
+  - `matches` lets a job through when it has no categories, regions or ranks (the source didn't say).
+  - Duplicates across sources:
+    - An AJO ad that an INSPIRE posting links to (`referenced_ids`) is dropped, and the posting's `also` names it.
+    - A likely copy without a link (`likely_duplicates`: a shared institution word, near-identical titles, and the
+      same deadline when the title only names the rank) stays in `jobs.json` with `duplicate_of`, so it can be undone.
+    - The dashboard (`jobGroups`) hides copies under the kept card. It also applies the user's flags in
+      `jobs_feedback.json` (`duplicates` from "Same as…", `distinct` from "Not the same job").
+  - If one source fails, its previous postings are kept.
+  - Tests use `tests/fixtures/ajo_feed.xml`: 12 real items. Jobs are scored with prefilter similarity
   ranked within the day (`percentile_scores`), not SetFit. `refresh` has no embedder installed, so it keeps known
   jobs' previous scores. A failed fetch keeps the previous `jobs.json`.
 - `store.py`'s docstring documents the shapes. `feedback.json` also holds `checked` (days marked done in the Calendar
@@ -124,6 +137,8 @@ Check memory and step time before raising any of these.
   no threshold tick, `--signal` only within 7 days). Job scores are within-day ranks, so the "Strong match" text is
   shown only for the top 10% and no threshold applies. "New" compares `first_seen` with the previous visit, which
   is stored per browser in localStorage (`jobs-visit`). Starred jobs keep a snapshot in `jobs_feedback.json`.
+  "Same as…" (`openDupDialog`) flags a repeat; a group counts as starred if any member is. Below 640px the source
+  link is hidden (the title opens the same page), so the actions stay on one row; check that before adding an action.
 - Interests tab (`renderInterests` / `interestModel` / `scopeSvg`): the overview topic (`aggregate`) drawn as a radar
   scope. Sectors are the classifier-category folders plus `OUTSIDE` (papers below threshold for every folder) at
   12 o'clock. The radius is a rank, not the raw score: the threshold ring sits at half the radius, with ranked papers

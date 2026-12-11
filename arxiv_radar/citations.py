@@ -41,6 +41,11 @@ class Http:
         self._last = 0.0
 
     def get_json(self, url: str, params: dict | None = None, headers: dict | None = None) -> dict | None:
+        r = self.get(url, params, headers)
+        return r.json() if r is not None else None
+
+    def get(self, url: str, params: dict | None = None, headers: dict | None = None) -> httpx.Response | None:
+        """A 200 response, or None (404, other client errors, or server errors after retries)."""
         backoff = 2.0
         for attempt in range(4):
             wait = self.min_interval - (time.monotonic() - self._last)
@@ -55,7 +60,7 @@ class Http:
                 if r.status_code == 404:
                     return None
                 if r.status_code == 200:
-                    return r.json()
+                    return r
                 log.warning("%s returned %s", url, r.status_code)
                 if r.status_code not in (429, 500, 502, 503, 504):
                     return None

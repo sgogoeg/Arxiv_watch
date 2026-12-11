@@ -1,0 +1,750 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<rdf:RDF
+ xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+ xmlns="http://purl.org/rss/1.0/"
+ xmlns:admin="http://webns.net/mvcb/"
+ xmlns:ads="https://academicjobsonline.org/ajo/ads.rss"
+ xmlns:content="http://purl.org/rss/1.0/modules/content/"
+ xmlns:dc="http://purl.org/dc/elements/1.1/"
+ xmlns:syn="http://purl.org/rss/1.0/modules/syndication/"
+ xmlns:taxo="http://purl.org/rss/1.0/modules/taxonomy/"
+>
+
+<channel rdf:about="https://academicjobsonline.org/ajo/Physics">
+<title>Physics Job Listing</title>
+<link>https://academicjobsonline.org/ajo/Physics</link>
+<description>Physics Job Listing</description>
+<dc:language>en-us</dc:language>
+<dc:rights>(c) Copyright 2026 AcademicJobsOnline.Org. All Rights Reserved.</dc:rights>
+<dc:date>2026-12-11T08:50:12-05:00</dc:date>
+<dc:publisher>academicjobsonline.org</dc:publisher>
+<syn:updateBase>2026-01-01T12:00:00-05:00</syn:updateBase>
+<syn:updateFrequency>1</syn:updateFrequency>
+<syn:updatePeriod>daily</syn:updatePeriod>
+<items>
+ <rdf:Seq>
+ <rdf:li rdf:resource="https://academicjobsonline.org/ajo/University%20of%20Hawaii%20at%20Manoa%20--%20Henning%20group/Physics%20and%20Astronomy%20--%20Henning%20group%20%28HEP%20Theory%29/33657?rss" />
+ <rdf:li rdf:resource="https://academicjobsonline.org/ajo/KAIST/Physics/33651?rss" />
+ <rdf:li rdf:resource="https://academicjobsonline.org/ajo/Technion%20-%20Israel%20Institute%20of%20Technology/Physics/33650?rss" />
+ <rdf:li rdf:resource="https://academicjobsonline.org/ajo/ISTA/Academic%20Affairs/33658?rss" />
+ <rdf:li rdf:resource="https://academicjobsonline.org/ajo/Technion%20-%20Israel%20Institute%20of%20Technology/Physics/33649?rss" />
+ <rdf:li rdf:resource="https://academicjobsonline.org/ajo/UZH/Department%20of%20Physics/33639?rss" />
+ <rdf:li rdf:resource="https://academicjobsonline.org/ajo/Northwestern/CIERA/33647?rss" />
+ <rdf:li rdf:resource="https://academicjobsonline.org/ajo/Stanford/SITP/31056?rss" />
+ <rdf:li rdf:resource="https://academicjobsonline.org/ajo/Universite%20de%20Sherbrooke/Institut%20Quantique/28229?rss" />
+ <rdf:li rdf:resource="https://academicjobsonline.org/ajo/LIGO%20Laboratory/29381?rss" />
+ <rdf:li rdf:resource="https://academicjobsonline.org/ajo/University%20of%20Science%20and%20Technology%20of%20China%20%28USTC%29/Shanghai%20Institute%20of%20Advanced%20Study/29470?rss" />
+ <rdf:li rdf:resource="https://academicjobsonline.org/ajo/HKUST/Physics/30879?rss" />
+ </rdf:Seq>
+</items>
+</channel>
+
+<item rdf:about="https://academicjobsonline.org/ajo/University%20of%20Hawaii%20at%20Manoa%20--%20Henning%20group/Physics%20and%20Astronomy%20--%20Henning%20group%20%28HEP%20Theory%29/33657?rss">
+<title>Postdoctoral Associate</title>
+<link>https://academicjobsonline.org/ajo/University%20of%20Hawaii%20at%20Manoa%20--%20Henning%20group/Physics%20and%20Astronomy%20--%20Henning%20group%20%28HEP%20Theory%29/33657?rss</link>
+<description>Professor Brian Henning&#8217;s group at the University of Hawai&#xCA;&#xBB;i at M&#xC4;&#x81;noa invites applications for a Postdoctoral Associate position in theoretical physics, with an anticipated start date of Fall 2027 (negotiable). The appointment is for two years initially, with the possibility of a third-year extension contingent on performance and funding availability.
+
+The position is open to all areas of high energy theory, broadly defined. Candidates with interests in nonperturbative quantum field theory, particularly Hamiltonian truncation methods and real-time dynamics, are especially encouraged to apply. The group is interested in developing analytical and numerical approaches to strongly coupled quantum field theories and welcomes applicants with experience in complementary nonperturbative methods or with a strong interest in developing expertise in Hamiltonian truncation. Applicants interested in the development of new formal methods in scattering amplitudes and effective field theory, including their applications to particle phenomenology, are also encouraged to apply.
+
+Brian Henning is co-organizing the workshop &#8220;Nonperturbative Methods in Quantum Field Theory,&#8221; to be held at the Simons Center for Geometry and Physics from June 21&#8211;25, 2027. For a successful candidate working in this area, travel support to attend the workshop may be possible.
+
+The successful candidate will join Professor Henning&#8217;s research group and is expected to participate in its scientific activities. Opportunities for collaboration with the faculty mentor will be available.
+
+Qualifications:
+A Ph.D. in physics or a closely related field is required by the start date.
+
+Application Materials:
+Applicants should submit:
+    &#8226; Cover letter
+    &#8226; Curriculum vitae
+    &#8226; Publication list
+    &#8226; Research statement
+    &#8226; At least three reference letters
+
+Employment Classification:
+This position is classified by the University of Hawai&#xCA;&#xBB;i as a Postdoctoral Associate, which is a non-employee, stipend-funded appointment. Additional details, including information about available health insurance options, will be provided during the offer stage.
+
+Application Deadline:
+For full consideration, applications should be submitted by January 20, 2027. Late applications will continue to be reviewed until the position is filled.</description>
+<dc:creator>University of Hawaii at Manoa -- Henning group, Physics and Astronomy -- Henning group (HEP Theory)</dc:creator>
+<dc:date>2026-12-10T22:12:04-05:00</dc:date>
+<ads:ID>33657</ads:ID>
+<ads:City>Honolulu</ads:City>
+<ads:Zip>96819</ads:Zip>
+<ads:Disciplines>High-Energy Theory</ads:Disciplines>
+<ads:Univ>University of Hawaii at Manoa -- Henning group</ads:Univ>
+<ads:PostDate>Thu, 10 Dec 2026 12:00:00 EST</ads:PostDate>
+<ads:Apply>https://academicjobsonline.org/ajo/jobs/33657/apply?rss</ads:Apply>
+<ads:Country>US</ads:Country>
+<ads:Deadline>Wed, 20 Jan 2027 23:59:59 EST</ads:Deadline>
+<ads:EndDate>Thu, 10 Jun 2027 12:00:00 EDT</ads:EndDate>
+<ads:Tag>PDA2027</ads:Tag>
+<ads:Dept>Physics and Astronomy -- Henning group (HEP Theory)</ads:Dept>
+<ads:State>Hawaii</ads:State>
+</item>
+<item rdf:about="https://academicjobsonline.org/ajo/KAIST/Physics/33651?rss">
+<title>Postdoctoral Positions in Theoretical Particle Physics: KAIST&#8211;University of Chicago Research Collaboration</title>
+<link>https://academicjobsonline.org/ajo/KAIST/Physics/33651?rss</link>
+<description>The High Energy Theory Group at the Korea Advanced Institute of Science
+   and Technology (KAIST) invites applications for several postdoctoral
+   positions in theoretical particle physics, in close collaboration with
+   the Particle Theory Group at the University of Chicago. These
+   positions are designed to provide a genuinely joint research
+   experience across the two institutions. While the formal appointments
+   and employment will be exclusively with KAIST, successful candidates
+   will have the opportunity to work closely with faculty members,
+   postdoctoral researchers, and graduate students at both KAIST and the
+   University of Chicago, including an extended research stay at the
+   University of Chicago as an integral part of the appointment. The two
+   groups maintain active collaborations across a broad range of research
+   directions at the frontiers of particle physics and quantum field
+   theory. We welcome applicants with research interests in areas
+   including, but not limited to: - Physics beyond the Standard Model
+   (BSM) and model building; - Generalized symmetries in quantum field
+   theory and their applications to particle physics; - Dark matter,
+   axion physics, and early-universe cosmology; - Nonperturbative aspects
+   of quantum field theory and topological defects; - Particle
+   phenomenology and collider physics; - Scattering amplitudes and
+   quantum field theory more broadly. We particularly encourage
+   applications from candidates interested in exploring new research
+   directions and developing connections between particle phenomenology,
+   cosmology, and formal aspects of quantum field theory. Faculty members
+   involved in this collaborative research program include: - KAIST:
+   Sungwoo Hong (main contact), Heeyeon Kim, Hye-Sung Lee, and Jaewon
+   Song. - University of Chicago: Lian-Tao Wang (main contact), Keisuke
+   Harigaya, Carlos Wagner, and Clay C&#xF3;rdova. Successful candidates will
+   benefit from the complementary expertise and active research
+   environments of both groups, with opportunities to develop independent
+   research programs as well as pursue collaborative projects across the
+   two institutions. Appointment and research stays: The initial
+   appointment will be for two years, with the possibility of an
+   extension for an additional year, subject to satisfactory research
+   performance and funding availability. Successful candidates are
+   expected to spend an initial period of approximately one year at
+   KAIST, followed by an extended research stay of approximately nine
+   months at the University of Chicago, before returning to KAIST. The
+   precise timing of the research stay will be flexible, taking into
+   account the candidate&#x27;s research interests, the progress of
+   collaborative projects, and relevant institutional arrangements.
+   Additional shorter research visits to the University of Chicago may
+   also be arranged, depending on research progress and funding
+   availability. Although the formal employment relationship will be
+   solely with KAIST, the positions are intended to offer the scientific
+   opportunities and collaborative environment of a joint postdoctoral
+   appointment. The preferred starting dates are March 1 or September 1,
+   2027, although alternative starting dates may be negotiated. KAIST is
+   one of Asia&#x27;s leading research universities in science and technology.
+   It is located in Daejeon, a major scientific research hub in South
+   Korea, with convenient high-speed rail connections to Seoul and other
+   major cities. Further information about the two research groups can be
+   found at: KAIST High Energy Theory Group: https://het.kaist.ac.kr
+   University of Chicago Particle Theory Group:
+   https://theory.uchicago.edu Application procedure: Applicants should
+   have completed a Ph.D. in physics or a closely related field by the
+   starting date of the appointment. Applications should be submitted
+   through AcademicJobsOnline and should include: A cover letter; A
+   curriculum vitae, including a list of publications; A research
+   statement; Three letters of recommendation. Applicants are requested
+   to indicate their preferred starting date (March or September 2027) in
+   their cover letter. The application deadline is December 31, 2026.
+</description>
+<dc:creator>KAIST, Physics</dc:creator>
+<dc:date>2026-12-10T10:00:19-05:00</dc:date>
+<ads:EndDate>Thu, 10 Jun 2027 12:00:00 EDT</ads:EndDate>
+<ads:Dept>Physics</ads:Dept>
+<ads:Tag>POSTDOCTORALRESEARCHFELLOW</ads:Tag>
+<ads:State>Daejeon</ads:State>
+<ads:City>Daejeon</ads:City>
+<ads:ID>33651</ads:ID>
+<ads:Disciplines>High-Energy Theory; High Energy Physics; Cosmology/Particle Astrophysics; Theoretical Physics</ads:Disciplines>
+<ads:Zip>34141</ads:Zip>
+<ads:Univ>KAIST</ads:Univ>
+<ads:PostDate>Thu, 10 Dec 2026 12:00:00 EST</ads:PostDate>
+<ads:Deadline>Thu, 31 Dec 2026 23:59:59 EST</ads:Deadline>
+<ads:Country>KR</ads:Country>
+<ads:Apply>https://academicjobsonline.org/ajo/jobs/33651/apply?rss</ads:Apply>
+</item>
+<item rdf:about="https://academicjobsonline.org/ajo/Technion%20-%20Israel%20Institute%20of%20Technology/Physics/33650?rss">
+<title>Postdoctoral Research Associate</title>
+<link>https://academicjobsonline.org/ajo/Technion%20-%20Israel%20Institute%20of%20Technology/Physics/33650?rss</link>
+<description>The Experimental Condensed Matter Physics Group at the Technion, led by Prof. Amit Kanigel, invites applications for a postdoctoral research position in our Angle-Resolved Photoemission Spectroscopy (ARPES) laboratory.
+
+Our research focuses on the electronic properties of quantum materials, with particular emphasis on low-dimensional and strongly correlated electron systems. We investigate phenomena such as unconventional superconductivity, charge-density waves, electronic symmetry breaking, and excitonic states. Our work combines laboratory-based ARPES measurements, experiments at leading synchrotron facilities worldwide, and complementary experimental techniques. Current research projects involve transition-metal dichalcogenides, layered superconductors, and other materials exhibiting novel electronic phases.
+
+The successful candidate will take an active role in experimental research using our ARPES system, including sample preparation, surface characterization, photoemission measurements, and data analysis. The position offers opportunities to develop independent research directions, participate in synchrotron experiments, and collaborate with experimental and theoretical groups internationally.
+
+Candidates must hold a PhD in Physics and have hands-on experience in surface science, including working with ultra-high-vacuum (UHV) systems and surface preparation techniques. Previous experience with ARPES is a significant advantage but is not a requirement. We seek a motivated and independent experimental physicist with strong technical skills, scientific curiosity, and an interest in exploring the electronic properties of quantum materials.</description>
+<dc:creator>Technion - Israel Institute of Technology, Physics</dc:creator>
+<dc:date>2026-12-10T08:50:33-05:00</dc:date>
+<ads:PostDate>Thu, 10 Dec 2026 12:00:00 EST</ads:PostDate>
+<ads:Univ>Technion - Israel Institute of Technology</ads:Univ>
+<ads:Deadline>Sat, 30 Jan 2027 23:59:59 EST</ads:Deadline>
+<ads:Country>IL</ads:Country>
+<ads:Apply>https://academicjobsonline.org/ajo/jobs/33650/apply?rss</ads:Apply>
+<ads:City>Haifa</ads:City>
+<ads:ID>33650</ads:ID>
+<ads:Disciplines>Condensed Matter Physics</ads:Disciplines>
+<ads:Zip>32000003</ads:Zip>
+<ads:State>Haifa</ads:State>
+<ads:EndDate>Thu, 10 Jun 2027 12:00:00 EDT</ads:EndDate>
+<ads:Tag>PRA_KANIGEL</ads:Tag>
+<ads:Dept>Physics</ads:Dept>
+</item>
+<item rdf:about="https://academicjobsonline.org/ajo/ISTA/Academic%20Affairs/33658?rss">
+<title>Postdoctoral Position in Nonequilibrium Quantum Matter &#8212; ISTA</title>
+<link>https://academicjobsonline.org/ajo/ISTA/Academic%20Affairs/33658?rss</link>
+<description>Applications are invited for a postdoctoral position in the group of Maksym Serbyn at the Institute of Science and Technology Austria (ISTA) in Klosterneuburg, near Vienna.
+
+The position is funded by an ERC Consolidator Grant. Areas of particular interest include monitored and open quantum systems, measurement- and feedback-induced phenomena, entangled nonequilibrium steady states and phase transitions, efficient descriptions of many-body density matrices, tensor-network approaches, protocols for measuring entanglement and other multi-body observables, and theory for atomic and solid-state quantum simulation platforms. The precise research direction will remain flexible and will be shaped by the interests and expertise of the successful candidate.
+
+The expected start date is Fall 2027 (flexible). The appointment will be for two years, with the possibility of extension contingent on performance. The postdoctoral researcher will join an active environment in quantum many-body theory at ISTA, with close interactions with theoretical and experimental groups on campus, in the Vienna area, and beyond. The position offers substantial freedom to develop independent projects while engaging in ongoing collaborations within the group.
+
+Applicants should hold, or be close to completing, a PhD in physics or a closely related field and have a strong record in theoretical physics. Experience collaborating with experimental groups is a plus. Candidates with backgrounds in quantum many-body physics, quantum information, condensed matter theory, atomic-molecular-optical theory, statistical mechanics, tensor networks, or related areas are particularly encouraged to apply.
+
+Applications should include a CV with publication list, a brief research statement, two most important publications or preprints, and three letters of recommendation, to be submitted through this platform. Review of applications will begin on January 15, 2027; the application deadline is February 15, 2027.</description>
+<dc:creator>Institute of Science and Technology Austria (ISTA), Academic Affairs</dc:creator>
+<dc:date>2026-12-11T04:10:34-05:00</dc:date>
+<ads:Disciplines>Physics</ads:Disciplines>
+<ads:Zip>3400</ads:Zip>
+<ads:ID>33658</ads:ID>
+<ads:City>Klosterneuburg</ads:City>
+<ads:Deadline>Mon, 15 Feb 2027 23:59:59 EST</ads:Deadline>
+<ads:Country>AT</ads:Country>
+<ads:Apply>https://academicjobsonline.org/ajo/jobs/33658/apply?rss</ads:Apply>
+<ads:Univ>Institute of Science and Technology Austria (ISTA)</ads:Univ>
+<ads:PostDate>Fri, 11 Dec 2026 12:00:00 EST</ads:PostDate>
+<ads:Tag>POSTDOC</ads:Tag>
+<ads:Dept>Academic Affairs</ads:Dept>
+<ads:EndDate>Mon, 01 Mar 2027 12:00:00 EST</ads:EndDate>
+<ads:State>Niederosterreich</ads:State>
+</item>
+<item rdf:about="https://academicjobsonline.org/ajo/Technion%20-%20Israel%20Institute%20of%20Technology/Physics/33649?rss">
+<title>Postdoctoral Research Associate</title>
+<link>https://academicjobsonline.org/ajo/Technion%20-%20Israel%20Institute%20of%20Technology/Physics/33649?rss</link>
+<description>The Astrophysics and Cosmology group at the Technion (Israel Institute of Technology) invites applications for postdoctoral fellowships. The main selection criteria will be outstanding research accomplishments, creativity and potential for future achievements.
+
+The positions are for up to three years depending on progress. The starting date is flexible, but not later than October 2027. Fellows are expected to carry out both independent, original research, as well as collaborative work with the group members.
+
+Some of the research topics we are interested in include cosmology and dark matter (V. Desjacques, A. Nusser); X-ray astronomy and the development of gamma-ray-burst detectors (E. Behar); supernovae, gravitational wave sources, stellar dynamics and planet formation (H. Perets); Active Galactic Nuclei (A. Laor, S. Chen); and the Interstellar Medium (S. Bialy). Applicants are welcome to address a relevant faculty member directly.</description>
+<dc:creator>Technion - Israel Institute of Technology, Physics</dc:creator>
+<dc:date>2026-12-10T04:52:59-05:00</dc:date>
+<ads:EndDate>Thu, 10 Jun 2027 12:00:00 EDT</ads:EndDate>
+<ads:Dept>Physics</ads:Dept>
+<ads:Tag>PRA_BEHAR</ads:Tag>
+<ads:State>Haifa</ads:State>
+<ads:ID>33649</ads:ID>
+<ads:City>Haifa</ads:City>
+<ads:Disciplines>Astrophysics &#x26; Cosmology</ads:Disciplines>
+<ads:Zip>32000003</ads:Zip>
+<ads:Univ>Technion - Israel Institute of Technology</ads:Univ>
+<ads:PostDate>Thu, 10 Dec 2026 12:00:00 EST</ads:PostDate>
+<ads:Country>IL</ads:Country>
+<ads:Deadline>Sun, 31 Jan 2027 23:59:59 EST</ads:Deadline>
+<ads:Apply>https://academicjobsonline.org/ajo/jobs/33649/apply?rss</ads:Apply>
+</item>
+<item rdf:about="https://academicjobsonline.org/ajo/UZH/Department%20of%20Physics/33639?rss">
+<title>PhD student - Multi-messenger Cosmology</title>
+<link>https://academicjobsonline.org/ajo/UZH/Department%20of%20Physics/33639?rss</link>
+<description>The group of Professor Soares-Santos, at the University of Zurich (UZH), invites applications for PhD student positions. The group has long been engaged in state-of-the-art observational cosmology and gravitational-wave experiments. We co-discovered GW170817, the first multi-messenger gravitational-wave event, and we presently lead a precision cosmology effort combining standard sirens and galaxy catalogs while preparing for the discovery of new signals such as the stochastic gravitational-wave background. We contributed to the characterization of the Rubin LSST camera sensors and the DESI robotic fiber positioners, we currently work on positioner prototypes for MUST while carrying out R&#x26;D for LIGO and the Einstein Telescope. 
+Candidates interested in contributing to any of these research threads are welcome to apply. Possible thesis topics include searches for electromagnetic counterparts of gravitational-wave events and cosmological analysis using LIGO-Virgo-KAGRA plus Rubin LSST and DESI observations. Contributions to our instrument science efforts and to experiment operations are also expected. The successful candidates will have opportunities to develop skills in both analysis and instrumentation and to produce a high-impact thesis. 
+
+We welcome qualified applicants with dual interest in analysis and instrumentation. Applicants must hold a Master&#8217;s degree in physics (or be expected to obtain it before their start date). A good understanding of the methods and techniques used in the field is essential. Necessary skills include statistical data analysis and programming, the ability to work independently as well as in collaborations, self-motivation to go beyond existing experience, good written and oral communication in English, and the willingness to travel. 
+
+To apply, please submit a cover letter, a research statement (3 pages max.), a curriculum vitae, and a copy of your academic transcript via the application system. Also, to complete your application, please arrange for at least two letters of recommendation to be uploaded by the letter writers directly to that same system. For full consideration, please submit your application by January 11, 2027. 
+
+We aim for a start date of September 1, 2027. This date can be adjusted by mutual agreement. For international candidates, employment is subject to obtaining a valid Swiss work and residence permit (please allow approximately 2&#8211;3 months for processing prior to the start date). PhD positions are fully funded according to the Swiss National Science Foundation salary requirements, and typically last up to four years.</description>
+<dc:creator>University of Zurich, Department of Physics</dc:creator>
+<dc:date>2026-12-09T04:33:35-05:00</dc:date>
+<ads:Zip>8057</ads:Zip>
+<ads:Disciplines>Physics</ads:Disciplines>
+<ads:ID>33639</ads:ID>
+<ads:City>Zurich</ads:City>
+<ads:Apply>https://academicjobsonline.org/ajo/jobs/33639/apply?rss</ads:Apply>
+<ads:Deadline>Mon, 11 Jan 2027 23:59:59 EST</ads:Deadline>
+<ads:Country>CH</ads:Country>
+<ads:Univ>University of Zurich</ads:Univ>
+<ads:PostDate>Wed, 09 Dec 2026 12:00:00 EST</ads:PostDate>
+<ads:Dept>Department of Physics</ads:Dept>
+<ads:Tag>PHD13</ads:Tag>
+<ads:EndDate>Wed, 20 Jan 2027 12:00:00 EST</ads:EndDate>
+<ads:State>Zurich</ads:State>
+</item>
+<item rdf:about="https://academicjobsonline.org/ajo/Northwestern/CIERA/33647?rss">
+<title>Senior Director of Executive and Research Operations</title>
+<link>https://academicjobsonline.org/ajo/Northwestern/CIERA/33647?rss</link>
+<description>The Center for Interdisciplinary Exploration and Research in Astrophysics
+   (CIERA) is seeking to hire a Research Associate who will serve as the
+   Senior Director of Executive and Research Operations to the CIERA
+   Faculty Director. The Senior Director of Executive and Research
+   Operations will support the Faculty Director of CIERA and the
+   NSF-Simons SkAI Institute across the full range of the Director&#x27;s
+   responsibilities, including oversight of CIERA and of the SkAI
+   Institute, and the Faculty Director&#x27;s research, service, and teaching.
+   The Faculty Director sets strategy and priorities; the Senior Director
+   of Executive and Research Operations will be responsible for carrying
+   them through, acting with delegated authority to manage matters that
+   do not require the Faculty Director&#x27;s direct involvement, tracking
+   commitments to completion, and representing the Faculty Director as a
+   trusted delegate. The role is one of executive support and
+   implementation &#x2014; not an advisory role, and not a research focused
+   position.
+   Working Conditions: The position spans CIERA in Evanston and the SkAI
+   Institute in downtown Chicago. Hybrid work is possible. Weekend
+   accessibility is expected at times, for planning and organizational
+   meetings, as are occasional evenings and travel for sponsor reviews,
+   advisory board meetings, and institute events. CIERA and the
+   NSF-Simons SkAI Institute, Northwestern University - Classification:
+   Research Associate Target hiring range for the position will be
+   between $110,000&#x2013;$130,000. Offered salary will be determined by the
+   applicant&#x2019;s education, experience, knowledge, skills and abilities, as
+   well as internal equity and alignment with market data.
+   Specific Responsibilities:Execution and follow-through &#x2022; Track the
+   Faculty Director&#x27;s priorities, commitments, deadlines, and requests
+   across CIERA, SkAI, and the Faculty Director&#x27;s research, service, and
+   teaching responsibilities, and follow up until each one is closed &#x2022;
+   Resolve matters independently within the scope of delegated authority;
+   refer to the Director only those matters requiring a decision, with
+   the relevant facts and options presented &#x2022; Communicate to faculty,
+   staff, university administrators, sponsors, and partners what the
+   Director needs and by when, clearly and in the Director&#x27;s name, and
+   follow up until it is delivered &#x2022; Adjust priorities promptly in
+   response to last-minute changes in direction or new requests from the
+   Director &#x2022; Support the Faculty Director&#x27;s service and teaching
+   commitments as well: committee and board obligations, reviews, course
+   and mentoring schedules, and the materials each requires Research
+   group and program integrationResearch group and program integration &#x2022;
+   Manage the day-to-day activities of the Faculty Director&#x27;s research
+   group: personnel, meetings, priorities, and follow-through on
+   commitments &#x2022; Coordinate across the two institutes and with their
+   Director of Operations leads (CIERA and SkAI) so that research,
+   education, and outreach activities are fully coordinated across both
+   institutes &#x2022; Lead or coordinate cross-institute projects and special
+   initiatives assigned by the Faculty Director, with goals, timelines,
+   and deliverablesProposals, reporting and sponsored programs &#x2022; Prepare
+   proposals and sponsor reports with the Faculty Director, coordinate
+   contributions from faculty, staff, and research teams, and see each
+   one through to submission, on schedule &#x2022; Track milestones,
+   deliverables, and reporting deadlines for sponsored programs, and
+   ensure requirements are met &#x2022; Represent the Faculty Director at
+   institutional, sponsor, and partner meetings, and in program reviews,
+   as assignedCommunications &#x2022; Produce slides, briefings, reports, and
+   presentations for the Faculty Director, in final form &#x2022; Draft
+   recommendation letters to the Faculty Director&#x27;s standard, in final
+   form for signature &#x2022; Prepare decision materials and analyses requested
+   by the Faculty Director, and ensure consistent, accurate communication
+   of decisions and priorities to all parties
+   Qualifications: &#x2022; PhD in astronomy, physics, or a related field &#x2014; the
+   Research Associate classification requires a terminal degree &#x2014; and at
+   least 3 years of relevant experience beyond it. &#x2022; Excellent executive
+   function: organized, careful, and prompt; a demonstrated record of
+   ensuring that commitments and deadlines are met, or flagged well in
+   advance &#x2022; Experience supporting a senior leader or running operations
+   in a research, university, or similarly complex setting; experience
+   with sponsored projects and proposal or report preparation is
+   preferred &#x2022; Flexible and service-oriented; comfortable directing the
+   work of others, and comfortable accepting direction from the Director
+   &#x2022; Sound judgment about what to handle independently and what to bring
+   to the Director; discretion with confidential and sensitive matters &#x2022;
+   Strong writing, including documents for senior leaders and external
+   audiences, in final form; proficiency with Google Workspace, Microsoft
+   Office, and Slack
+   Benefits: At Northwestern, we are proud to provide meaningful and
+   competitive benefits. The available benefits package for this position
+   will include health, dental, vision, disability, and life insurance;
+   paid vacation and holidays; paid medical/sick and parental leave;
+   tuition benefits for the employee and dependents; pre-tax and flex
+   spending accounts for commuting and dependent care; generous
+   retirement savings options; and wellness programs. For a comprehensive
+   overview of available benefits, including eligibility details, visit
+   us at https:// www.northwestern.edu/hr/benefits/index.html to learn
+   more.
+   Work-Life and Wellness: Northwestern offers comprehensive programs and
+   services to help you and your family navigate life&#x2019;s challenges and
+   opportunities, and adopt and maintain healthy lifestyles. We support
+   flexible work arrangements where possible and programs to help you
+   locate and pay for quality, affordable childcare and senior/adult
+   care. Visit us at
+   https://www.northwestern.edu/hr/benefits/work-life/index.html to learn
+   more.
+   Professional Growth &#x26; Development: Northwestern supports employee
+   career development in all circumstances whether your workspace is on
+   campus or at home. If you&#x2019;re interested in developing your
+   professional potential or continuing your formal education, we offer a
+   variety of tools and resources. Visit us at
+   https://www.northwestern.edu/hr/learning/index.html to learn more.
+   Northwestern University is an Equal Opportunity Employer and does not
+   discriminate on the basis of protected characteristics, including
+   disability and veteran status. View Northwestern&#x2019;s non-discrimination
+   statement. Job applicants who wish to request an accommodation in the
+   application or hiring process should contact the Office of Civil
+   Rights and Title IX Compliance. View additional information on the
+   accommodations process.
+   To Apply: Submit a resume, cover letter, and names of references.
+</description>
+<dc:creator>Northwestern University, CIERA - Center for Interdisciplinary Exploration and Research in Astrophysics</dc:creator>
+<dc:date>2026-12-09T17:44:05-05:00</dc:date>
+<ads:Tag>SRDIROP</ads:Tag>
+<ads:Dept>CIERA - Center for Interdisciplinary Exploration and Research in Astrophysics</ads:Dept>
+<ads:EndDate>Wed, 09 Jun 2027 12:00:00 EDT</ads:EndDate>
+<ads:State>Illinois</ads:State>
+<ads:Disciplines>Astronomy</ads:Disciplines>
+<ads:Zip>60201</ads:Zip>
+<ads:ID>33647</ads:ID>
+<ads:City>Evanston</ads:City>
+<ads:Country>US</ads:Country>
+<ads:Deadline></ads:Deadline>
+<ads:Apply>https://academicjobsonline.org/ajo/jobs/33647/apply?rss</ads:Apply>
+<ads:PostDate>Wed, 09 Dec 2026 12:00:00 EST</ads:PostDate>
+<ads:Univ>Northwestern University</ads:Univ>
+</item>
+<item rdf:about="https://academicjobsonline.org/ajo/Stanford/SITP/31056?rss">
+<title>Postdoctoral Fellows - Simons Collaboration on the Physics of Learning, Stanford</title>
+<link>https://academicjobsonline.org/ajo/Stanford/SITP/31056?rss</link>
+<description>The Simons Collaboration on the Physics of Learning and Neural
+   Computation is searching for postdoctoral fellows at Stanford to
+   perform scientific research on AI, working in the research groups of
+   collaboration PIs Surya Ganguli and Eva Silverstein. Fellows can take
+   advantage of a vibrant physics, neuroscience, and computer science
+   community at Stanford and will actively participate in the activities
+   of the broader Simons Collaboration spanning multiple institutions,
+   including potential collaborations with other PIs and industry
+   affiliates within the collaboration. The research will involve a
+   developing a deeper scientific understanding of artificial
+   intelligence through combined theory and numerical experiments. We aim
+   to employ and develop powerful tools for complex systems analysis from
+   physics, mathematics, computer science, neuroscience, and statistics
+   to understand how large neural networks learn, compute, scale, reason,
+   and imagine. By studying AI as a complex physical system, we aim to
+   break AI out of its black box.
+   On your Research statement, please review your past research
+   accomplishments, and describe your future research directions. Feel
+   free to include the names of potential collaborators within the Simons
+   Collaboration you would like to work with.
+
+   Stanford is an equal employment opportunity and affirmative action
+   employer. All qualified applicants will receive consideration for
+   employment without regard to race, color, religion, sex, sexual
+   orientation, gender identity, national origin, disability, protected
+   veteran status, or any other characteristic protected by law. Stanford
+   welcomes applications from all who would bring additional dimensions
+   to the University&#x27;s research mission.
+</description>
+<dc:creator>Stanford University, Stanford Institute for Theoretical Physics</dc:creator>
+<dc:date>2025-11-01T19:00:36-04:00</dc:date>
+<ads:State>California</ads:State>
+<ads:Dept>Stanford Institute for Theoretical Physics</ads:Dept>
+<ads:Tag>PLNCPD26</ads:Tag>
+<ads:EndDate>Thu, 31 Dec 2026 12:00:00 EST</ads:EndDate>
+<ads:Apply>https://academicjobsonline.org/ajo/jobs/31056/apply?rss</ads:Apply>
+<ads:Country>US</ads:Country>
+<ads:Deadline></ads:Deadline>
+<ads:Univ>Stanford University</ads:Univ>
+<ads:PostDate>Sat, 01 Nov 2025 12:00:00 EDT</ads:PostDate>
+<ads:Zip>94305-4060</ads:Zip>
+<ads:Disciplines>Physics</ads:Disciplines>
+<ads:ID>31056</ads:ID>
+<ads:City>Stanford</ads:City>
+</item>
+<item rdf:about="https://academicjobsonline.org/ajo/Universite%20de%20Sherbrooke/Institut%20Quantique/28229?rss">
+<title>Postdoctoral Scholar - Theory of superconducting quantum devices</title>
+<link>https://academicjobsonline.org/ajo/Universite%20de%20Sherbrooke/Institut%20Quantique/28229?rss</link>
+<description>   Theory of superconducting quantum devices &#x26; circuit QED
+   =======================================================
+
+
+
+   Postdoc positions in quantum computing
+   ======================================
+
+
+   About the Theory of Superconducting Quantum Devices group
+   ---------------------------------------------------------
+
+
+
+   Led by Alexandre Blais, the Theory of Superconducting Quantum Devices
+   group specializes in quantum computing and quantum optics in circuit
+   QED, a leading quantum computer architecture. Areas of interest
+   include but are not limited to superconducting quantum circuits,
+   circuit QED, quantum error correction, microwave quantum optics, and
+   the application of machine learning to quantum systems.
+
+   As a member of the group, you will be part of a close-knit community
+   collaborating with leading academic and industrial partners worldwide.
+   Members of the group also benefit from participation, e.g., in the
+   Quantum Science Accelerator, a US Department of Energy funded research
+   network bringing together 25 partner institutions. To find out more
+   about the group and the advantages of joining it, visit our website.
+
+
+   Job description
+   ---------------
+
+
+
+   Role: As part of an experienced team, carry out original research in
+   the field of quantum information science, in a bilingual
+   (English/French) environment. With the freedom to choose the projects
+   that matches your interests, this is the perfect opportunity to lay
+   the foundations for your career.
+
+   Salary: $77 000CAD/year
+
+   Location : Located in Sherbrooke, Qu&#xE9;bec, Canada, the Institut
+   quantique (IQ) at the Universit&#xE9; de Sherbrooke is a collaborative
+   environment with over 300 students, postdocs and faculty members
+   advancing the fields of quantum information science, quantum
+   engineering and quantum materials. Inaugurated in 2022, IQ&#x27;s modern
+   and architecturally unique building offers an array of collaborative
+   spaces to inspire creativity and innovation. In addition, located in
+   proximity to IQ is DistriQ, a quantum startup hub with companies such
+   as 1Qbit, Equal1, Irreversible, NanoAcademic, Nord Quantique, Pasqal,
+   and SBQuantum.
+
+   Located in the heart of Sherbrooke, a thriving urban area (population:
+   225 000) in the Appalachian range, you will enjoy the perfect balance
+   of city amenities and peaceful surroundings. According to Maclean&#x2019;s
+   magazine, Sherbrooke is one of the best places to live in Canada.
+   Sherbrooke&#x27;s human-scale campus and welcoming community provide the
+   ideal backdrop for your journey. The Universit&#xE9; de Sherbrooke is
+   amongst the top universities for quantum research in Canada and is
+   only 150 km away from Montreal, a vibrant city with an international
+   airport and excellent flight connections to Europe, USA and South
+   America.
+
+   Profile
+
+   We are looking for highly motivated candidates, capable of working
+   independently on their projects while actively collaborating with
+   other group members and external collaborators. If your academic
+   background or profile does not exactly match our research interests,
+   we still encourage you to apply. We value diverse perspectives and
+   believe they can lead to unique contributions. Tell us how your
+   expertise and experiences could benefit the group and share your
+   motivation for joining us. We believe that a diverse team enhances
+   creativity, promotes innovation, and empowers us to make
+   groundbreaking advancements in our field. We are committed to
+   fostering a diverse, equitable, and inclusive environment.
+
+
+   To apply
+   --------
+
+
+
+   Submit via AJO a statement of interest and a CV including a list of
+   publications. Applicants should also arrange to have two letters of
+   references sent in support of the application. Apply before November
+   1, 2026 for full consideration, but applications will be considered
+   until all positions are filled.
+</description>
+<dc:creator>Universite de Sherbrooke, Institut Quantique</dc:creator>
+<dc:date>2025-08-26T11:57:47-04:00</dc:date>
+<ads:State>Quebec</ads:State>
+<ads:EndDate>Sat, 26 Dec 2026 12:00:00 EST</ads:EndDate>
+<ads:Dept>Institut Quantique</ads:Dept>
+<ads:Tag>PDF4</ads:Tag>
+<ads:Univ>Universite de Sherbrooke</ads:Univ>
+<ads:PostDate>Thu, 03 Sep 2026 12:00:00 EDT</ads:PostDate>
+<ads:Apply>https://academicjobsonline.org/ajo/jobs/28229/apply?rss</ads:Apply>
+<ads:Deadline>Sun, 01 Nov 2026 23:59:59 EST</ads:Deadline>
+<ads:Country>CA</ads:Country>
+<ads:City>Sherbrooke</ads:City>
+<ads:ID>28229</ads:ID>
+<ads:Zip>J1K 2R1</ads:Zip>
+<ads:Disciplines>Theoretical Physics; Quantum Information Science</ads:Disciplines>
+</item>
+<item rdf:about="https://academicjobsonline.org/ajo/LIGO%20Laboratory/29381?rss">
+<title>Instrument/Experiment Postdoctoral position at the LIGO Laboratory</title>
+<link>https://academicjobsonline.org/ajo/LIGO%20Laboratory/29381?rss</link>
+<description> The Laser Interferometer Gravitational-Wave Observatory (LIGO) has as
+   its goal the development of gravitational wave physics and astronomy.
+   The LIGO Laboratory is managed by Caltech and MIT, and is funded by
+   the National Science Foundation. It operates observatory sites
+   equipped with laser interferometric detectors at Hanford, Washington
+   and Livingston, Louisiana, which have made the first confirmed
+   detection of gravitational waves. A vigorous LIGO Laboratory R&#x26;D
+   program supports the development of enhancements to the LIGO detector
+   and development of future detectors and detector technologies.
+   The LIGO Laboratory anticipates having one or possibly more
+   experiment/instrumentation postdoctoral research positions at one or
+   more of the LIGO sites &#x2013; Caltech, MIT and at the two LIGO
+   Observatories in Hanford, WA and Livingston, LA &#x2013; as positions become
+   available. Hires will be made based on the availability of funding.
+   Successful applicants will interact with faculty members Rana Adhikari
+   and Lee McCuller (Caltech) and Matt Evans and Nergis Mavalvala (MIT)
+   as well as the Lab&#x2019;s extensive network of experienced researchers and
+   personnel. Successful applicants will be involved in the operation of
+   the world&#x2019;s most sensitive interferometers, and/or the R&#x26;D program for
+   future detector improvements. Examples include optimizing the
+   squeezing of the vacuum to minimize quantum noise, a prototype
+   cryogenic interferometer, using machine learning for nonlinear
+   feedback control, devising techniques to quell opto-mechanical
+   instabilities that can disable the interferometers, and designing new
+   suspension systems for 100 kg test masses. We seek candidates across a
+   broad range of disciplines. Expertise related to modeling, data
+   analysis, electronics, laser and quantum optics, vibration isolation
+   and control systems is desirable. Most importantly, candidates should
+   be broadly trained scientists, willing to learn new experimental and
+   analytical techniques, and ready to share in the excitement of
+   building, operating and observing with a gravitational-wave
+   observatory. A list of former postdocs at LIGO Hanford and LIGO
+   Livingston is available here .
+   Applications for postdoctoral research positions with LIGO Laboratory
+   should indicate which of the LIGO sites (Caltech, MIT, Hanford, or
+   Livingston), if any, are preferred by the applicant, and which (if
+   any) are likely to be unworkable. Caltech and MIT are Affirmative
+   Action/Equal Opportunity employers. Women, minorities, veterans, and
+   disabled persons are encouraged to apply. Applications should be
+   submitted through Academic Jobs Online and include curriculum vitae ,
+   list of publications (with refereed articles noted), and the names,
+   addresses, email addresses and telephone numbers of three or more
+   references. Please also attach a research statement describing past
+   experience and current and future research interests (3-4 pages).
+   Applicants should request that three or more letters of
+   recommendations be submitted directly through Academic Jobs Online.
+   Consideration of applications will begin on November 15 but will also
+   continue throughout the academic year and until all positions are
+   filled.
+   We are an equal opportunity employer and all qualified applicants will
+   receive consideration for employment without regard to age, race,
+   color, religion, sex, sexual orientation, gender identity, or national
+   origin, disability status, protected veteran status, or any other
+   characteristic protected by law. Caltech is a VEVRAA Federal
+   Contractor. Click here to read more about Equal Employment Opportunity
+   (EEO).
+   Caltech is committed to working with and providing access and
+   reasonable accommodations to applicants with physical or mental
+   disabilities. To request disability accommodations for any part of the
+   interview or hiring process, please reach out to the contact on the
+   job posting.
+
+   $70,000 - $80,000 per year. The salary of the finalist(s) selected for
+   this role will be set based on a variety of factors, including but not
+   limited to, experience, qualifications, skills, education, specialty,
+   training, and internal equity. As one of the largest employers in
+   Pasadena, CA, Caltech is committed to providing comprehensive benefits
+   to eligible employees and their eligible dependents. Our benefits
+   package includes competitive compensation, health, dental, and vision
+   insurance, retirement savings plans, generous paid time off, parental
+   leave, tuition reimbursement, and more. Learn more about our benefits
+   and who is eligible.
+</description>
+<dc:creator>LIGO Laboratory</dc:creator>
+<dc:date>2024-12-03T11:45:34-05:00</dc:date>
+<ads:ID>29381</ads:ID>
+<ads:City>Pasadena</ads:City>
+<ads:Disciplines>Gravitational Physics</ads:Disciplines>
+<ads:Zip>91125</ads:Zip>
+<ads:PostDate>Tue, 03 Dec 2024 12:00:00 EST</ads:PostDate>
+<ads:Univ>LIGO Laboratory</ads:Univ>
+<ads:Deadline></ads:Deadline>
+<ads:Country>US</ads:Country>
+<ads:Apply>https://academicjobsonline.org/ajo/jobs/29381/apply?rss</ads:Apply>
+<ads:EndDate>Fri, 20 Aug 2027 12:00:00 EDT</ads:EndDate>
+<ads:Dept></ads:Dept>
+<ads:Tag>EXP1</ads:Tag>
+<ads:State>California</ads:State>
+</item>
+<item rdf:about="https://academicjobsonline.org/ajo/University%20of%20Science%20and%20Technology%20of%20China%20%28USTC%29/Shanghai%20Institute%20of%20Advanced%20Study/29470?rss">
+<title>Postdoc</title>
+<link>https://academicjobsonline.org/ajo/University%20of%20Science%20and%20Technology%20of%20China%20%28USTC%29/Shanghai%20Institute%20of%20Advanced%20Study/29470?rss</link>
+<description>The Interdisciplinary Theorical Physics group at the Shanghai Institute
+   of University of Science and Technology of China invites applications
+   for a few postdoctoral positions, respectively working on a broad
+   range of theoretical topics, ranging from condensed matter theory and
+   statistical physics, quantum computing, quantum information and
+   quantum foundations, cosmology, quantum entanglement in high energy
+   physics, quantum simulation and its use in lattice gauge theory, and
+   history of physics. The starting dates are flexible, but the positions
+   will be closed when filled. Each candidate should have received or
+   will soon receive a Ph.D. in physics or a nearby discipline, with
+   excellent programing skills or good experiences in the most relevant
+   subject, and is able to carry out collaborating researches. Each
+   positions is for two years, with a possibility to extend for another
+   two years. The annual salary is about 150k to 200k RMB, depending on
+   the experience. Economic flight coming to the position will be
+   reimbursed. Various university benefits are also provided, including
+   staff health insurance coverage and housing subsidies. Necessary
+   funding will be provided by the supervisor. Postdocs will have
+   opportunities to apply for various kinds of grants. The positions are
+   now open and applications will be considered till the positions are
+   filled. Applicants should send a curriculum vitae with a list of
+   publications included, a statement of research interests via emails to
+   Prof. Yu Shi (yu_shi@ustc.edu.cn,
+   https://www.wilczekqc.net/faculty/yu-shi). General enquiries can also
+   be addressed. After initial consideration, in case needed, two letters
+   of recommendation will be requested.
+</description>
+<dc:creator>University of Science and Technology of China (USTC), Shanghai Institute of Advanced Study</dc:creator>
+<dc:date>2024-12-14T00:29:18-05:00</dc:date>
+<ads:Zip></ads:Zip>
+<ads:Disciplines>Physics</ads:Disciplines>
+<ads:City>Shanghai</ads:City>
+<ads:ID>29470</ads:ID>
+<ads:Apply></ads:Apply>
+<ads:Country>CN</ads:Country>
+<ads:Deadline>Thu, 31 Dec 2026 23:59:59 EST</ads:Deadline>
+<ads:Univ>University of Science and Technology of China (USTC)</ads:Univ>
+<ads:PostDate>Wed, 06 May 2026 12:00:00 EDT</ads:PostDate>
+<ads:Tag>POSTDOC</ads:Tag>
+<ads:Dept>Shanghai Institute of Advanced Study</ads:Dept>
+<ads:EndDate>Thu, 31 Dec 2026 12:00:00 EST</ads:EndDate>
+<ads:State>Shanghai</ads:State>
+</item>
+<item rdf:about="https://academicjobsonline.org/ajo/HKUST/Physics/30879?rss">
+<title>Tenure-Track Faculty Position (CMP-Theory)</title>
+<link>https://academicjobsonline.org/ajo/HKUST/Physics/30879?rss</link>
+<description>   Tenure-track Faculty Positions in Theoretical and Computational
+   Physics
+
+   The Department of Physics at the Hong Kong University of Science and
+   Technology invites applications for several tenure-track faculty
+   positions at the Assistant Professor level. We seek candidates in
+   several areas of theoretical and computational physics including, but
+   not limited to, statistical physics (including AI related physics and
+   AI in Science) and large-scale simulation of quantum many-body
+   systems.
+
+   An applicant must possess a PhD degree in physics or related field and
+   demonstrate a strong track record of research in theoretical and/or
+   computational physics. Appointments at the rank of Associate Professor
+   level or above will also be considered for candidates with exceptional
+   records of research excellence and academic leadership. In addition to
+   pursuing a vibrant research program, an appointee will be expected to
+   engage in effective teaching at the undergraduate and graduate levels.
+
+   Starting salary will be highly competitive and commensurate with
+   qualifications and experience. Fringe benefits including medical and
+   dental benefits, annual leave and housing benefits will be provided
+   where applicable. The initial appointment prior to tenure will
+   normally be on three-year contract terms. A gratuity will be payable
+   upon successful completion of a contract.
+
+   Further information about the Department is available at
+   https://physics.hkust.edu.hk/.
+
+   Application Procedure
+
+   Applicants should submit their application including CV, cover letter,
+   complete publication list, research statement, teaching statement, and
+   at least three reference letters, via AcademicJobsOnline.Org at [https://academicjobsonline.org/ajo/jobs/30879]
+</description>
+<dc:creator>Hong Kong University of Science and Technology, Physics</dc:creator>
+<dc:date>2025-10-15T06:45:38-04:00</dc:date>
+<ads:Apply>https://academicjobsonline.org/ajo/jobs/30879/apply?rss</ads:Apply>
+<ads:Deadline></ads:Deadline>
+<ads:Country>HK</ads:Country>
+<ads:PostDate>Wed, 15 Oct 2025 12:00:00 EDT</ads:PostDate>
+<ads:Univ>Hong Kong University of Science and Technology</ads:Univ>
+<ads:Zip></ads:Zip>
+<ads:Disciplines>Physics</ads:Disciplines>
+<ads:ID>30879</ads:ID>
+<ads:City>Hong Kong</ads:City>
+<ads:State>Hong Kong</ads:State>
+<ads:Dept>Physics</ads:Dept>
+<ads:Tag>CMPQTH</ads:Tag>
+<ads:EndDate>Fri, 30 Apr 2027 12:00:00 EDT</ads:EndDate>
+</item>
+</rdf:RDF>

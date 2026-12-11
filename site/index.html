@@ -41,6 +41,16 @@
 
 <main id="view"><p class="muted center">Loading…</p></main>
 
+<dialog id="dup-dialog" aria-labelledby="dup-h">
+  <form method="dialog" class="dup-form">
+    <h2 id="dup-h">Which posting is this the same as?</h2>
+    <p class="muted small" id="dup-what"></p>
+    <input type="search" id="dup-q" placeholder="Search position or institution" aria-label="Search open jobs" autocomplete="off">
+    <div id="dup-list" class="dup-list"></div>
+    <div class="form-actions"><button class="btn" value="cancel">Cancel</button></div>
+  </form>
+</dialog>
+
 <dialog id="settings">
   <form method="dialog" class="settings-form">
     <h2>Settings</h2>
@@ -75,10 +85,11 @@
     </section>
     <section class="set-sec" id="jobs-set">
     <h3>Jobs</h3>
-    <p class="muted small">The daily run follows open INSPIRE job postings that match these filters (an empty list means any) and ranks them against your topics. Changes apply after you Sync.</p>
+    <p class="muted small">The daily run follows open job postings on INSPIRE-HEP and AcademicJobsOnline that match these filters (an empty list means any) and ranks them against your topics. Changes apply after you Sync.</p>
+    <fieldset class="cats"><legend>Sources</legend><div id="job-sources" class="check-grid"></div><div id="job-src-msg" class="err" aria-live="polite"></div></fieldset>
     <fieldset class="cats">
       <legend>Fields</legend>
-      <p class="muted small">INSPIRE tags jobs by broad field (astro-ph, hep-th, physics…); a subcategory such as astro-ph.CO matches astro-ph jobs.</p>
+      <p class="muted small">A subcategory such as astro-ph.CO matches astro-ph jobs. AcademicJobsOnline ads don't name an arXiv field, so it's guessed from the ad's title and department; ads without a clear field stay in.</p>
       <div id="job-cat-chips" class="chips"></div>
       <div class="row gap">
         <input id="job-cat-input" list="cat-list" placeholder="e.g. hep-th" autocomplete="off" style="flex:1">
