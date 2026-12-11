@@ -452,7 +452,7 @@ button.cal-cell:hover { border-color: var(--ink); }
 .job-stat .linklike { margin-left: 10px; }
 .linklike { background: none; border: 0; padding: 0; color: var(--link); cursor: pointer; font: inherit; }
 .linklike:hover { text-decoration: underline; }
-.job-desc { white-space: pre-line; }
+.job-desc { white-space: pre-line; max-width: 72ch; }
 .check-grid { display: flex; flex-wrap: wrap; gap: 4px 14px; }
 .check-grid label.check { display: inline-flex; flex-direction: row; align-items: center; gap: 6px; margin: 0; }
 .check-grid label.check input { width: auto; margin: 0; }

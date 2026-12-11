@@ -33,7 +33,7 @@ def test_parse_item_fields():
     j = _by_id()["ajo:33657"]
     assert j["source"] == "ajo" and j["url"] == "https://academicjobsonline.org/ajo/jobs/33657"
     assert j["position"] == "Postdoctoral Associate"
-    assert j["institutions"] == ["University of Hawaii at Manoa -- Henning group"]
+    assert j["institutions"] == ["University of Hawaii at Manoa – Henning group"]
     assert j["deadline_date"] == "2027-01-20" and j["end_date"] == "2027-06-10" and j["created"] == "2026-12-10"
     assert j["regions"] == ["North America"] and j["ranks"] == ["POSTDOC"]
     assert j["apply_urls"] == ["https://academicjobsonline.org/ajo/jobs/33657/apply"]  # "?rss" dropped
@@ -57,7 +57,7 @@ def test_infer_ranks():
     assert set(jobs_ajo.infer_ranks("Assistant or Associate Professor")) == {"JUNIOR", "SENIOR"}
     assert jobs_ajo.infer_ranks("Professor of Physics") == ["SENIOR"]
     assert jobs_ajo.infer_ranks("Assistant Professor of Physics") == ["JUNIOR"]
-    assert jobs_ajo.infer_ranks("Theoretical Particle Physics") == ["OTHER"]
+    assert jobs_ajo.infer_ranks("Theoretical Particle Physics") == []  # unknown, not "Other"
 
 
 def test_groups_for_categories():

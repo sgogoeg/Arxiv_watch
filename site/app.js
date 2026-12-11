@@ -1245,6 +1245,8 @@ const JOB_SOURCES = ["inspire", "ajo"];
 const SOURCE_LABEL = { inspire: "INSPIRE", ajo: "AJO" };
 const SOURCE_NAME = { inspire: "INSPIRE-HEP", ajo: "AcademicJobsOnline" };
 const jobSource = (j) => j.source || "inspire";  // jobs.json written before AJO has no source
+// AJO departments that only repeat "Physics" say nothing on the card; "MIT Kavli Institute" or "Theory" do.
+const GENERIC_DEPT = /^(the )?((department|dept\.?|school|division) of )?(physics|astronomy|physics,? (and|&) astronomy|astronomy,? (and|&) physics)( (department|division))?$/i;
 const jobSettings = () => S.view["settings.json"]?.jobs || null;
 const jobSnapshot = (j) => ({ id: j.id, source: jobSource(j), url: j.url, position: j.position, institutions: j.institutions, department: j.department, ranks: j.ranks, regions: j.regions, deadline_date: j.deadline_date, arxiv_categories: j.arxiv_categories });
 
@@ -1280,13 +1282,15 @@ function deadlineDial(j) {
 function jobCard(j, opts) {
   const fb = S.view["jobs_feedback.json"];
   const starred = !!fb.starred[j.id], dismissed = !!fb.dismissed[j.id];
-  const wanted = jobSettings()?.categories || [];
-  const cats = j.arxiv_categories || [];
-  const mine = wanted.length ? cats.filter((c) => wanted.some((w) => c === w || w.split(".")[0] === c || c.split(".")[0] === w)) : cats;
-  const rest = cats.length - mine.length;
-  const fields = mine.length || rest ? `<span class="job-fields">${mine.map(esc).join(", ")}${rest ? ` <span class="more">+${rest}</span>` : ""}</span>` : "";
-  const place = [(j.institutions || []).join("; "), j.department, (j.regions || []).join(", ")].filter(Boolean).map(esc).join(" · ");
   const src = jobSource(j);
+  const wanted = jobSettings()?.categories || [];
+  // AJO's arXiv categories are guessed from the ad (for filtering), so the card shows the ad's own disciplines.
+  const cats = src === "ajo" ? (j.disciplines || []).slice(0, 3) : j.arxiv_categories || [];
+  const mine = wanted.length && src !== "ajo" ? cats.filter((c) => wanted.some((w) => c === w || w.split(".")[0] === c || c.split(".")[0] === w)) : cats;
+  const rest = (src === "ajo" ? (j.disciplines || []).length : cats.length) - mine.length;
+  const fields = mine.length || rest ? `<span class="job-fields">${mine.map(esc).join(", ")}${rest ? ` <span class="more">+${rest}</span>` : ""}</span>` : "";
+  const dept = j.department && !GENERIC_DEPT.test(j.department.trim()) ? j.department : "";
+  const place = [(j.institutions || []).join("; "), dept, (j.regions || []).join(", ")].filter(Boolean).map(esc).join(" · ");
   const match = opts.strong ? `<span class="job-match" title="Among the closest 10% of open jobs to this topic">Strong match: ${esc(j.best_topic)}</span>` : "";
   const apply = (j.apply_urls || [])[0];
   return `<article class="card job ${dismissed ? "deleted" : ""}" data-job="${esc(j.id)}" tabindex="-1">
@@ -1447,6 +1451,7 @@ function renderJobsEditor() {
   const s = jobSettings();
   const d = jobsDraft();
   $("#job-msg").textContent = "";
+  $("#job-src-msg").textContent = "";
   $("#job-cat-chips").innerHTML = d.categories.map((c) => `<span class="chip cat">${esc(c)}<button type="button" data-jcat="${esc(c)}" aria-label="Remove ${esc(c)}">×</button></span>`).join("")
     || `<span class="muted small">${s ? "No fields: every field is followed." : "Not set up yet: add a field or pick a region to start the Jobs feed."}</span>`;
   $("#job-cat-chips").querySelectorAll("[data-jcat]").forEach((b) => {
@@ -1469,7 +1474,7 @@ function renderJobsEditor() {
     inp.onchange = () => {
       const next = jobsDraft();
       const src = JOB_SOURCES.filter((x) => (x === inp.value ? inp.checked : on.includes(x)));
-      if (!src.length) { inp.checked = true; $("#job-msg").textContent = "Keep at least one source."; return; }
+      if (!src.length) { inp.checked = true; $("#job-src-msg").textContent = "Keep at least one source on."; return; }
       delete next.sources;
       if (src.length < JOB_SOURCES.length) next.sources = src;
       push({ type: "jobs_settings_set", jobs: next });

@@ -121,14 +121,15 @@ def infer_archives(text: str) -> list[str]:
 
 
 def infer_ranks(text: str) -> list[str]:
-    return [r for r, rx in RANK_RES if rx.search(text)] or ["OTHER"]
+    """[] when the title doesn't say: unknown, which `jobs.matches` lets through (not INSPIRE's "OTHER")."""
+    return [r for r, rx in RANK_RES if rx.search(text)]
 
 
 def parse_item(item: ET.Element, group: int) -> dict | None:
     from .jobs import html_to_text
 
-    def g(tag: str) -> str:
-        return fix_mojibake((item.findtext(tag, "", NS) or "").strip())
+    def g(tag: str) -> str:  # AJO writes dashes as " -- "
+        return fix_mojibake((item.findtext(tag, "", NS) or "").strip()).replace(" -- ", " – ")
 
     ad_id = g("ads:ID")
     if not ad_id.isdigit():
