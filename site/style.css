@@ -453,6 +453,25 @@ button.cal-cell:hover { border-color: var(--ink); }
 .linklike { background: none; border: 0; padding: 0; color: var(--link); cursor: pointer; font: inherit; }
 .linklike:hover { text-decoration: underline; }
 .job-desc { white-space: pre-line; max-width: 72ch; }
+.job-also { list-style: none; margin: 6px 0 0; padding: 0; font-size: 13px; color: var(--dim); }
+.job-also li { display: flex; flex-wrap: wrap; column-gap: 10px; }
+.job-also a { color: var(--link); }
+.job-also .linklike { font-size: 13px; }
+.dup-form { padding: 18px; display: flex; flex-direction: column; gap: 12px; }
+.dup-form h2 { margin: 0; font-size: 18px; }
+.dup-form p { margin: 0; }
+.dup-list { display: flex; flex-direction: column; border-top: 1px solid var(--rule); }
+.dup-row { display: flex; flex-direction: column; gap: 2px; text-align: left; padding: 10px 6px; border: 0; border-bottom: 1px solid var(--rule); background: none; color: var(--ink); font: inherit; cursor: pointer; }
+.dup-row:hover, .dup-row:focus-visible { background: var(--hover); }
+.dup-title { font-weight: 600; }
+.dup-meta { font-size: 13px; color: var(--dim); }
+.dup-empty { padding: 10px 6px; }
+.dup-form .form-actions { position: sticky; bottom: -18px; margin: 0 -18px -18px; padding: 12px 18px; background: var(--face); border-top: 1px solid var(--rule); }
+/* Phones: the title already opens the posting, so the source link gives way and the actions keep one row. */
+@media (max-width: 640px) {
+  .job .act-links .src-link { display: none; }
+  .job .act { padding-left: 6px; padding-right: 6px; }
+}
 .check-grid { display: flex; flex-wrap: wrap; gap: 4px 14px; }
 .check-grid label.check { display: inline-flex; flex-direction: row; align-items: center; gap: 6px; margin: 0; }
 .check-grid label.check input { width: auto; margin: 0; }

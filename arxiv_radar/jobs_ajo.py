@@ -15,6 +15,7 @@ import logging
 import re
 import xml.etree.ElementTree as ET
 from email.utils import parsedate_to_datetime
+from difflib import SequenceMatcher
 
 from .citations import Http
 
@@ -193,11 +194,59 @@ def fetch_open(categories: list[str], http: Http | None = None, today: str | Non
     return [j for j in out.values() if not (today and j.get("end_date") and j["end_date"] < today)]
 
 
-def referenced_ids(jobs: list[dict]) -> set[str]:
-    """AJO ad IDs that other postings (INSPIRE) link to, as "ajo:<n>": the same ad listed twice."""
+def referenced_ids(jobs: list[dict]) -> dict[str, str]:
+    """{"ajo:<n>": job id} for AJO ads that other postings (INSPIRE) link to: the same ad listed twice."""
     rx = re.compile(r"academicjobsonline\.org/ajo/(?:jobs/|[^\s\"'<>]*?/)(\d{4,6})\b")
-    out = set()
+    out: dict[str, str] = {}
     for j in jobs:
         for s in [j.get("url", ""), *j.get("apply_urls", []), *j.get("letter_urls", []), j.get("description", "")]:
-            out.update(f"ajo:{n}" for n in rx.findall(s or ""))
+            for n in rx.findall(s or ""):
+                out.setdefault(f"ajo:{n}", j["id"])
+    return out
+
+
+# ------------------------------------------------------------------ likely duplicates without a link
+# Words that don't tell institutions or positions apart. INSPIRE abbreviates ("U. Chicago (main)", "Natl. Lab.").
+_INST_STOP = {"university", "universit", "universitat", "universidad", "universita", "institute", "institut", "inst",
+              "department", "dept", "physics", "school", "college", "national", "natl", "science", "sciences",
+              "technology", "research", "center", "centre", "main", "laboratory", "group", "faculty", "state",
+              "theoretical", "theory", "studies", "advanced", "with", "from"}
+_TITLE_STOP = {"postdoctoral", "postdoc", "doctoral", "research", "researcher", "researchers", "associate", "associates",
+               "assistant", "fellow", "fellows", "fellowship", "fellowships", "position", "positions", "scholar",
+               "scholars", "scientist", "professor", "faculty", "opening", "openings", "vacancy", "several",
+               "multiple", "the", "and", "for", "phd", "student", "students", "call", "open", "rank", "level",
+               "application", "applications", "job", "jobs", "years", "year", "two", "three"}
+TITLE_SIMILARITY = 0.85
+
+
+def _words(s: str) -> set[str]:
+    return set(re.findall(r"[a-z]{3,}", s.lower()))
+
+
+def _norm_title(s: str) -> str:
+    s = re.sub(r"post[\s-]+doc", "postdoc", s.lower())
+    return " ".join(re.findall(r"[a-z0-9]+", s))
+
+
+def same_job(a: dict, b: dict) -> bool:
+    """Two postings that are likely the same job: the institutions share a distinctive word and the titles nearly
+    match. A title that only names the rank ("Postdoctoral Research Associate") also needs the same deadline."""
+    inst = lambda j: {w for w in _words(" ".join(j.get("institutions") or [])) if len(w) >= 4} - _INST_STOP  # noqa: E731
+    if not inst(a) & inst(b):
+        return False
+    ta, tb = _norm_title(a.get("position") or ""), _norm_title(b.get("position") or "")
+    if not ta or SequenceMatcher(None, ta, tb).ratio() < TITLE_SIMILARITY:
+        return False
+    specific = bool(_words(ta) - _TITLE_STOP)
+    return specific or bool(a.get("deadline_date") and a.get("deadline_date") == b.get("deadline_date"))
+
+
+def likely_duplicates(ajo: list[dict], others: list[dict]) -> dict[str, str]:
+    """{AJO id: id of the posting in `others` it most likely duplicates}, for ads no posting links to."""
+    out: dict[str, str] = {}
+    for a in ajo:
+        best = max((o for o in others if same_job(a, o)), default=None,
+                   key=lambda o: SequenceMatcher(None, _norm_title(a["position"]), _norm_title(o["position"])).ratio())
+        if best is not None:
+            out[a["id"]] = best["id"]
     return out

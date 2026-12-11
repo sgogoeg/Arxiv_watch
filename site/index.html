@@ -41,6 +41,16 @@
 
 <main id="view"><p class="muted center">Loading…</p></main>
 
+<dialog id="dup-dialog" aria-labelledby="dup-h">
+  <form method="dialog" class="dup-form">
+    <h2 id="dup-h">Which posting is this the same as?</h2>
+    <p class="muted small" id="dup-what"></p>
+    <input type="search" id="dup-q" placeholder="Search position or institution" aria-label="Search open jobs" autocomplete="off">
+    <div id="dup-list" class="dup-list"></div>
+    <div class="form-actions"><button class="btn" value="cancel">Cancel</button></div>
+  </form>
+</dialog>
+
 <dialog id="settings">
   <form method="dialog" class="settings-form">
     <h2>Settings</h2>

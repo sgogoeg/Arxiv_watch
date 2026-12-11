@@ -79,7 +79,24 @@ def test_fetch_drops_ended_ads_and_bad_xml():
 def test_referenced_ids():
     j = {"apply_urls": ["https://academicjobsonline.org/ajo/jobs/33657"],
          "description": "Apply at https://academicjobsonline.org/ajo/KAIST/Physics/33651 by January."}
-    assert jobs_ajo.referenced_ids([j]) == {"ajo:33657", "ajo:33651"}
+    assert jobs_ajo.referenced_ids([{**j, "id": "9"}]) == {"ajo:33657": "9", "ajo:33651": "9"}
+
+
+def _job(position, inst, deadline=None):
+    return {"id": position, "position": position, "institutions": [inst], "deadline_date": deadline}
+
+
+def test_same_job_by_institution_and_title():
+    a = _job("PhD position in Cosmology", "University of Geneva")
+    assert jobs_ajo.same_job(a, _job("PhD position in cosmology", "U. Geneva (main)", "2027-01-01"))
+    assert jobs_ajo.same_job(_job("Postdoc in Strong-field QED", "University of Rochester"),
+                             _job("Postdoc position in strong-field QED", "U. Rochester"))
+    assert not jobs_ajo.same_job(a, _job("PhD position in Cosmology", "U. Zurich (main)"))  # other place
+    assert not jobs_ajo.same_job(a, _job("PhD position in String Theory", "U. Geneva (main)"))  # other job
+    # A title that only names the rank needs the same deadline too.
+    generic = _job("Postdoctoral Research Associate", "Technion - Israel Institute of Technology", "2027-01-31")
+    assert jobs_ajo.same_job(generic, _job("Postdoctoral Research Associate", "Technion", "2027-01-31"))
+    assert not jobs_ajo.same_job(generic, _job("Postdoctoral Research Associate", "Technion", "2027-02-15"))
 
 
 def test_matches_lets_unknown_fields_through():
@@ -106,6 +123,23 @@ def test_update_jobs_merges_sources_and_drops_duplicates(cfg):
     assert "ajo:33650" not in ids and "ajo:28229" not in ids  # cond-mat; deadline passed
     assert doc["open_by_source"] == {"inspire": 1, "ajo": 12}
     assert doc["settings"]["sources"] == ["inspire", "ajo"]
+    kept = next(j for j in doc["jobs"] if j["source"] == "inspire")
+    assert kept["also"] == [{"id": "ajo:33651", "source": "ajo", "url": "https://academicjobsonline.org/ajo/jobs/33651"}]
+
+
+def test_update_jobs_marks_likely_copies_without_dropping_them(cfg):
+    store = Store(cfg.data_dir)
+    store.write("settings.json", {"jobs": {}})
+    hit = json.loads(json.dumps(INSPIRE["hits"]["hits"][0]))
+    md = hit["metadata"]
+    md.update(position="PhD student – multi-messenger cosmology", institutions=[{"value": "U. Zurich (main)"}],
+              urls=[], description="", deadline_date="2027-01-11")
+    page = {"hits": {"hits": [hit]}}
+    doc = jobs.update_jobs(cfg, store, store, _http(inspire=lambda r: httpx.Response(200, json=page)),
+                           today="2026-12-11", score=False)
+    copy = next(j for j in doc["jobs"] if j["id"] == "ajo:33639")
+    assert copy["duplicate_of"] == str(md["control_number"])  # kept, so the dashboard can undo it
+    assert not any("duplicate_of" in j for j in doc["jobs"] if j["id"] != "ajo:33639")
 
 
 def test_update_jobs_one_source_only(cfg):

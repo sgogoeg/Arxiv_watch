@@ -13,7 +13,7 @@ const DEFAULTS = {
   "authors.json": { authors: [] },
   "my_papers.json": { papers: [] },
   "settings.json": {},
-  "jobs_feedback.json": { starred: {}, dismissed: {} },
+  "jobs_feedback.json": { starred: {}, dismissed: {}, duplicates: {}, distinct: {} },
 };
 const OP_FILE = {
   delete: "feedback.json", undelete: "feedback.json", care: "feedback.json", uncare: "feedback.json",
@@ -24,6 +24,7 @@ const OP_FILE = {
   mypaper_add: "my_papers.json", mypaper_remove: "my_papers.json",
   categories_set: "settings.json", topics_set: "settings.json", jobs_settings_set: "settings.json",
   job_star: "jobs_feedback.json", job_unstar: "jobs_feedback.json", job_dismiss: "jobs_feedback.json", job_undismiss: "jobs_feedback.json",
+  job_duplicate: "jobs_feedback.json", job_separate: "jobs_feedback.json",
 };
 
 const S = {
@@ -182,6 +183,11 @@ function applyOp(f, op) {
     case "job_unstar": delete f["jobs_feedback.json"].starred[op.id]; break;
     case "job_dismiss": f["jobs_feedback.json"].dismissed[op.id] = op.date; delete f["jobs_feedback.json"].starred[op.id]; break;
     case "job_undismiss": delete f["jobs_feedback.json"].dismissed[op.id]; break;
+    case "job_duplicate": f["jobs_feedback.json"].duplicates[op.id] = op.of; delete f["jobs_feedback.json"].distinct[op.id]; break;
+    case "job_separate":  // `auto`: the pipeline matched it, so remember that it's a separate job
+      delete f["jobs_feedback.json"].duplicates[op.id];
+      if (op.auto) f["jobs_feedback.json"].distinct[op.id] = op.date;
+      break;
     case "mypaper_remove":
       f["my_papers.json"].papers = f["my_papers.json"].papers.filter((p) => p.query !== op.query);
       break;
@@ -357,7 +363,8 @@ function summarizeOps(ops) {
   const label = { delete: "deleted", undelete: "restored", care: "marked I care", uncare: "unmarked I care", save: "saved", unsave: "removed from folder", folder_create: "new folder",
     folder_rename: "renamed folder", folder_delete: "deleted folder", folder_topic: "folder topic", folder_classify: "classifier category", author_add: "author add",
     author_remove: "author removed", mypaper_add: "my paper added", mypaper_remove: "my paper removed", categories_set: "categories changed", topics_set: "topics changed", day_check: "day checked", day_uncheck: "day unchecked",
-    jobs_settings_set: "jobs settings changed", job_star: "job starred", job_unstar: "job unstarred", job_dismiss: "job dismissed", job_undismiss: "job restored" };
+    jobs_settings_set: "jobs settings changed", job_star: "job starred", job_unstar: "job unstarred", job_dismiss: "job dismissed", job_undismiss: "job restored",
+    job_duplicate: "job marked as the same posting", job_separate: "jobs separated" };
   return Object.entries(n).map(([k, v]) => `${v} ${label[k] || k}`).join(", ");
 }
 
@@ -1255,7 +1262,61 @@ const jobsLastVisit = () => S.jobsPrevVisit ?? ls.get("jobs-visit", "");
 function newJobs() {
   const fb = S.view["jobs_feedback.json"] || DEFAULTS["jobs_feedback.json"];
   const seen = jobsLastVisit();
-  return seen ? (S.jobs.jobs || []).filter((j) => !fb.dismissed[j.id] && (j.first_seen || "") > seen) : [];
+  return seen ? jobGroups().shown.filter((j) => !fb.dismissed[j.id] && (j.first_seen || "") > seen) : [];
+}
+
+// The same posting listed twice (on both sites, or twice on one) shows as one card; the copies are hidden and named
+// on it. Copies come from the pipeline (`also`: AJO ads an INSPIRE posting links to, already left out of jobs.json;
+// `duplicate_of`: a likely copy by institution and title) and from your own flags (jobs_feedback.json `duplicates`;
+// `distinct` undoes a pipeline match).
+function jobGroups() {
+  const fb = S.view["jobs_feedback.json"] || DEFAULTS["jobs_feedback.json"];
+  const live = S.jobs.jobs || [];
+  const byId = Object.fromEntries(live.map((j) => [j.id, j]));
+  const target = (j) => { const t = fb.duplicates[j.id] || (!fb.distinct[j.id] && j.duplicate_of); return t && byId[t] && t !== j.id ? byId[t] : null; };
+  const keptOf = (j) => {
+    const seen = new Set([j.id]);
+    let k = j;
+    for (let t = target(k); t && !seen.has(t.id); t = target(k)) { k = t; seen.add(k.id); }
+    return target(k) ? j : k;  // a loop of flags: show them all
+  };
+  const shown = [], copies = {};
+  live.forEach((j) => { const k = keptOf(j); if (k === j) shown.push(j); else (copies[k.id] ||= []).push(j); });
+  const groupIds = (j) => [j.id, ...(copies[j.id] || []).map((c) => c.id), ...(j.also || []).map((a) => a.id)];
+  return { shown, copies, byId, groupIds };
+}
+
+const INST_STOP = new Set(["university", "universit", "institute", "institut", "inst", "department", "physics", "national", "natl", "research", "science", "sciences", "technology", "center", "centre", "main", "laboratory", "college", "school", "state", "theoretical"]);
+const jobWords = (s, stop) => new Set(((s || "").toLowerCase().match(/[a-z]{4,}/g) || []).filter((w) => !stop?.has(w)));
+
+// "Same as…": pick the posting this one repeats. Likely matches (same institution, similar title) come first.
+function openDupDialog(j) {
+  const { shown } = jobGroups();
+  const iw = jobWords((j.institutions || []).join(" "), INST_STOP), tw = jobWords(j.position);
+  const overlap = (a, b) => [...a].filter((w) => b.has(w)).length;
+  const score = (o) => overlap(iw, jobWords((o.institutions || []).join(" "), INST_STOP)) * 3 + overlap(tw, jobWords(o.position))
+    + (o.deadline_date && o.deadline_date === j.deadline_date ? 1 : 0);
+  const pool = shown.filter((o) => o.id !== j.id).map((o) => [score(o), o]).sort((a, b) => b[0] - a[0]);
+  const dlg = $("#dup-dialog");
+  $("#dup-what").textContent = `“${j.position || "Untitled position"}” (${SOURCE_NAME[jobSource(j)]}) will be hidden and named on the posting you pick.`;
+  const list = (q) => {
+    const rows = q ? pool.filter(([, o]) => `${o.position} ${(o.institutions || []).join(" ")}`.toLowerCase().includes(q.toLowerCase())) : pool.filter(([sc]) => sc >= 3);
+    $("#dup-list").innerHTML = rows.slice(0, 8).map(([, o]) => `<button type="button" class="dup-row" data-of="${esc(o.id)}">
+        <span class="dup-title">${esc(o.position || "Untitled position")}</span>
+        <span class="dup-meta">${esc([(o.institutions || []).join("; "), SOURCE_NAME[jobSource(o)], o.deadline_date ? `apply by ${fmtDay(o.deadline_date, true)}` : ""].filter(Boolean).join(" · "))}</span></button>`).join("")
+      || `<p class="muted small dup-empty">${q ? `No open job matches “${esc(q)}”.` : "No posting at the same institution. Search by position or institution."}</p>`;
+    $("#dup-list").querySelectorAll("[data-of]").forEach((b) => {
+      b.onclick = () => {
+        dlg.close();
+        push({ type: "job_duplicate", id: j.id, of: b.dataset.of });
+        toast("Marked as the same posting", { label: "Undo", run: () => push({ type: "job_separate", id: j.id, auto: false }) });
+      };
+    });
+  };
+  $("#dup-q").value = "";
+  $("#dup-q").oninput = debounce((e) => list(e.target.value.trim()), 150);
+  list("");
+  dlg.showModal();
 }
 
 function daysLeft(d) {
@@ -1281,8 +1342,13 @@ function deadlineDial(j) {
 
 function jobCard(j, opts) {
   const fb = S.view["jobs_feedback.json"];
-  const starred = !!fb.starred[j.id], dismissed = !!fb.dismissed[j.id];
+  const starred = (opts.ids || [j.id]).some((id) => fb.starred[id]), dismissed = !!fb.dismissed[j.id];
   const src = jobSource(j);
+  const copies = opts.copies || [];
+  const others = [...copies.map((c) => ({ id: c.id, source: jobSource(c), url: c.url, auto: !!c.duplicate_of && !fb.duplicates[c.id], separable: true })),
+    ...(j.also || []).filter((a) => !copies.some((c) => c.id === a.id))];
+  const also = others.length ? `<ul class="job-also">${others.map((o) => `<li>Also listed ${o.source === src ? "again " : ""}on <a href="${esc(o.url)}" target="_blank" rel="noopener">${esc(SOURCE_NAME[o.source] || o.source)}</a>${o.auto ? " (matched by title)" : ""}${o.separable
+    ? ` <button type="button" class="linklike" data-jsep="${esc(o.id)}" data-auto="${o.auto}">Not the same job</button>` : ""}</li>`).join("")}</ul>` : "";
   const wanted = jobSettings()?.categories || [];
   // AJO's arXiv categories are guessed from the ad (for filtering), so the card shows the ad's own disciplines.
   const cats = src === "ajo" ? (j.disciplines || []).slice(0, 3) : j.arxiv_categories || [];
@@ -1304,15 +1370,17 @@ function jobCard(j, opts) {
         ${match}
         ${j.deadline_date ? `<span class="muted" title="${esc(j.deadline_date)}">Apply by ${esc(fmtDay(j.deadline_date, true))}</span>` : ""}
       </div>
+      ${also}
       ${j.description ? `<details class="abs"><summary>Description</summary><p class="job-desc">${esc(j.description)}</p>
         ${(j.contact || []).length ? `<p class="muted small">Contact: ${j.contact.map(esc).join(", ")}</p>` : ""}</details>` : ""}
       <div class="actions">
         <button class="act ${starred ? "on" : ""}" data-jact="${starred ? "unstar" : "star"}" aria-pressed="${starred}"><span class="glyph" aria-hidden="true">${starred ? "★" : "☆"}</span>${starred ? "Starred" : "Star"}</button>
         ${dismissed ? `<button class="act" data-jact="undismiss"><span class="glyph" aria-hidden="true">↺</span>Restore</button>`
           : `<button class="act danger" data-jact="dismiss"><span class="glyph" aria-hidden="true">✕</span>Dismiss</button>`}
+        ${j.closed ? "" : `<button class="act" data-jact="duplicate" title="Mark this as a second listing of another posting"><span class="glyph" aria-hidden="true">=</span>Same as…</button>`}
         <span class="act-links">
           ${apply ? `<a class="act link primary-link" href="${esc(apply)}" target="_blank" rel="noopener">Apply</a>` : ""}
-          <a class="act link" href="${esc(j.url)}" target="_blank" rel="noopener" title="${SOURCE_NAME[src]}">${SOURCE_LABEL[src]}</a>
+          <a class="act link src-link" href="${esc(j.url)}" target="_blank" rel="noopener" title="${SOURCE_NAME[src]}">${SOURCE_LABEL[src]}</a>
         </span>
       </div>
     </div>
@@ -1332,8 +1400,8 @@ function renderJobs(v) {
   const f = S.jobFilters;
   const fb = S.view["jobs_feedback.json"];
   const set = jobSettings();
-  const live = S.jobs.jobs || [];
-  const liveIds = new Set(live.map((j) => j.id));
+  const { shown: live, copies, byId, groupIds } = jobGroups();
+  const liveIds = new Set([...Object.keys(byId), ...live.flatMap((j) => (j.also || []).map((a) => a.id))]);
   // Starred postings that were closed stay visible from their snapshot.
   const all = [...live, ...Object.values(fb.starred).filter((j) => !liveIds.has(j.id)).map((j) => ({ ...j, closed: true }))];
   if (!all.length) {
@@ -1363,7 +1431,7 @@ function renderJobs(v) {
     if (q && !`${j.position} ${(j.institutions || []).join(" ")} ${j.description || ""}`.toLowerCase().includes(q)) return false;
     return true;
   });
-  const inRank = (j, r) => (r === "starred" ? !!fb.starred[j.id] : !r || (j.ranks || []).includes(r));
+  const inRank = (j, r) => (r === "starred" ? groupIds(j).some((id) => fb.starred[id]) : !r || (j.ranks || []).includes(r));
   const count = (r) => base.filter((j) => inRank(j, r)).length;
   const list = base.filter((j) => inRank(j, f.rank));
   const dl = (j) => j.deadline_date || "9999";
@@ -1373,8 +1441,8 @@ function renderJobs(v) {
     newest: (a, b) => (b.first_seen || "").localeCompare(a.first_seen || "") || (b.created || "").localeCompare(a.created || ""),
   };
   list.sort(sorters[f.sort] || sorters.deadline);
-  S.jobCards = Object.fromEntries(all.map((j) => [j.id, j]));
-  const row = (j) => jobCard(j, { isNew: isNew(j), strong: !j.closed && j.score != null && j.score >= cut });
+  S.jobCards = Object.fromEntries([...Object.values(byId), ...all].map((j) => [j.id, j]));
+  const row = (j) => jobCard(j, { isNew: isNew(j), strong: !j.closed && j.score != null && j.score >= cut, copies: copies[j.id], ids: groupIds(j) });
   let body;
   if (f.sort === "deadline" && list.length) {
     const groups = [["Closing this week", (d) => d != null && d <= 7], ["Closing this month", (d) => d != null && d <= 31], ["Later", (d) => d != null], ["No deadline", () => true]];
@@ -1432,8 +1500,17 @@ function renderJobs(v) {
     b.onclick = () => {
       const id = b.closest("[data-job]").dataset.job, j = S.jobCards[id], act = b.dataset.jact;
       if (act === "star") push({ type: "job_star", id, job: jobSnapshot(j) });
+      else if (act === "unstar") groupIds(j).filter((x) => fb.starred[x]).forEach((x) => push({ type: "job_unstar", id: x }));
+      else if (act === "duplicate") openDupDialog(j);
       else if (act === "dismiss") { push({ type: "job_dismiss", id }); toast("Job dismissed", { label: "Undo", run: () => push({ type: "job_undismiss", id }) }); }
       else push({ type: `job_${act}`, id });
+    };
+  });
+  v.querySelectorAll("[data-jsep]").forEach((b) => {
+    b.onclick = () => {
+      const id = b.dataset.jsep, kept = b.closest("[data-job]").dataset.job;
+      push({ type: "job_separate", id, auto: b.dataset.auto === "true" });
+      toast("Shown as separate jobs", { label: "Undo", run: () => push({ type: "job_duplicate", id, of: kept }) });
     };
   });
 }

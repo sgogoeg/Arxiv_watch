@@ -164,8 +164,19 @@ def update_jobs(cfg, store, writer, http: Http | None = None, today: str | None 
         if got[k] is None:  # this source failed: keep its postings from the previous run
             log.warning("jobs: %s unavailable, keeping its previous postings", k)
             got[k] = [j for j in prev.get("jobs", []) if j.get("source", "inspire") == k]
-    dupes = jobs_ajo.referenced_ids(got["inspire"])
-    fetched = got["inspire"] + [j for j in got["ajo"] if j["id"] not in dupes]
+    # The same ad on both sites. One that an INSPIRE posting links to is certain: drop it, and list it in that
+    # posting's `also`. A likely copy found by institution and title stays, with `duplicate_of`, so the dashboard
+    # can hide it and the user can undo a wrong match.
+    linked = jobs_ajo.referenced_ids(got["inspire"]) if "ajo" in s["sources"] else {}
+    for j in got["inspire"]:
+        j["also"] = [{"id": a, "source": "ajo", "url": jobs_ajo.RECORD.format(a.split(":", 1)[1])}
+                     for a, i in linked.items() if i == j["id"]]
+    ajo = [j for j in got["ajo"] if j["id"] not in linked]
+    for j in ajo:
+        j.pop("duplicate_of", None)
+    for a, i in jobs_ajo.likely_duplicates(ajo, got["inspire"]).items():
+        next(j for j in ajo if j["id"] == a)["duplicate_of"] = i
+    fetched = got["inspire"] + ajo
     jobs = [j for j in fetched if matches(j, s, today)]
     for j in jobs:
         j["first_seen"] = first_seen.setdefault(j["id"], today)
