@@ -83,8 +83,16 @@ Check memory and step time before raising any of these.
   `seeds.json` caches arXiv metadata for topic `seed_ids` (`ensure_seeds`); a newly added seed has no title on the
   dashboard until the next `run` fetches it.
 - **Jobs** (`jobs.py`): every run (and `refresh`) fetches all open postings from INSPIRE's `/api/jobs` (a few
-  hundred) and filters them locally by `settings.json` `jobs` (fields, regions, ranks; absent = feature off). INSPIRE
-  fields are coarse (`astro-ph`), so `field_match` matches on the archive. Jobs are scored with prefilter similarity
+  hundred) and AcademicJobsOnline (`jobs_ajo.py`), and filters them locally by `settings.json` `jobs` (fields, regions,
+  ranks, sources; absent = feature off). INSPIRE fields are coarse (`astro-ph`), so `field_match` matches on the
+  archive.
+  - AJO has no API. `jobs_ajo` reads the RSS 1.0 `--all` feed of the AJO discipline group covering the user's
+    archives (group 1 = physics, ~2 MB; robots.txt asks for a 5 s crawl delay). It infers archives and ranks from
+    title, department and disciplines with regexes, and regions from the country code. IDs are `ajo:<n>`.
+  - `matches` lets a job through when it has no categories, regions or ranks (the source didn't say).
+  - An AJO ad that an INSPIRE posting links to (`referenced_ids`) is dropped, so it's listed once.
+  - If one source fails, its previous postings are kept.
+  - Tests use `tests/fixtures/ajo_feed.xml`: 12 real items. Jobs are scored with prefilter similarity
   ranked within the day (`percentile_scores`), not SetFit. `refresh` has no embedder installed, so it keeps known
   jobs' previous scores. A failed fetch keeps the previous `jobs.json`.
 - `store.py`'s docstring documents the shapes. `feedback.json` also holds `checked` (days marked done in the Calendar

@@ -75,10 +75,11 @@
     </section>
     <section class="set-sec" id="jobs-set">
     <h3>Jobs</h3>
-    <p class="muted small">The daily run follows open INSPIRE job postings that match these filters (an empty list means any) and ranks them against your topics. Changes apply after you Sync.</p>
+    <p class="muted small">The daily run follows open job postings on INSPIRE-HEP and AcademicJobsOnline that match these filters (an empty list means any) and ranks them against your topics. Changes apply after you Sync.</p>
+    <fieldset class="cats"><legend>Sources</legend><div id="job-sources" class="check-grid"></div></fieldset>
     <fieldset class="cats">
       <legend>Fields</legend>
-      <p class="muted small">INSPIRE tags jobs by broad field (astro-ph, hep-th, physics…); a subcategory such as astro-ph.CO matches astro-ph jobs.</p>
+      <p class="muted small">INSPIRE tags jobs by broad field (astro-ph, hep-th, physics…); a subcategory such as astro-ph.CO matches astro-ph jobs. AcademicJobsOnline fields are read from the ad's title, department and disciplines; ads whose field can't be told are kept and ranked by your topics.</p>
       <div id="job-cat-chips" class="chips"></div>
       <div class="row gap">
         <input id="job-cat-input" list="cat-list" placeholder="e.g. hep-th" autocomplete="off" style="flex:1">

@@ -1,9 +1,9 @@
-"""INSPIRE-HEP job postings ("Jobs" tab).
+"""Job postings ("Jobs" tab) from INSPIRE-HEP and AcademicJobsOnline (`jobs_ajo`).
 
-Each run fetches every open posting from INSPIRE's jobs API (a few hundred, so a handful of requests)
-and keeps those matching settings.json `jobs`: field categories and regions. Ranks are kept and filtered in
-the dashboard. Jobs are scored against the topics with the same embeddings and prefilter similarity as
-papers. The SetFit classifier is not used: it was trained on abstracts, not job ads.
+Each run fetches every open posting from INSPIRE's jobs API (a few hundred, so a handful of requests) and from AJO's
+RSS feeds, and keeps those matching settings.json `jobs`: field categories, regions and ranks. Ads listed on both
+sites are kept once, from INSPIRE. Jobs are scored against the topics with the same embeddings and prefilter
+similarity as papers. The SetFit classifier is not used: it was trained on abstracts, not job ads.
 """
 from __future__ import annotations
 
@@ -14,7 +14,7 @@ import re
 from datetime import date, datetime, timezone
 from pathlib import Path
 
-from . import prefilter
+from . import jobs_ajo, prefilter
 from .citations import Http
 
 log = logging.getLogger(__name__)
@@ -27,16 +27,18 @@ DESC_CHARS = 2000   # embedded
 DESC_KEEP = 4000    # stored in jobs.json (the full ad is on INSPIRE)
 REGIONS = ["Africa", "Asia", "Australasia", "Europe", "Middle East", "North America", "South America"]
 RANKS = ["PHD", "MASTER", "UNDERGRADUATE", "POSTDOC", "JUNIOR", "SENIOR", "STAFF", "VISITOR", "OTHER"]
+SOURCES = ["inspire", "ajo"]
 
 
 def settings(store) -> dict | None:
-    """settings.json `jobs`, or None when the Jobs feed is not set up."""
+    """settings.json `jobs`, or None when the Jobs feed is not set up. `sources` absent or empty = all sources."""
     s = store.read("settings.json").get("jobs")
     if not isinstance(s, dict):
         return None
     clean = lambda xs: [x.strip() for x in xs or [] if isinstance(x, str) and x.strip()]  # noqa: E731
     return {"categories": clean(s.get("categories")), "regions": clean(s.get("regions")),
-            "ranks": clean(s.get("ranks"))}
+            "ranks": clean(s.get("ranks")),
+            "sources": [x for x in SOURCES if x in clean(s.get("sources"))] or list(SOURCES)}
 
 
 def html_to_text(s: str | None) -> str:
@@ -55,6 +57,7 @@ def parse_job(hit: dict) -> dict | None:
     letters = [u.get("value") for u in ((md.get("reference_letters") or {}).get("urls") or []) if u.get("value")]
     return {
         "id": str(recid),
+        "source": "inspire",
         "url": RECORD.format(recid),
         "position": (md.get("position") or "").strip(),
         "institutions": [i["value"] for i in md.get("institutions", []) if i.get("value")],
@@ -100,13 +103,14 @@ def field_match(job_cats: list[str], wanted: list[str]) -> bool:
 
 
 def matches(job: dict, s: dict, today: str) -> bool:
+    """A field the source doesn't give (no regions, ranks or categories on the job) doesn't filter it out."""
     if job.get("deadline_date") and job["deadline_date"] < today:
         return False
-    if s["regions"] and not set(job["regions"]) & set(s["regions"]):
+    if s["regions"] and job["regions"] and not set(job["regions"]) & set(s["regions"]):
         return False
-    if s["ranks"] and not set(job["ranks"]) & set(s["ranks"]):
+    if s["ranks"] and job["ranks"] and not set(job["ranks"]) & set(s["ranks"]):
         return False
-    return field_match(job["arxiv_categories"], s["categories"])
+    return not job["arxiv_categories"] or field_match(job["arxiv_categories"], s["categories"])
 
 
 def job_text(j: dict) -> str:
@@ -149,12 +153,19 @@ def update_jobs(cfg, store, writer, http: Http | None = None, today: str | None 
     if s is None:
         return None
     today = today or datetime.now(timezone.utc).date().isoformat()
-    fetched = fetch_open(http)
-    if fetched is None:
+    got = {"inspire": fetch_open(http) if "inspire" in s["sources"] else [],
+           "ajo": jobs_ajo.fetch_open(s["categories"], http, today) if "ajo" in s["sources"] else []}
+    if all(got[k] is None for k in s["sources"]):
         return None
     prev = store.read("jobs.json")
     first_seen = dict(prev.get("first_seen", {}))
     old = {j["id"]: j for j in prev.get("jobs", [])}
+    for k in s["sources"]:
+        if got[k] is None:  # this source failed: keep its postings from the previous run
+            log.warning("jobs: %s unavailable, keeping its previous postings", k)
+            got[k] = [j for j in prev.get("jobs", []) if j.get("source", "inspire") == k]
+    dupes = jobs_ajo.referenced_ids(got["inspire"])
+    fetched = got["inspire"] + [j for j in got["ajo"] if j["id"] not in dupes]
     jobs = [j for j in fetched if matches(j, s, today)]
     for j in jobs:
         j["first_seen"] = first_seen.setdefault(j["id"], today)
@@ -168,7 +179,8 @@ def update_jobs(cfg, store, writer, http: Http | None = None, today: str | None 
     cutoff = date.fromisoformat(today).toordinal() - 60
     first_seen = {k: v for k, v in first_seen.items() if k in keep or date.fromisoformat(v).toordinal() >= cutoff}
     doc = {"jobs": jobs, "first_seen": first_seen, "settings": s, "topics": cfg.topic_names,
-           "open_total": len(fetched), "generated": datetime.now(timezone.utc).isoformat(timespec="seconds")}
+           "open_total": len(fetched), "open_by_source": {k: len(got[k]) for k in s["sources"]},
+           "generated": datetime.now(timezone.utc).isoformat(timespec="seconds")}
     writer.write("jobs.json", doc)
     log.info("jobs: %d of %d open postings match your settings", len(jobs), len(fetched))
     return doc

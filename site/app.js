@@ -29,7 +29,7 @@ const OP_FILE = {
 const S = {
   cfg: {}, index: { days: [], topics: [] }, dayCache: {}, day: null,
   base: {}, view: {}, matches: { authors: {} }, citations: { papers: {} },
-  jobs: { jobs: [] }, jobFilters: { rank: "PHD", region: "", sort: "deadline", q: "", showDismissed: false },
+  jobs: { jobs: [] }, jobFilters: { rank: "PHD", region: "", source: "", sort: "deadline", q: "", showDismissed: false },
   pending: [], filters: { topic: "all", cat: "", min: null, q: "", showDeleted: false, followedOnly: false },
   sector: "all", calMonth: null, folder: null, openAuthor: null, openCite: null, statsDay: null, statsTab: "general",
 };
@@ -1237,12 +1237,16 @@ function renderCalendar(v) {
 }
 
 
-// ------------------------------------------------------------------ jobs (INSPIRE postings, data/jobs.json)
+// ------------------------------------------------------------------ jobs (INSPIRE and AcademicJobsOnline postings, data/jobs.json)
 const JOB_RANKS = ["PHD", "MASTER", "UNDERGRADUATE", "POSTDOC", "JUNIOR", "SENIOR", "STAFF", "VISITOR", "OTHER"];
 const JOB_REGIONS = ["Africa", "Asia", "Australasia", "Europe", "Middle East", "North America", "South America"];
 const RANK_LABEL = { PHD: "PhD", MASTER: "Master", UNDERGRADUATE: "Undergrad", POSTDOC: "Postdoc", JUNIOR: "Junior", SENIOR: "Senior", STAFF: "Staff", VISITOR: "Visitor", OTHER: "Other" };
+const JOB_SOURCES = ["inspire", "ajo"];
+const SOURCE_LABEL = { inspire: "INSPIRE", ajo: "AJO" };
+const SOURCE_NAME = { inspire: "INSPIRE-HEP", ajo: "AcademicJobsOnline" };
+const jobSource = (j) => j.source || "inspire";  // jobs.json written before AJO has no source
 const jobSettings = () => S.view["settings.json"]?.jobs || null;
-const jobSnapshot = (j) => ({ id: j.id, url: j.url, position: j.position, institutions: j.institutions, ranks: j.ranks, regions: j.regions, deadline_date: j.deadline_date, arxiv_categories: j.arxiv_categories });
+const jobSnapshot = (j) => ({ id: j.id, source: jobSource(j), url: j.url, position: j.position, institutions: j.institutions, department: j.department, ranks: j.ranks, regions: j.regions, deadline_date: j.deadline_date, arxiv_categories: j.arxiv_categories });
 
 // "New" = first seen by the pipeline after your previous visit to the Jobs tab (per browser; none on a first visit).
 const jobsLastVisit = () => S.jobsPrevVisit ?? ls.get("jobs-visit", "");
@@ -1262,7 +1266,7 @@ const RANK_MAIN = ["PHD", "MASTER", "POSTDOC"];  // chips; rarer ranks live in F
 
 // Deadline dial: the ring drains as the deadline nears; amber only in the last week.
 function deadlineDial(j) {
-  if (j.closed) return `<div class="dial closed" title="Posting closed on INSPIRE"><span class="dial-n">closed</span></div>`;
+  if (j.closed) return `<div class="dial closed" title="Posting closed on ${SOURCE_NAME[jobSource(j)]}"><span class="dial-n">closed</span></div>`;
   const left = daysLeft(j.deadline_date);
   if (left == null) return `<div class="dial none" title="No deadline given"><span class="gauge" aria-hidden="true"></span><span class="dial-n small">open</span></div>`;
   const urgent = left <= 7;
@@ -1281,13 +1285,14 @@ function jobCard(j, opts) {
   const mine = wanted.length ? cats.filter((c) => wanted.some((w) => c === w || w.split(".")[0] === c || c.split(".")[0] === w)) : cats;
   const rest = cats.length - mine.length;
   const fields = mine.length || rest ? `<span class="job-fields">${mine.map(esc).join(", ")}${rest ? ` <span class="more">+${rest}</span>` : ""}</span>` : "";
-  const place = [(j.institutions || []).join("; "), (j.regions || []).join(", ")].filter(Boolean).map(esc).join(" · ");
+  const place = [(j.institutions || []).join("; "), j.department, (j.regions || []).join(", ")].filter(Boolean).map(esc).join(" · ");
+  const src = jobSource(j);
   const match = opts.strong ? `<span class="job-match" title="Among the closest 10% of open jobs to this topic">Strong match: ${esc(j.best_topic)}</span>` : "";
   const apply = (j.apply_urls || [])[0];
   return `<article class="card job ${dismissed ? "deleted" : ""}" data-job="${esc(j.id)}" tabindex="-1">
     ${deadlineDial(j)}
     <div class="body">
-      <h3>${opts.isNew ? `<span class="tag new">New</span> ` : ""}<a href="${esc(j.url)}" target="_blank" rel="noopener" title="Open on INSPIRE">${esc(j.position || "Untitled position")}</a></h3>
+      <h3>${opts.isNew ? `<span class="tag new">New</span> ` : ""}<a href="${esc(j.url)}" target="_blank" rel="noopener" title="Open on ${SOURCE_NAME[src]}">${esc(j.position || "Untitled position")}</a></h3>
       ${place ? `<div class="authors">${place}</div>` : ""}
       <div class="meta">
         ${(j.ranks || []).map((r) => `<span class="rank">${esc(RANK_LABEL[r] || r)}</span>`).join("")}
@@ -1303,7 +1308,7 @@ function jobCard(j, opts) {
           : `<button class="act danger" data-jact="dismiss"><span class="glyph" aria-hidden="true">✕</span>Dismiss</button>`}
         <span class="act-links">
           ${apply ? `<a class="act link primary-link" href="${esc(apply)}" target="_blank" rel="noopener">Apply</a>` : ""}
-          <a class="act link" href="${esc(j.url)}" target="_blank" rel="noopener">INSPIRE</a>
+          <a class="act link" href="${esc(j.url)}" target="_blank" rel="noopener" title="${SOURCE_NAME[src]}">${SOURCE_LABEL[src]}</a>
         </span>
       </div>
     </div>
@@ -1325,10 +1330,10 @@ function renderJobs(v) {
   const set = jobSettings();
   const live = S.jobs.jobs || [];
   const liveIds = new Set(live.map((j) => j.id));
-  // Starred postings that INSPIRE closed stay visible from their snapshot.
+  // Starred postings that were closed stay visible from their snapshot.
   const all = [...live, ...Object.values(fb.starred).filter((j) => !liveIds.has(j.id)).map((j) => ({ ...j, closed: true }))];
   if (!all.length) {
-    v.innerHTML = `<div class="empty">${set ? "No open INSPIRE jobs match your filters yet. The list updates on the next daily run, or after you Sync new filters."
+    v.innerHTML = `<div class="empty">${set ? "No open jobs match your filters yet. The list updates on the next daily run, or after you Sync new filters."
       : "Choose the fields and regions to follow, then Sync. Jobs appear after the next run."}
       <p><button class="btn small" id="jobs-setup">${set ? "Edit job filters" : "Set up job filters"}</button></p></div>`;
     $("#jobs-setup").onclick = () => { openSettings(); $("#jobs-set")?.scrollIntoView(); };
@@ -1344,10 +1349,13 @@ function renderJobs(v) {
   if (f.rank && f.rank !== "starred" && !present.includes(f.rank)) f.rank = "";
   const regions = JOB_REGIONS.filter((r) => all.some((j) => (j.regions || []).includes(r)));
   if (f.region && !regions.includes(f.region)) f.region = "";
+  const sources = JOB_SOURCES.filter((x) => all.some((j) => jobSource(j) === x));
+  if (f.source && !sources.includes(f.source)) f.source = "";
   const q = f.q.toLowerCase();
   const base = all.filter((j) => {
     if (!f.showDismissed && fb.dismissed[j.id]) return false;
     if (f.region && !(j.regions || []).includes(f.region)) return false;
+    if (f.source && jobSource(j) !== f.source) return false;
     if (q && !`${j.position} ${(j.institutions || []).join(" ")} ${j.description || ""}`.toLowerCase().includes(q)) return false;
     return true;
   });
@@ -1375,7 +1383,7 @@ function renderJobs(v) {
   const nNew = list.filter(isNew).length;
   const what = f.rank === "starred" ? "starred" : f.rank ? `${RANK_LABEL[f.rank] || f.rank}` : "";
   const filtersOpen = ls.get("jobs-filters-open", false);
-  const active = [f.region, rare.includes(f.rank), f.showDismissed].filter(Boolean).length;
+  const active = [f.region, f.source, rare.includes(f.rank), f.showDismissed].filter(Boolean).length;
   const chip = (r, label) => `<button class="chip ${f.rank === r ? "on" : ""}" data-rank="${r}" aria-pressed="${f.rank === r}">${label}<span class="n">${count(r)}</span></button>`;
   v.innerHTML = `
     <div class="toolbar">
@@ -1395,6 +1403,7 @@ function renderJobs(v) {
     </div>
     <div class="filters" id="jfilters" ${filtersOpen ? "" : "hidden"}><div class="toolbar">
       <label class="check">Region <select id="jregion"><option value="">All regions</option>${regions.map((r) => `<option ${f.region === r ? "selected" : ""}>${esc(r)}</option>`).join("")}</select></label>
+      ${sources.length > 1 ? `<label class="check">Source <select id="jsource"><option value="">All sources</option>${sources.map((x) => `<option value="${x}" ${f.source === x ? "selected" : ""}>${esc(SOURCE_NAME[x])}</option>`).join("")}</select></label>` : ""}
       ${rare.length ? `<label class="check">Other ranks <select id="jrare"><option value="">None</option>${rare.map((r) => `<option value="${r}" ${f.rank === r ? "selected" : ""}>${esc(RANK_LABEL[r])} (${count(r)})</option>`).join("")}</select></label>` : ""}
       <label class="check"><input type="checkbox" id="jdis" ${f.showDismissed ? "checked" : ""}> Show dismissed</label>
     </div></div>
@@ -1404,6 +1413,7 @@ function renderJobs(v) {
   $("#jq").oninput = debounce((e) => { f.q = e.target.value; render().then(() => { const el = $("#jq"); el.focus(); el.setSelectionRange(el.value.length, el.value.length); }); }, 250);
   $("#jsort").onchange = (e) => { f.sort = e.target.value; render(); };
   $("#jregion").onchange = (e) => { f.region = e.target.value; render(); };
+  if ($("#jsource")) $("#jsource").onchange = (e) => { f.source = e.target.value; render(); };
   if ($("#jrare")) $("#jrare").onchange = (e) => { f.rank = e.target.value; render(); };
   $("#jdis").onchange = (e) => { f.showDismissed = e.target.checked; render(); };
   $("#jedit").onclick = () => { openSettings(); $("#jobs-set")?.scrollIntoView(); };
@@ -1424,10 +1434,14 @@ function renderJobs(v) {
   });
 }
 
-// Settings → Jobs: field categories, regions, ranks (each empty = any).
+// Settings → Jobs: sources, field categories, regions, ranks (each empty = any). `sources` is written only when it
+// leaves a source out, so the default settings stay {categories, regions, ranks}.
 function jobsDraft() {
   const s = jobSettings();
-  return { categories: [...(s?.categories || [])], regions: [...(s?.regions || [])], ranks: [...(s?.ranks || [])] };
+  const d = { categories: [...(s?.categories || [])], regions: [...(s?.regions || [])], ranks: [...(s?.ranks || [])] };
+  const src = JOB_SOURCES.filter((x) => (s?.sources || []).includes(x));
+  if (src.length && src.length < JOB_SOURCES.length) d.sources = src;
+  return d;
 }
 function renderJobsEditor() {
   const s = jobSettings();
@@ -1449,6 +1463,19 @@ function renderJobsEditor() {
       };
     });
   };
+  const on = d.sources || JOB_SOURCES;
+  $("#job-sources").innerHTML = JOB_SOURCES.map((x) => `<label class="check"><input type="checkbox" value="${x}" ${on.includes(x) ? "checked" : ""}> ${esc(SOURCE_NAME[x])}</label>`).join("");
+  $("#job-sources").querySelectorAll("input").forEach((inp) => {
+    inp.onchange = () => {
+      const next = jobsDraft();
+      const src = JOB_SOURCES.filter((x) => (x === inp.value ? inp.checked : on.includes(x)));
+      if (!src.length) { inp.checked = true; $("#job-msg").textContent = "Keep at least one source."; return; }
+      delete next.sources;
+      if (src.length < JOB_SOURCES.length) next.sources = src;
+      push({ type: "jobs_settings_set", jobs: next });
+      renderJobsEditor();
+    };
+  });
   boxes("#job-regions", JOB_REGIONS, d.regions, "regions");
   boxes("#job-ranks", JOB_RANKS, d.ranks, "ranks", (r) => RANK_LABEL[r] || r);
 }

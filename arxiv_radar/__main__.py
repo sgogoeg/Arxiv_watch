@@ -23,7 +23,7 @@ def main(argv: list[str] | None = None) -> int:
 
     sub.add_parser("refresh", help="backfill newly followed authors and refresh citation counts")
     sub.add_parser("citations", help="refresh citation counts only")
-    sub.add_parser("jobs", help="fetch and score INSPIRE job postings (settings.json `jobs`)")
+    sub.add_parser("jobs", help="fetch and score INSPIRE and AcademicJobsOnline job postings (settings.json `jobs`)")
     sub.add_parser("retrain", help="train the classifier from current feedback without fetching")
     rs = sub.add_parser("restat", help="compute analytics for a day processed before they existed")
     rs.add_argument("date")
