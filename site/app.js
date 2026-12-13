@@ -1,5 +1,6 @@
 /* arXiv Radar dashboard. Static, no build step.
  *
+ * The page stays behind a lock screen until a GitHub token with write access to the repository is verified (unlock).
  * Read-only data comes from the deployed site (data/*.json).
  * User edits are recorded as "ops" in localStorage, applied on top of the data for display,
  * and committed to the repo in a single commit on Sync (GitHub Git Data API).
@@ -276,6 +277,69 @@ async function api(path, opts = {}) {
   });
   if (!r.ok) { const e = new Error(`${r.status} ${(await r.text()).slice(0, 200)}`); e.status = r.status; throw e; }
   return r.status === 204 ? null : r.json();
+}
+
+// ------------------------------------------------------------------ access gate
+// The page opens only for a token that can push to the dashboard's repository (config.json `repo`).
+// This hides the UI only: the deployed data/*.json files stay publicly readable on Pages.
+const GATE_MSG = {
+  missing: "",
+  "bad-repo": "Enter the repository as owner/name.",
+  "bad-token": "GitHub rejected this token. It may be expired or mistyped.",
+  "no-access": "This token can't write to {repo}. It needs Contents: read and write on that repository.",
+  offline: "Couldn't reach GitHub. Check your connection and try again.",
+  error: "GitHub didn't answer as expected (rate limit or outage). Try again in a minute.",
+};
+
+async function checkAccess(repo, token) {
+  if (!token) return "missing";
+  if (!/^[\w.-]+\/[\w.-]+$/.test(repo || "")) return "bad-repo";
+  let r;
+  try {
+    r = await fetch(`https://api.github.com/repos/${repo}`, {
+      cache: "no-store",
+      headers: { Accept: "application/vnd.github+json", Authorization: `Bearer ${token}`, "X-GitHub-Api-Version": "2022-11-28" },
+    });
+  } catch { return "offline"; }
+  if (r.status === 401) return "bad-token";
+  if (r.status === 404 || (r.status === 403 && r.headers.get("x-ratelimit-remaining") !== "0")) return "no-access";
+  if (!r.ok) return "error";
+  const meta = await r.json().catch(() => ({}));
+  return meta.permissions?.push ? "ok" : "no-access";
+}
+
+// Resolves once a token with write access is verified; until then only the lock screen shows.
+async function unlock() {
+  const fixedRepo = S.cfg.repo || "";
+  const stored = ls.get("token", "");
+  const first = await checkAccess(fixedRepo || ls.get("repo", ""), stored);
+  if (first === "ok") return;
+  const msg = $("#gate-msg"), btn = $("#gate-btn"), tokenIn = $("#gate-token");
+  const show = (res, repo) => { msg.textContent = (GATE_MSG[res] ?? GATE_MSG.error).replace("{repo}", repo); };
+  $("#gate-status").hidden = true;
+  $("#gate-fields").hidden = false;
+  $("#gate-repo").textContent = fixedRepo || "this dashboard's repository";
+  $("#gate-repo-row").hidden = !!fixedRepo;
+  $("#gate-repo-input").value = ls.get("repo", "");
+  tokenIn.value = stored;
+  show(first, fixedRepo || ls.get("repo", ""));
+  (fixedRepo ? tokenIn : $("#gate-repo-input")).focus();
+  return new Promise((resolve) => {
+    $("#gate-form").onsubmit = async (e) => {
+      e.preventDefault();
+      const repo = fixedRepo || $("#gate-repo-input").value.trim(), token = tokenIn.value.trim();
+      btn.disabled = true;
+      msg.textContent = "";
+      const res = await checkAccess(repo, token);
+      btn.disabled = false;
+      if (res !== "ok") { show(res === "missing" ? "bad-token" : res, repo); return; }
+      ls.set("token", token);
+      if (!fixedRepo) ls.set("repo", repo);
+      $("#gate-form").onsubmit = null;
+      tokenIn.value = "";
+      resolve();
+    };
+  });
 }
 
 function b64decode(s) {
@@ -1742,8 +1806,10 @@ function openSettings() {
 
 async function init() {
   applyTheme();
-  [S.cfg, S.index, S.matches, S.citations] = await Promise.all([
-    getJSON("config.json", {}),
+  S.cfg = await getJSON("config.json", {});
+  await unlock();
+  document.body.classList.remove("locked");
+  [S.index, S.matches, S.citations] = await Promise.all([
     getJSON("data/index.json", { days: [], topics: [] }),
     getJSON("data/author_matches.json", { authors: {}, backfilled: [] }),
     getJSON("data/citations.json", { papers: {} }),
@@ -1772,12 +1838,21 @@ async function init() {
   $("#topic-new").onclick = () => { S.topicDraft = true; renderTopicEditor(); };
   $("#cat-input").onkeydown = (e) => { if (e.key === "Enter") { e.preventDefault(); addCategory(); } };
   $("#set-save").onclick = () => {
+    const before = gh();
     ls.set("repo", $("#set-repo").value.trim());
     ls.set("branch", $("#set-branch").value.trim() || "main");
     ls.set("token", $("#set-token").value.trim());
     ls.set("theme", $("#set-theme").value);
     applyTheme();
+    // A new token (or, without a configured repo, a new repo) has to pass the lock screen again.
+    const now = gh();
+    if (now.token !== before.token || (!S.cfg.repo && now.repo !== before.repo)) { location.reload(); return; }
     loadEditableFromRepo().then(() => { recompute(); render(); });
+  };
+  $("#set-lock").onclick = () => {
+    if (!confirm("Remove the token from this browser and lock the page? Unsynced edits stay in this browser.")) return;
+    ls.set("token", "");
+    location.reload();
   };
   $("#set-discard").onclick = () => {
     if (confirm(`Discard ${S.pending.length} unsynced edit(s)?`)) { S.pending = []; ls.set("pending", []); recompute(); render(); $("#settings").close(); }

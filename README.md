@@ -57,9 +57,9 @@ RSS (today's IDs) → arXiv API (metadata, ≥3 s between requests)
    * Commit `config.yaml`.
 3. **Settings → Pages → Source: GitHub Actions.**
 4. **Actions → Daily arXiv run → Run workflow** to create the first day (or wait for the schedule: 01:30 UTC Mon–Fri).
-5. To edit from the dashboard, create a
-   [fine-grained token](https://github.com/settings/personal-access-tokens/new) for **this repository only**
-   with **Contents: Read and write**. Paste it in the dashboard's ⚙ settings. Edits are queued in your browser
+5. Create a [fine-grained token](https://github.com/settings/personal-access-tokens/new) for **this repository only**
+   with **Contents: Read and write**. The dashboard opens behind a lock screen that asks for it: the page shows only
+   once GitHub confirms the token can write to this repository. The same token is used to Sync. Edits are queued in your browser
    and committed in one commit when you press **Sync**. Syncing author or "my papers" changes triggers a quick
    refresh run that backfills and redeploys.
 6. Optional repository secrets:
@@ -137,6 +137,10 @@ Tests: `pytest` (fast). `pytest -m slow` also trains a tiny SetFit model end to 
 
 * **Public site.** A public Pages site shows your topics, follows and library to anyone with the URL.
   Pages for private repos needs a paid GitHub plan.
+* **Lock screen.** The dashboard asks for a token with write access to this repository before it shows anything,
+  and checks it against GitHub on every load (**Settings → Forget token and lock** signs this browser out). It only
+  hides the page: the JSON under `data/` is still served publicly by Pages, so anyone who guesses a URL such as
+  `…/data/library.json` can read it.
 * **Token.** The token is kept in your browser's localStorage. Scope it to this repo only.
 * **arXiv API terms.** One request every 3 s over one connection. The fetcher enforces this. A day costs about
   one RSS request per category plus one API request per 100 papers.
