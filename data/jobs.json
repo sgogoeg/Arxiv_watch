@@ -1,6 +1,457 @@
 {
  "jobs": [
   {
+   "id": "3241363",
+   "source": "inspire",
+   "url": "https://inspirehep.net/jobs/3241363",
+   "position": "Postdoctoral Positions in Theoretical Physics",
+   "institutions": [
+    "Arizona State U., Tempe"
+   ],
+   "ranks": [
+    "POSTDOC"
+   ],
+   "regions": [
+    "North America"
+   ],
+   "arxiv_categories": [
+    "hep-th",
+    "gr-qc"
+   ],
+   "deadline_date": "2027-01-11",
+   "status": "open",
+   "description": "The Department of Physics in the College of Liberal Arts and Sciences at Arizona State University invites applications for two postdoctoral research scholar positions in theoretical physics, with an anticipated start date of September 1, 2027.\n\nThe positions are funded by a new grant from the Templeton Foundation for A Modern Investigation into the Nature of Time. The principal investigators are Damien Easson, Maulik Parikh, and Frank Wilczek.\n\nThe appointments are fiscal year, full-time, with competitive compensation, and generous travel and computing support. The positions are for two years with the possibility of an extension for a third year. Applicants must be within five years of receipt of their PhD to be considered for initial appointments and subsequent renewals. The positions are located on the ASU Main Campus in Tempe, Arizona and require physical presence at the location.",
+   "contact": [
+    "Admin: Anne Dominic",
+    "Science: Damien Easson",
+    "Science: Maulik Parikh"
+   ],
+   "apply_urls": [
+    "https://apply.interfolio.com/198927"
+   ],
+   "letter_urls": [
+    "https://apply.interfolio.com/198927"
+   ],
+   "created": "2026-12-13",
+   "also": [],
+   "first_seen": "2026-12-13"
+  },
+  {
+   "id": "3241362",
+   "source": "inspire",
+   "url": "https://inspirehep.net/jobs/3241362",
+   "position": "PhD and MSc positions in Montreal (AJO-33189)",
+   "institutions": [
+    "U. Montreal (main)"
+   ],
+   "ranks": [
+    "PHD",
+    "MASTER"
+   ],
+   "regions": [
+    "North America"
+   ],
+   "arxiv_categories": [
+    "hep-ph",
+    "nucl-th",
+    "hep-th",
+    "physics"
+   ],
+   "deadline_date": "2027-01-15",
+   "status": "open",
+   "description": "Version français ci dessous.\n\nPh.D. and MSc positions are available at l'Université de Montréal (Sept 2027). The positions are to work with Ryan Plestid with anticipated interactions with senior postdocs in the group, resources to support visits to Perimeter Institute, and opportunities to network with the broader Canadian astroparticle community via the McDonald Institute.\n\nAt the MSc level strong academic performance in Bachelor of Science is expected (ideally majoring in physics but related majors will also be considered), and a strong interest in particle physics (dark matter, neutrinos, searches for new physics, modified cosmologies etc.). At the Ph.D. level an existing foundation in quantum field theory and related advanced topics in theoretical physics is strongly desired.\n\nPlease submit (in either French or English)\n\n* Your full (official or unofficial) transcripts from BSc to your current highest degree.\n* Two letters of reference: For an MSc applicant these may be professors or summer-research mentors.\n* A statement of research interests (1 page or less): This is intended to give me a sense of what you find most exciting. I *do not expect* a detailed or fully formulated research project. Please do not use LLMs in preparing this statement (you will not be judged for grammatical errors).\n* A CV summarizing your education and accomplishments.\n\nPlease contact Ryan Plestid at GPP-pheno-recruiting@proton.me for any clarifications on the application.\n\n%%%%%%%%%%%%%%%\n\nIl y a des postes de Ph.D. et de MSc disponibles à l'Université de Montréal (Sept 2027). Les postes sont pour travailler avec Ryan Plestid. Il y a aussi des opportunités de travailler avec les chercheurs postdoctoraux, des fonds pour visiter l'Institut Perimeter et la possibilité de collaborer avec les chercheurs en physique astroparticulaire au Canada via l'Institut McDonald.\n\nAu niveau du MSc, nous nous attendons à de bonnes notes dans un BSc(idéalement, je voudrais des étudiants qui ont fait leur bac en physique, mais des sujets très proches peuvent aussi bien marcher), et à un intérêt pour la physique des particules élémentaires (matière noire, neutrinos, recherches de nouvelles particules spéculatives, etc.). Au niveau du Ph.D., une base solide en théorie quantique des champs et dans d'autres sujets de physique théorique avancée est fortement souhaitée.\n\nEnvoyez-moi (svp) (en français ou en anglais) :\n\n* Vos relevés de notes complets (officiels ou non officiels) du B.Sc. jusqu'à votre diplôme le plus élevé actuel.\n* Deux lettres de référence : Pour les candidats au MSc des professeurs ou des superviseurs de stages de recherche d'été peuvent très bien faire l'affaire.\n* Une lettre sur vos intérêts de recherche (une page ou moins) : Je voudrais connaître les sujets que vous trouvez intéressants. Je ne m'attends pas à un projet avec beaucoup de détails. S'il vous plaît, n'utilisez pas de LLM pour la rédiger (je ne me soucie pas de la grammaire).\n* Un CV avec votre formation et vos réalisations.\n\nContactez Ryan Plestid à GPP-pheno-recruiting@proton.me pour toute clarification sur la candidature.",
+   "contact": [
+    "Ryan Plestid"
+   ],
+   "apply_urls": [
+    "https://academicjobsonline.org/ajo/jobs/33189"
+   ],
+   "letter_urls": [
+    "https://academicjobsonline.org/ajo/jobs/33189"
+   ],
+   "created": "2026-12-13",
+   "also": [
+    {
+     "id": "ajo:33189",
+     "source": "ajo",
+     "url": "https://academicjobsonline.org/ajo/jobs/33189"
+    }
+   ],
+   "first_seen": "2026-12-13"
+  },
+  {
+   "id": "3241361",
+   "source": "inspire",
+   "url": "https://inspirehep.net/jobs/3241361",
+   "position": "Postdoctoral Positions in Theoretical Particle Physics: KAIST–University of Chicago Research Collaboration",
+   "institutions": [
+    "KAIST, Taejon",
+    "U. Chicago (main)"
+   ],
+   "ranks": [
+    "POSTDOC"
+   ],
+   "regions": [
+    "Asia"
+   ],
+   "arxiv_categories": [
+    "hep-ph",
+    "hep-th",
+    "astro-ph"
+   ],
+   "deadline_date": "2026-12-31",
+   "status": "open",
+   "description": "The High Energy Theory Group at the Korea Advanced Institute of Science and Technology (KAIST) invites applications for several postdoctoral positions in theoretical particle physics, in close collaboration with the Particle Theory Group at the University of Chicago.\n\nThese positions are designed to provide a genuinely joint research experience across the two institutions. While the formal appointments and employment will be exclusively with KAIST, successful candidates will have the opportunity to work closely with faculty members, postdoctoral researchers, and graduate students at both KAIST and the University of Chicago, including an extended research stay at the University of Chicago as an integral part of the appointment.\n\nThe two groups maintain active collaborations across a broad range of research directions at the frontiers of particle physics and quantum field theory. We welcome applicants with research interests in areas including, but not limited to:\n\n- Physics beyond the Standard Model (BSM) and model building;\n\n- Generalized symmetries in quantum field theory and their applications to particle physics;\n\n- Dark matter, axion physics, and early-universe cosmology;\n\n- Nonperturbative aspects of quantum field theory and topological defects;\n\n- Particle phenomenology and collider physics;\n\n- Scattering amplitudes and quantum field theory more broadly.\n\nWe particularly encourage applications from candidates interested in exploring new research directions and developing connections between particle phenomenology, cosmology, and formal aspects of quantum field theory.\n\nFaculty members involved in this collaborative research program include:\n\n- KAIST: Sungwoo Hong (main contact), Heeyeon Kim, Hye-Sung Lee, and Jaewon Song.\n\n- University of Chicago: Lian-Tao Wang (main contact), Keisuke Harigaya, Carlos Wagner, and Clay Córdova.\n\nSuccessful candidates will benefit from the complementary expertise and active research environments of both groups, with opportunities to develop independent research programs as well as pursue collaborative projects across the two institutions.\n\nAppointment and research stays:\n\nThe initial appointment will be for two years, with the possibility of an extension for an additional year, subject to satisfactory research performance and funding availability.\n\nSuccessful candidates are expected to spend an initial period of approximately one year at KAIST, followed by an extended research stay of approximately nine months at the University of Chicago, before returning to KAIST. The precise timing of the research stay will be flexible, taking into account the candidate's research interests, the progress of collaborative projects, and relevant institutional arrangements. Additional shorter research visits to the University of Chicago may also be arranged, depending on research progress and funding availability.\n\nAlthough the formal employment relationship will be solely with KAIST, the positions are intended to offer the scientific opportunities and collaborative environment of a joint postdoctoral appointment.\n\nThe preferred starting dates are March 1 or September 1, 2027, although alternative starting dates may be negotiated.\n\nKAIST is one of Asia's leading research universities in science and technology. It is located in Daejeon, a major scientific research hub in South Korea, with convenient high-speed rail connections to Seoul and other major cities.\n\nFurther information about the two research groups can be found at:\n\nKAIST High Energy Theory Group: https://het.kaist.ac.kr\n\nUniversity of Chicago Particle Theory Group: https://theory.uchicago.edu\n\nApplication procedure:\n\nApplicants should have completed a Ph.D. in physics or a closely related field by the starting date of the appointment.\n\nApplications should be submitted through AcademicJobsOnline (https://academicjobsonline.org/ajo/jobs/33651) and should include:\n\nA cover letter;\n\nA curriculum vitae, including a list of publications;\n\nA research s",
+   "contact": [
+    "Sungwoo Hong"
+   ],
+   "apply_urls": [],
+   "letter_urls": [],
+   "created": "2026-12-13",
+   "also": [
+    {
+     "id": "ajo:33651",
+     "source": "ajo",
+     "url": "https://academicjobsonline.org/ajo/jobs/33651"
+    }
+   ],
+   "first_seen": "2026-12-13"
+  },
+  {
+   "id": "3241355",
+   "source": "inspire",
+   "url": "https://inspirehep.net/jobs/3241355",
+   "position": "Three postdoctoral positions in particle theory",
+   "institutions": [
+    "Louvain U., CP3"
+   ],
+   "ranks": [
+    "POSTDOC"
+   ],
+   "regions": [
+    "Europe"
+   ],
+   "arxiv_categories": [
+    "hep-th",
+    "hep-ph"
+   ],
+   "deadline_date": "2027-01-13",
+   "status": "open",
+   "description": "The theory group at CP3 - UCLouvain is inviting applications for three 2+1-year postdoctoral positions starting in the fall of 2027, with focus on particle physics theory and phenomenology.\n\nExpertise is sought in effective field theories, their collider phenomenology, precise predictions, quantum-information observables and on-shell amplitude techniques.\n\nDirect supervision will be provided by Céline Degrande, Gauthier Durieux, and Fabio Maltoni.\n\nCandidates should have obtained their PhD degree no longer than six years before the start of the appointment.\n\nTo apply, please submit, preferably in a single PDF file:\n• a cover letter\n• a curriculum vitae\n• a list of publications\n• a research statement\n• the contact details of three references\nat https://cp3.irmp.ucl.ac.be/job/123 by January 15.\n\nThe UCLouvain theory activities span the centres CP3 and CURL with 7 permanent staff members (Chiara Arina, Céline Degrande, Marco Drewes, Gauthier Durieux, Fabio Maltoni, Olivier Mattelaer, Christophe Ringeval). Research activities in include SM and BSM aspects of collider physics (LHC and future colliders, simulation tools, machine learning, effective field theories, amplitude techniques) as well as early universe cosmology (cosmic inflation, reheating, neutrinos, baryogenesis, dark matter, cosmic defects, CMB, large scale structures, gravitational waves cosmology, data analysis for current and future cosmological observations). Currently, 12 postdocs and 9 PhD candidates push these research directions forward.\n\nTheorists at UCLouvain have strong ties with local experimentalists, from the CMS, NA62, IceCube, KM3Net, Ligo-Virgo-Kagra, and Einstein Telescope collaborations. In total, the centre hosts 19 permanent staff members, 28 postdocs and 36 PhD candidates. UCLouvain is located in Louvain-la-Neuve, about 25 km south of Brussels in Belgium, at the heart of Europe.\n\nThe group also welcomes expressions of interest for postdoctoral fellowships with deadlines outside of the standard postdoc application season:\n• at the national level, through the FNRS \"Postdoctoral researcher - CR\" programme (with deadline on 21 January 2027, results in June 2027, and starting date in October 2027, here)\n• at the European level, through the Marie Skłodowska-Curie Action (with expected deadline in September 2027, results in February 2028, and earliest possible starting date in April 2028, here)\n• at the university level, through the FSR Postdoctoral Fellowships programme (with expected deadline in October 2027, results and earliest starting date in March 2028, here)\n\nWe encourage applications from underrepresented groups, are committed to diversity and equal opportunity, focusing on scientific excellence.",
+   "contact": [
+    "Degrande, Celine",
+    "Durieux, Gauthier",
+    "Maltoni, Fabio"
+   ],
+   "apply_urls": [
+    "https://cp3.irmp.ucl.ac.be/job/123"
+   ],
+   "letter_urls": [
+    "https://cp3.irmp.ucl.ac.be/job/123"
+   ],
+   "created": "2026-12-12",
+   "also": [],
+   "first_seen": "2026-12-13"
+  },
+  {
+   "id": "3241354",
+   "source": "inspire",
+   "url": "https://inspirehep.net/jobs/3241354",
+   "position": "PhD positions in LHCb",
+   "institutions": [
+    "Eotvos Lorand U., Budapest, Inst. Theor. Phys."
+   ],
+   "ranks": [
+    "PHD"
+   ],
+   "regions": [
+    "Europe"
+   ],
+   "arxiv_categories": [
+    "hep-ex",
+    "quant-ph"
+   ],
+   "deadline_date": "2026-12-25",
+   "status": "open",
+   "description": "The LHCb/CODEX-b group at ELTE is inviting applications for PhD in experimental particle physics, via the Stipendium Hungaricum fellowship:\nhttps://stipendiumhungaricum.hu/apply/\n\nWe are particularly looking for candidates with expertise/experience in LLM-based HEP analyses and quantum machine learning algorithms for fast calorimeter reconstruction and simulation.\n\nThe Stipendium fellowship is competitive and covers tuition, health insurance, and a salary. Additional salary will be paid from the PI's grant to allow comfortable living in Budapest. Funds are available to access frontier models, and GPUs, as well travel to CERN and conferences.\n\nApplications received before 25th December will be given the highest consideration.",
+   "contact": [
+    "Dey, Biplab"
+   ],
+   "apply_urls": [],
+   "letter_urls": [],
+   "created": "2026-12-12",
+   "also": [],
+   "first_seen": "2026-12-13"
+  },
+  {
+   "id": "3241206",
+   "source": "inspire",
+   "url": "https://inspirehep.net/jobs/3241206",
+   "position": "Systems Engineer",
+   "institutions": [
+    "Barcelona, IFAE"
+   ],
+   "ranks": [
+    "OTHER"
+   ],
+   "regions": [
+    "Europe"
+   ],
+   "arxiv_categories": [
+    "hep-ex",
+    "physics",
+    "physics.ins-det"
+   ],
+   "deadline_date": "2027-01-31",
+   "status": "open",
+   "description": "Systems Engineer \nInstitut de Física d’Altes Energies (IFAE), Barcelona\n\nAbout IFAE\nIFAE is a leading research centre in experimental and theoretical particle physics, astroparticle physics, cosmology and gravitational-wave science, located on the UAB campus in Bellaterra (Barcelona). The Institute takes part in major international projects, including ATLAS, CTAO, Hyper-Kamiokande, LIGO/Virgo and the Einstein Telescope, among others, and develops advanced instrumentation in its own laboratories and technical facilities.\nIFAE: www.ifae.es\nET-COMPASS: https://cordis.europa.eu/project/id/101292376\n\nThe position\nIFAE is seeking a systems engineer with strong project management skills to join its team in the European project ET-COMPASS, the reference EU project for the preparation of the Einstein Telescope (ET). The successful candidate will work with other institutions in Europe on the development of the rules and procedures of the Einstein Telescope Organisation (ETO) for preparing ET project cost and the associated risk assessments for the development of the contingency strategy . These assessments are essential to provide solid baselines for a proper comparison of the candidate sites to host the ET infrastructure.\n\nThe work will take place within the IFAE team, which maintains a strong presence in the ETO governing structure, and will be carried out in close collaboration with the host consortia, the technical teams and ETO. The successful candidate will be responsible for the ET-COMPASS tasks assigned to IFAE and will report directly to the IFAE PI within ET-COMPASS and to the head of the ETO Project Office. The position will be based in Barcelona, and an almost continuous presence at the IFAE laboratory is expected. Short trips to other European institutions are foreseen as part of the work.\n\nMain responsibilities\nThe candidate will contribute to establishing a harmonised methodology for project cost estimation and risk-informed financial planning across the ET project. This includes consolidating the cost inputs from the host consortia and technical teams, responsible for the technical and civil infrastructures, into a coherent framework that supports consistent, transparent and realistic cost assessments for the full project.\nThe candidate will survey ongoing cost estimates and methodologies, develop guidelines to integrate them into a preliminary cost management plan based on a Project Breakdown Structure (PBS), will participate in in the correct definition of the interfaces between the various systems, their breakdown for costing purposes and define processes to translate technical and civil engineering estimates into a unified financial picture.\nRisk analysis is embedded throughout the task. The candidate will help train stakeholders to identify, assess and prioritise risks which mitigation measures have an impact on costs, contribute to maintain the ET Risk Register, and use the results to inform contingency planning and mitigation. The aim is to provide reliable, harmonised cost data that supports budget stability and informed decision-making during the preparatory phase and the early implementation phase of ET.\n\nRequired profile\nCandidates must hold a university degree in Engineering (Master’s level or equivalent), preferably in systems, civil, mechanical, electronic or industrial engineering, or in physics with a strong engineering orientation. They should have proven experience in systems engineering and project management, including work based on breakdown structures, cost estimation, budgeting and risk management, ideally in large and complex technical projects.\nGood analytical and organisational skills, clear written and oral communication, and the ability to work with engineers, scientists, administrators and international partners are essential. Fluent English is required.\n\nDesirable\nExperience in large research infrastructures, particle physics, astroparticle physics or gravitational-wave projects will be valu",
+   "contact": [
+    "Martinez-Perez, Mario"
+   ],
+   "apply_urls": [
+    "https://www.ifae.es/careers/jobs/2026/12/systems-engineer-at-ifae/"
+   ],
+   "letter_urls": [],
+   "created": "2026-12-11",
+   "also": [],
+   "first_seen": "2026-12-13"
+  },
+  {
+   "id": "3241202",
+   "source": "inspire",
+   "url": "https://inspirehep.net/jobs/3241202",
+   "position": "Postdoctoral positions in gravitational waves and wave-optics lensing (ERC GLOW)",
+   "institutions": [
+    "IFT, Madrid"
+   ],
+   "ranks": [
+    "POSTDOC"
+   ],
+   "regions": [
+    "Europe"
+   ],
+   "arxiv_categories": [
+    "astro-ph",
+    "gr-qc"
+   ],
+   "deadline_date": "2027-01-15",
+   "status": "open",
+   "description": "The Instituto de Física Teórica (IFT UAM-CSIC, Madrid, Spain) invites applications for 1-2 postdoctoral positions in gravitational waves and wave-optics lensing, funded by the ERC Consolidator Grant GLOW (Gravitational Lensing of Waves), led by Miguel Zumalacárregui. The start date is flexible, no later than Fall 2027. The appointment is for two years, extendable to a third year depending on performance, at the junior (Doctor FC4) or senior (Doctor FC3) level of the CSIC salary scale.\n\nGLOW aims to exploit the wave nature of gravitational waves and other coherent astrophysical signals to address open questions in astrophysics, cosmology and fundamental physics. We are particularly interested in candidates who can contribute to gravitational-wave data analysis (searches, parameter estimation, machine learning or population inference) or wave-optics lensing (theoretical or computational developments, dispersive wave propagation or applications to fast radio bursts). Experience in related fields will also be valued, and previous experience in gravitational lensing is desirable but not required.\n\nApplicants should submit a motivation letter, a CV with publication list and a research statement through the application portal, indicating \"cosmology\" as the field of interest. The research statement (up to 3 pages) should include a short paragraph on the use of artificial intelligence (AI) tools in the candidate's research and clearly identify 1-3 publications for discussion at the interview stage. Applicants should also arrange for three recommendation letters, to be submitted through the application portal.\n\nFull details at https://calls.ift.uam-csic.es/convocatoria/Njg= and https://glow-astro.org/.",
+   "contact": [
+    "Miguel Zumalacarregui"
+   ],
+   "apply_urls": [
+    "https://calls.ift.uam-csic.es/convocatoria/Njg="
+   ],
+   "letter_urls": [
+    "https://calls.ift.uam-csic.es/convocatoria/Njg="
+   ],
+   "created": "2026-12-11",
+   "also": [],
+   "first_seen": "2026-12-13"
+  },
+  {
+   "id": "3241199",
+   "source": "inspire",
+   "url": "https://inspirehep.net/jobs/3241199",
+   "position": "PhD positions - theory and observations",
+   "institutions": [
+    "Charles U.",
+    "ASCR, Prague"
+   ],
+   "ranks": [
+    "PHD"
+   ],
+   "regions": [
+    "Europe"
+   ],
+   "arxiv_categories": [
+    "astro-ph",
+    "gr-qc",
+    "hep-th",
+    "math-ph",
+    "physics",
+    "quant-ph"
+   ],
+   "deadline_date": "2027-01-15",
+   "status": "open",
+   "description": "We are offering multiple 4-year PhD positions in Prague, Czechia, in the fields of Astronomy & Astrophysics, Cosmology, Astroparticle Physics, Gravity, String Theory, Mathematical Physics and Atomic and Molecular Physics. The areas of research include theory, observations, and instrumentation.\n\nThe list of available projects is at https://www.mff.cuni.cz/en/physicsphd/f1/program-overview. We will begin accepting application December 15 until the deadline on January 15 2027 for positions beginning in the Fall semester of 2027.\n\nPhD thesis research will be conducted at one of the participating institutions in Prague: Charles University (Institute of Theoretical Physics and Astronomical Institute) and Czech Academy of Sciences (Institute of Physics, Astronomical Institute, Institute of Physical Chemistry, and Nuclear Physics Institute). The PhD degrees are awarded by Charles University.\n\nThe positions are funded by a combination of government stipend, individual grants (national or EU, including ERC), and institutional fellowships. The positions are open to candidates of any nationality. Our PhD program is international with majority of students coming from abroad.\n\nIncluded benefits depend on the type of the working contract, but all PhD students receive subsidized meals, significantly discounted public transport, possibility of staying in student dormitories, and free \"Czech as foreign language\" classes. There is only symbolic tuition for foreign PhD students. Prague remains cheaper than other comparable European cities while offering similar level of comforts and entertainments.\n\nApplication form will open December 15 at https://www.mff.cuni.cz/en/physicsphd/f1/\nWe accept only applications submitted through our online form.",
+   "contact": [
+    "Lenka Knotkova"
+   ],
+   "apply_urls": [
+    "https://www.mff.cuni.cz/en/physicsphd/f1/"
+   ],
+   "letter_urls": [
+    "https://www.mff.cuni.cz/en/physicsphd/f1/application"
+   ],
+   "created": "2026-12-11",
+   "also": [],
+   "first_seen": "2026-12-13"
+  },
+  {
+   "id": "3241195",
+   "source": "inspire",
+   "url": "https://inspirehep.net/jobs/3241195",
+   "position": "Postdoctoral position in theoretical gravitational physics",
+   "institutions": [
+    "Lyon, Ecole Normale Superieure"
+   ],
+   "ranks": [
+    "POSTDOC"
+   ],
+   "regions": [
+    "Europe"
+   ],
+   "arxiv_categories": [
+    "gr-qc",
+    "hep-th"
+   ],
+   "deadline_date": "2026-12-31",
+   "status": "open",
+   "description": "The Physics Laboratory at Ecole Normale Supérieure de Lyon (LPENSL) is opening a 2-year postdoctoral position in theoretical gravitational physics, funded by the ANR “GeneraSyOn”, under the direction of Marc Geiller, with collaborators Simone Speziale and Alejandro Perez at the CPT in Marseille. The position includes the possibility of spending up to 6 months in Marseille. The research topics focus on mathematical and observational aspects of classical general relativity, and specifically: gravitational waves, asymptotic symmetries, black holes, but also on aspects of quantum gravity and flat/celestial holography.\n\nApplicants must hold a PhD or equivalent degree in physics by start date, and have research experience in the research topics listed above.\n\nThe application should include\n- a curriculum vitae\n- a research statement (past and future research program)\n- two reference letters (to be submitted by the reference author)\nAll documents should be sent by email to: postdoc-search.physique@ens-lyon.fr\n\nApplications will start being reviewed on January 1st 2027, until the position is filled. The position is expected to start at the fall of 2027.",
+   "contact": [
+    "Marc Geiller"
+   ],
+   "apply_urls": [],
+   "letter_urls": [],
+   "created": "2026-12-11",
+   "also": [],
+   "first_seen": "2026-12-13"
+  },
+  {
+   "id": "3241191",
+   "source": "inspire",
+   "url": "https://inspirehep.net/jobs/3241191",
+   "position": "Academy Scientist (f/m/x) in the CMS Group - CMS Tracking and AI-Assisted Detector Design",
+   "institutions": [
+    "Marietta Blau Inst., Vienna"
+   ],
+   "ranks": [
+    "JUNIOR",
+    "SENIOR"
+   ],
+   "regions": [
+    "Europe"
+   ],
+   "arxiv_categories": [
+    "hep-ex",
+    "physics.ins-det"
+   ],
+   "deadline_date": "2027-01-31",
+   "status": "open",
+   "description": "The CMS group at the Marietta Blau Institute for Particle Physics in Vienna invites applications for an academy scientist position in silicon tracking detectors, reconstruction and detector performance. The successful candidate will develop an independent research programme and take a leading role in CMS Tracker activities for the HL-LHC. The initial appointment is for five years, with an option for tenure assessment.\nBeyond the CMS activities covered by the formal advertisement, there is also scope to explore AI-assisted detector design and optimisation for future collider experiments such as the FCC.\nWe welcome candidates with relevant detector, tracking or reconstruction experience from any particle physics experiment; AI/ML experience would be advantageous.\n\nFor further details and application instructions, see the official advertisement.",
+   "contact": [
+    "Robert Schoefbeck"
+   ],
+   "apply_urls": [
+    "https://oeawnr.onlyfy.jobs/en/job/rp6ywzje"
+   ],
+   "letter_urls": [],
+   "created": "2026-12-11",
+   "also": [],
+   "first_seen": "2026-12-13"
+  },
+  {
+   "id": "3240801",
+   "source": "inspire",
+   "url": "https://inspirehep.net/jobs/3240801",
+   "position": "Postdoctoral Position in Experimental High Energy Physics of LHCb",
+   "institutions": [
+    "Peking U., Beijing"
+   ],
+   "ranks": [
+    "POSTDOC"
+   ],
+   "regions": [
+    "Asia"
+   ],
+   "arxiv_categories": [
+    "hep-ex"
+   ],
+   "deadline_date": "2027-01-15",
+   "status": "open",
+   "description": "The LHCb group at Peking University (PKU) invites applications for a postdoctoral research position in experimental high-energy physics. Peking University is one of China’s most prestigious and internationally renowned universities, consistently ranked among the top 20 globally. Its world-class research environment and extensive international network provide an exceptional base for frontier research and global collaboration.\n\nThe PKU LHCb group joined the LHCb experiment in 2019 and has a strong interest in CP violation and spectroscopy of heavy-flavor hadrons. Recent highlights include the first observation of CP violation in baryon decays and significant contributions to the study of doubly charmed baryons. The group is also active in detector calibration, software development, and R&D for the LHCb upgrade, in particular the PicoCal electromagnetic calorimeter for the LHCb Upgrade II in the HL-LHC era.\n\nThe successful candidate is expected to play a leading role in LHCb physics analyses, particularly on CP violation in charmless beauty decays; contribute to LHCb detector and software projects, including the PicoCal upgrade; supervise PhD and undergraduate students in the group; and actively strengthen the group’s international collaboration with LHCb institutions in Europe and worldwide. The position offers substantial scope for leadership in a young and growing group and for collaboration with international partners.\n\nApplicants should have, or be about to receive, a Ph.D. in particle physics or a closely related field. A strong record in high-energy physics data analysis and software is essential, including proficiency in C++, Python, and ROOT. Experience with machine learning and with LHCb or another collider experiment is an advantage. The candidate should have a strong commitment to international collaboration and be able to work effectively in a diverse international team, and to communicate research clearly in English. Applicants of all nationalities are welcome; knowledge of Chinese is not required.\n\nThe position is based in Beijing, with the possibility of short-term visits to CERN. The initial appointment is for two years, with the possibility of renewal subject to performance and funding. Salary and benefits follow Peking University’s postdoctoral policies. The candidate is encouraged to apply for the PKU Boya Postdoctoral Fellowship and national postdoctoral funding programs.\n\nApplication\nTo apply, please compile the following documents into a single PDF file and email it to Prof. Yanxi Zhang (yanxi.zhang@cern.ch), using the subject line “PKU LHCb Postdoc Application – [Your Name]”:\n• A cover letter outlining your research interests, relevant experience, and preferred start date;\n• Your curriculum vitae;\n• A list of your main publications, with a clear description of your personal contributions.\nPlease also arrange for three reference letters to be sent directly by the referees to the same address.\nTo ensure your application is considered in the first review cycle, please submit all the above documents by January 15, 2027.\nThe preferred start date is early 2027, but is flexible. \n\nPeking University is committed to diversity and inclusion; applications from all qualified candidates are welcome.",
+   "contact": [
+    "Zhang, Yanxi"
+   ],
+   "apply_urls": [],
+   "letter_urls": [],
+   "created": "2026-12-11",
+   "also": [],
+   "first_seen": "2026-12-13"
+  },
+  {
+   "id": "3240800",
+   "source": "inspire",
+   "url": "https://inspirehep.net/jobs/3240800",
+   "position": "Postdoctoral research associate",
+   "institutions": [
+    "U. Hawaii (main)"
+   ],
+   "ranks": [
+    "POSTDOC"
+   ],
+   "regions": [
+    "North America"
+   ],
+   "arxiv_categories": [
+    "hep-th",
+    "hep-ph",
+    "hep-lat"
+   ],
+   "deadline_date": "2027-01-20",
+   "status": "open",
+   "description": "Professor Brian Henning’s group at the University of Hawaiʻi at Mānoa invites applications for a Postdoctoral Associate position in theoretical physics, with an anticipated start date of Fall 2027 (negotiable). The appointment is for two years initially, with the possibility of a third-year extension contingent on performance and funding availability.\n\nThe position is open to all areas of high energy theory, broadly defined. Candidates with interests in nonperturbative quantum field theory, particularly Hamiltonian truncation methods and real-time dynamics, are especially encouraged to apply. The group is interested in developing analytical and numerical approaches to strongly coupled quantum field theories and welcomes applicants with experience in complementary nonperturbative methods or with a strong interest in developing expertise in Hamiltonian truncation. Applicants interested in the development of new formal methods in scattering amplitudes and effective field theory, including their applications to particle phenomenology, are also encouraged to apply.\n\nBrian Henning is co-organizing the workshop “Nonperturbative Methods in Quantum Field Theory,” to be held at the Simons Center for Geometry and Physics from June 21–25, 2027. For a successful candidate working in this area, travel support to attend the workshop may be possible.\n\nA Ph.D. in physics or a closely related field is required by the start date. Application materials include a cover letter, CV, publication list, research statement, and at least three reference letters.\n\nThis is a non-employee, stipend-funded Postdoctoral Associate appointment under University of Hawai‘i classification. Additional details, including information about health insurance options, will be provided during the offer stage.\n\nFor full consideration, applications should be submitted by January 20, 2027. Late applications will be reviewed until the position is filled.\n\nApplicants should submit their materials through AcademicJobsOnline:\nhttps://academicjobsonline.org/ajo/jobs/33657",
+   "contact": [
+    "Henning, Brian"
+   ],
+   "apply_urls": [
+    "https://academicjobsonline.org/ajo/jobs/33657"
+   ],
+   "letter_urls": [
+    "https://academicjobsonline.org/ajo/jobs/33657"
+   ],
+   "created": "2026-12-11",
+   "also": [
+    {
+     "id": "ajo:33657",
+     "source": "ajo",
+     "url": "https://academicjobsonline.org/ajo/jobs/33657"
+    }
+   ],
+   "first_seen": "2026-12-13"
+  },
+  {
+   "id": "3240799",
+   "source": "inspire",
+   "url": "https://inspirehep.net/jobs/3240799",
+   "position": "Postdoctoral Fellow in AI Agents for Neutrino Mass Ordering at JUNO",
+   "institutions": [
+    "Beijing, Inst. High Energy Phys."
+   ],
+   "ranks": [
+    "POSTDOC"
+   ],
+   "regions": [
+    "Asia"
+   ],
+   "arxiv_categories": [
+    "hep-ex"
+   ],
+   "deadline_date": "2027-01-07",
+   "status": "open",
+   "description": "Is the third neutrino mass state the lightest or the heaviest? The answer would narrow the possibilities for how neutrinos acquire mass. The Jiangmen Underground Neutrino Observatory (JUNO), one of the world’s leading neutrino experiments, is tackling this question by measuring subtle oscillation patterns in the energy spectrum of reactor antineutrinos.\n\nAt the Institute of High Energy Physics, Chinese Academy of Sciences, in Beijing, our group is developing Dr. Sai-JUNO, an AI agent system for physics analysis. We invite a postdoctoral fellow to help answer a question at the frontier of AI for science: when an agent tackles an open research problem, what evidence would convince a physicist that its conclusion is sound?\n\nJUNO’s mass-ordering analysis gives you a place to work out that answer alongside the physicists making the measurement. Suppose an agent fits the spectrum and finds a preference for one ordering. Can it identify which features drive that preference, test whether it survives uncertainties in the detector’s energy response, and recognize when the data are inconclusive? You will have the opportunity to turn questions like these into benchmarks and to build the agents they evaluate. Speed and energy resolution are familiar measures of performance. Here, the benchmark must capture something harder: whether the scientific claim holds up when another physicist challenges it.\n\nWe welcome applicants with experience in either particle physics data analysis or developing AI agents for scientific research. The position is available immediately. For application inquiries, please contact Xuefeng Ding at dingxf@ihep.ac.cn.",
+   "contact": [
+    "Ding, Xuefeng"
+   ],
+   "apply_urls": [],
+   "letter_urls": [],
+   "created": "2026-12-11",
+   "also": [],
+   "first_seen": "2026-12-13"
+  },
+  {
    "id": "3240535",
    "source": "inspire",
    "url": "https://inspirehep.net/jobs/3240535",
@@ -2417,51 +2868,6 @@
    "why": {
     "keywords": {},
     "similarity": 0.939
-   }
-  },
-  {
-   "id": "3235759",
-   "source": "inspire",
-   "url": "https://inspirehep.net/jobs/3235759",
-   "position": "Associate Professor (Maître de Conférences) in Subatomic Physics",
-   "institutions": [
-    "U. Paris-Saclay"
-   ],
-   "ranks": [
-    "JUNIOR"
-   ],
-   "regions": [
-    "Europe"
-   ],
-   "arxiv_categories": [
-    "hep-ph",
-    "hep-th",
-    "hep-lat",
-    "hep-ex",
-    "nucl-th"
-   ],
-   "deadline_date": "2026-12-11",
-   "status": "open",
-   "description": "Permanent faculty positions (Maître/Maîtresse de conférences, MCF, approximately equivalent to Assistant Professor) in Section 29 (Subatomic Physics) are expected to open at Université Paris-Saclay (IJCLab) during the 2027 recruitment campaign, subject to final institutional approval.\nInterested candidates who have not yet obtained the required French national academic qualification (qualification aux fonctions de maître de conférences) are strongly encouraged to apply for it no later than Friday, December 11, 2026, at 4:00 PM (Paris time) through the ODYSSÉE application on the Galaxie portal:\n\nhttps://www.galaxie.enseignementsup-recherche.gouv.fr/ensup/candidats.html\n\nPlease note that this qualification procedure is not an application for a specific faculty position. Rather, it is a prerequisite for applying to MCF positions once they are officially advertised.\n\nThe official position descriptions are expected to be published in January 2027.\nRegarding language requirements, candidates should be able to communicate with students in French on a daily basis, particularly in the context of teaching activities. However, the level of French proficiency expected should not be overstated at this stage. Qualification applications are assessed by the relevant section of the French National Council of Universities (CNU).\n\nPlease feel free to circulate this information among potentially interested candidates, particularly to ensure that they do not miss the qualification deadline.",
-   "contact": [
-    "Hupin, Guillaume"
-   ],
-   "apply_urls": [],
-   "letter_urls": [],
-   "created": "2026-12-01",
-   "also": [],
-   "first_seen": "2026-12-07",
-   "scores": {
-    "General interest": 0.199,
-    "Dark Matter": 0.435,
-    "Phase Transitions": 0.66,
-    "GW": 0.089
-   },
-   "score": 0.66,
-   "best_topic": "Phase Transitions",
-   "why": {
-    "keywords": {},
-    "similarity": 0.919
    }
   },
   {
@@ -5948,51 +6354,6 @@
    "why": {
     "keywords": {},
     "similarity": 0.887
-   }
-  },
-  {
-   "id": "3229756",
-   "source": "inspire",
-   "url": "https://inspirehep.net/jobs/3229756",
-   "position": "PhD position in AI-based Newtonian-Noise mitigation for the Einstein Telescope",
-   "institutions": [
-    "U. Siegen (main)"
-   ],
-   "ranks": [
-    "PHD"
-   ],
-   "regions": [
-    "Europe"
-   ],
-   "arxiv_categories": [
-    "astro-ph",
-    "physics.ins-det"
-   ],
-   "deadline_date": "2026-12-11",
-   "status": "open",
-   "description": "The Experimental Particle and Astroparticle Physics Group at the University of Siegen invites applications for a doctoral researcher position in\n\nAI-based real-time Newtonian-noise mitigation for the Einstein Telescope.\n\nThe Einstein Telescope is a planned third-generation gravitational-wave observatory designed to extend the observable frequency range down to a few hertz. At these frequencies, Newtonian noise — the direct gravitational coupling of the test masses to seismic density fluctuations in the surrounding ground — is expected to be a major sensitivity limitation and cannot be reduced by mechanical isolation.\n\nThe successful candidate will develop machine-learning methods to reconstruct and suppress Newtonian noise using multichannel measurements from seismic sensor arrays. A central objective of the project is to implement these algorithms on field-programmable gate arrays (FPGAs), enabling deterministic, continuous, and low-latency processing.\n\nThe project combines gravitational-wave instrumentation, multichannel signal processing, machine learning, and FPGA-based computing. The work will include the development and evaluation of suitable AI architectures, benchmarking against established approaches such as Wiener filtering, hardware-aware optimisation, and validation using a real-time FPGA demonstrator.\n\nThe Experimental Particle Physics Group in Siegen has strong expertise in detector development, FPGA-based real-time processing, and machine learning for scientific instrumentation. Siegen is also part of the Intelligent Hardware Lab (IHL) of the Cluster of Excellence “Color meets Flavor”, which is co-led from within the group and provides additional expertise in AI-enabled electronics and intelligent hardware systems.\n\nApplicants should hold, or be close to completing, a master’s degree in physics, electrical engineering, computer engineering, computer science, or a related field. Good programming skills in Python and/or C++ are expected. Experience in machine learning, digital signal processing, FPGA development, VHDL/Verilog, or time-series analysis is advantageous, although expertise in all of these areas is not required.\n\nThe successful candidate will join the Experimental Particle Physics Group at the University of Siegen and collaborate with researchers working on the Einstein Telescope.\nParticipation in international collaboration meetings, workshops, and conferences is foreseen.\n\nThe position is available immediately; a later starting date can be arranged. The intended duration of the PhD project is three years. The salary will be based on the German public-sector salary scale TV-L E13, at the 2/3 level.\n\nTo apply, please send the following documents as a single PDF file to Prof. Dr. Markus Cristinziani at markus.cristinziani@uni-siegen.de by 11 December 2026:\n\n* a motivation letter;\n* a curriculum vitae;\n* degree certificates and academic transcripts;\n* the names and contact details of two academic referees;\n* a link to the Master’s thesis and to relevant software, machine-learning, or FPGA projects, if available.\n\nFurther information is available at:\n\nhttps://www.hep.physik.uni-siegen.de/\nhttps://einsteintelescope.eu/\n\nThe University of Siegen is an equal-opportunity employer. Applications from women are particularly encouraged. Applicants with disabilities will be given preferential consideration if equally qualified.",
-   "contact": [
-    "Prof. Dr. Markus Cristinziani",
-    "Dr. Qader Dorosti"
-   ],
-   "apply_urls": [
-    "https://www.hep.physik.uni-siegen.de/"
-   ],
-   "letter_urls": [],
-   "created": "2026-11-17",
-   "also": [],
-   "first_seen": "2026-12-07",
-   "scores": {
-    "General interest": 0.317,
-    "Dark Matter": 0.253,
-    "Phase Transitions": 0.253,
-    "GW": 0.681
-   },
-   "score": 0.681,
-   "best_topic": "GW",
-   "why": {
-    "keywords": {},
-    "similarity": 0.925
    }
   },
   {
@@ -15726,15 +16087,51 @@
    }
   },
   {
-   "id": "ajo:33657",
+   "id": "ajo:33667",
    "source": "ajo",
-   "url": "https://academicjobsonline.org/ajo/jobs/33657",
-   "position": "Postdoctoral Associate",
+   "url": "https://academicjobsonline.org/ajo/jobs/33667",
+   "position": "PhD position in cosmology",
    "institutions": [
-    "University of Hawaii at Manoa – Henning group"
+    "University of Geneva"
    ],
-   "department": "Physics and Astronomy – Henning group (HEP Theory)",
-   "location": "Honolulu, US",
+   "department": "Cosmology group",
+   "location": "Geneva, CH",
+   "ranks": [
+    "PHD"
+   ],
+   "regions": [
+    "Europe"
+   ],
+   "arxiv_categories": [
+    "astro-ph",
+    "gr-qc"
+   ],
+   "disciplines": [
+    "Cosmology"
+   ],
+   "deadline_date": "2027-01-16",
+   "end_date": "2027-01-31",
+   "status": "open",
+   "description": "We invite applications for a PhD position in cosmology at the University\n of Geneva, starting in March 2027 or as soon as possible thereafter.\n Applicants must hold a Master’s degree in physics or an equivalent\n qualification by the starting date. The position is expected to last\n four years. The gross annual salary ranges from approximately CHF\n 51,000 to CHF 59,000. PhD students are expected to contribute to\n academic activities, including teaching and the organisation of\n seminars.\n Project: The project will be supervised by Prof. Martin Kunz, in\n collaboration with Prof. Emilio Bellini at the University of Nova\n Gorica. It will focus on the non-linear behaviour of modified-gravity\n models using Mercury, a relativistic N-body simulation code based on\n gevolution, with particular emphasis on screening mechanisms and\n non-linear instabilities. The research will combine theoretical\n developments with numerical work, including the implementation of new\n models and methods and the analysis of simulation results.\n Research environment and collaborations: The Cosmology and\n Astroparticle Physics group conducts research in galaxy clustering,\n weak and strong gravitational lensing, gravitational waves, inflation,\n dark matter, dark energy, and modified gravity. Further information is\n available at https://cosmology.unige.ch. Senior members of the group\n are Camille Bonvin, Martin Kunz, Michele Maggiore, Martin Millon, and\n Antonio Riotto. The project will also involve collaborations with\n researchers in Oslo and at ETH Zurich.\n Applications: Applications should be submitted through\n AcademicJobsOnline by 15 January 2027. Applicants should provide:\n\n * a curriculum vitae;\n\n * transcripts of all university courses and grades;\n\n * a personal statement of no more than one page describing their\n interest in the project; and\n\n * the names and email addresses of two referees, who may be\n contacted to provide letters of recommendation.\n\n Applicants are also encouraged to submit their Master’s thesis or\n another scientific report arising from previous research work.\n The University of Geneva is an equal opportunity employer committed to\n diversity.",
+   "contact": [],
+   "apply_urls": [
+    "https://academicjobsonline.org/ajo/jobs/33667/apply"
+   ],
+   "letter_urls": [],
+   "created": "2026-12-12",
+   "duplicate_of": "3237211",
+   "first_seen": "2026-12-13"
+  },
+  {
+   "id": "ajo:33661",
+   "source": "ajo",
+   "url": "https://academicjobsonline.org/ajo/jobs/33661",
+   "position": "Postdoctoral Fellow",
+   "institutions": [
+    "Center for Astrophysics | Harvard & Smithsonian"
+   ],
+   "department": "",
+   "location": "Cambridge, US",
    "ranks": [
     "POSTDOC"
    ],
@@ -15742,89 +16139,22 @@
     "North America"
    ],
    "arxiv_categories": [
-    "hep-th",
-    "hep-ph",
-    "hep-ex"
+    "astro-ph"
    ],
    "disciplines": [
-    "High-Energy Theory"
+    "Astrophysics"
    ],
-   "deadline_date": "2027-01-20",
-   "end_date": "2027-06-10",
+   "deadline_date": "2027-02-01",
+   "end_date": "2027-06-11",
    "status": "open",
-   "description": "Professor Brian Henning’s group at the University of Hawaiʻi at Mānoa invites applications for a Postdoctoral Associate position in theoretical physics, with an anticipated start date of Fall 2027 (negotiable). The appointment is for two years initially, with the possibility of a third-year extension contingent on performance and funding availability.\n\nThe position is open to all areas of high energy theory, broadly defined. Candidates with interests in nonperturbative quantum field theory, particularly Hamiltonian truncation methods and real-time dynamics, are especially encouraged to apply. The group is interested in developing analytical and numerical approaches to strongly coupled quantum field theories and welcomes applicants with experience in complementary nonperturbative methods or with a strong interest in developing expertise in Hamiltonian truncation. Applicants interested in the development of new formal methods in scattering amplitudes and effective field theory, including their applications to particle phenomenology, are also encouraged to apply.\n\nBrian Henning is co-organizing the workshop “Nonperturbative Methods in Quantum Field Theory,” to be held at the Simons Center for Geometry and Physics from June 21–25, 2027. For a successful candidate working in this area, travel support to attend the workshop may be possible.\n\nThe successful candidate will join Professor Henning’s research group and is expected to participate in its scientific activities. Opportunities for collaboration with the faculty mentor will be available.\n\nQualifications:\nA Ph.D. in physics or a closely related field is required by the start date.\n\nApplication Materials:\nApplicants should submit:\n • Cover letter\n • Curriculum vitae\n • Publication list\n • Research statement\n • At least three reference letters\n\nEmployment Classification:\nThis position is classified by the University of Hawaiʻi as a Postdoctoral Associate, which is a non-employee, stipend-funded appointment. Additional details, including information about available health insurance options, will be provided during the offer stage.\n\nApplication Deadline:\nFor full consideration, applications should be submitted by January 20, 2027. Late applications will continue to be reviewed until the position is filled.",
+   "description": "2027 Postdoctoral Appointment in High-Dispersion Coronagraphy at\n Magellan\n ================================================================\n\n Institution: Center for Astrophysics | Harvard & Smithsonian (CfA),\n Smithsonian Astrophysical Observatory (SAO), Optical and Infrared\n Astronomy Division\n\n Positions: 1\n\n Work arrangement: In person, Cambridge, MA\n\n Overview\n ========\n\n The Center for Astrophysics | Harvard & Smithsonian (CfA) invites\n applications for a postdoctoral appointment to work with Dr. Juliana\n García-Mejía and Dr. Andrew Szentgyorgyi on enabling high-dispersion\n coronagraphy (HDC) at Magellan. We aim to make Magellan one of the\n first ground-based facilities to detect a mature exoplanet\n spectroscopically in reflected light, a direct pathfinder for Proxima\n b and other temperate worlds with the Giant Magellan Telescope (GMT)\n and the Habitable Worlds Observatory (HWO).\n\n The core of the program is G-CLEF (the GMT-Consortium Large Earth\n Finder), a fiber-fed, vacuum-enclosed, high-resolution optical\n spectrograph now being assembled at the CfA and a first-generation\n instrument for the GMT. Before G-CLEF goes to the GMT, we plan to\n deploy it on the 6.5 m Magellan Clay telescope in late 2029, where the\n MagAO-X extreme adaptive optics (AO) system will feed it through a\n coronagraphic integral field unit (IFU). Much of the work ahead is in\n modeling the observations and building the tools to turn raw data into\n science, as well as in the hardware itself.\n\n The role and resources\n ======================\n\n The postdoc will shape their role around their strengths and\n interests. Possible paths include:\n\n * Modeling: signal-to-noise and end-to-end simulations of HDC\n observations with G-CLEF and MagAO-X, and trade studies of fiber\n and IFU options using measured MagAO-X performance.\n\n * Data reduction and analysis: designing and building the data\n reduction pipeline for G-CLEF and its HDC mode.\n\n * Instrument building: optical and mechanical design of the\n AO-to-spectrograph interface, and laboratory tests of fibers and\n IFU prototypes at the CfA.\n\n * Future technology: laboratory characterization of detectors and\n planning for GMT and HWO instrumentation.\n\n * Science: preparing the science case, target lists, and observing\n strategy for HDC with G-CLEF at Magellan.\n\n Resources include:\n\n * CfA access to Magellan, the MMT, the Fred Lawrence Whipple\n Observatory (FLWO) telescopes, and the Submillimeter Array (SMA).\n\n * CfA laboratories, and engineering and technical staff for\n instrument work.\n\n Supervision and expectations\n ============================\n\n The postdoc will be a member of Dr. García-Mejía’s group at SAO, will\n be supervised by her, and will collaborate closely with the G-CLEF\n team at the CfA, led by Dr. Andrew Szentgyorgyi, and with the MagAO-X\n team at the University of Arizona. They are expected to publish in\n refereed journals, help supervise undergraduate and graduate students,\n and contribute to the CfA community.\n\n The García-Mejía group\n ======================\n\n The group follows a “seed to science” approach: we design, build, and\n operate instruments, then use them to study exoplanets and their host\n stars. Current work spans:\n\n * HDC with G-CLEF and MagAO-X at Magellan. The group’s main focus,\n including the modeling, data reduction, and instrument work\n described above.\n\n * Detector technology. Characterization and deployment of\n quantitative complementary metal-oxide-semiconductor (qCMOS) and\n other low-noise detectors, including the proto-Lightspeed\n high-speed imager at Magellan, with an eye toward the detector\n needs of HDC and of future missions such as HWO.\n\n * The Tierras Observatory. A fully automated, ultra-precise\n photometer at FLWO in Arizona, designed to minimize errors from\n atmospheric water vapor. Tierras monitors nearby low-mass stars to\n search for temperate terrestrial planets and to measure stellar\n rotation and long-term variability. It also measures\n three-dimensional",
    "contact": [],
    "apply_urls": [
-    "https://academicjobsonline.org/ajo/jobs/33657/apply"
+    "https://academicjobsonline.org/ajo/jobs/33661/apply"
    ],
    "letter_urls": [],
-   "created": "2026-12-10",
-   "first_seen": "2026-12-11",
-   "scores": {
-    "General interest": 0.528,
-    "Dark Matter": 0.335,
-    "Phase Transitions": 0.809,
-    "GW": 0.884
-   },
-   "score": 0.884,
-   "best_topic": "GW",
-   "why": {
-    "keywords": {},
-    "similarity": 0.937
-   }
-  },
-  {
-   "id": "ajo:33651",
-   "source": "ajo",
-   "url": "https://academicjobsonline.org/ajo/jobs/33651",
-   "position": "Postdoctoral Positions in Theoretical Particle Physics: KAIST–University of Chicago Research Collaboration",
-   "institutions": [
-    "KAIST"
-   ],
-   "department": "Physics",
-   "location": "Daejeon, KR",
-   "ranks": [
-    "POSTDOC"
-   ],
-   "regions": [
-    "Asia"
-   ],
-   "arxiv_categories": [
-    "astro-ph",
-    "gr-qc",
-    "hep-th",
-    "hep-ph",
-    "hep-ex"
-   ],
-   "disciplines": [
-    "High-Energy Theory",
-    "High Energy Physics",
-    "Cosmology/Particle Astrophysics",
-    "Theoretical Physics"
-   ],
-   "deadline_date": "2026-12-31",
-   "end_date": "2027-06-10",
-   "status": "open",
-   "description": "The High Energy Theory Group at the Korea Advanced Institute of Science\n and Technology (KAIST) invites applications for several postdoctoral\n positions in theoretical particle physics, in close collaboration with\n the Particle Theory Group at the University of Chicago. These\n positions are designed to provide a genuinely joint research\n experience across the two institutions. While the formal appointments\n and employment will be exclusively with KAIST, successful candidates\n will have the opportunity to work closely with faculty members,\n postdoctoral researchers, and graduate students at both KAIST and the\n University of Chicago, including an extended research stay at the\n University of Chicago as an integral part of the appointment. The two\n groups maintain active collaborations across a broad range of research\n directions at the frontiers of particle physics and quantum field\n theory. We welcome applicants with research interests in areas\n including, but not limited to: - Physics beyond the Standard Model\n (BSM) and model building; - Generalized symmetries in quantum field\n theory and their applications to particle physics; - Dark matter,\n axion physics, and early-universe cosmology; - Nonperturbative aspects\n of quantum field theory and topological defects; - Particle\n phenomenology and collider physics; - Scattering amplitudes and\n quantum field theory more broadly. We particularly encourage\n applications from candidates interested in exploring new research\n directions and developing connections between particle phenomenology,\n cosmology, and formal aspects of quantum field theory. Faculty members\n involved in this collaborative research program include: - KAIST:\n Sungwoo Hong (main contact), Heeyeon Kim, Hye-Sung Lee, and Jaewon\n Song. - University of Chicago: Lian-Tao Wang (main contact), Keisuke\n Harigaya, Carlos Wagner, and Clay Córdova. Successful candidates will\n benefit from the complementary expertise and active research\n environments of both groups, with opportunities to develop independent\n research programs as well as pursue collaborative projects across the\n two institutions. Appointment and research stays: The initial\n appointment will be for two years, with the possibility of an\n extension for an additional year, subject to satisfactory research\n performance and funding availability. Successful candidates are\n expected to spend an initial period of approximately one year at\n KAIST, followed by an extended research stay of approximately nine\n months at the University of Chicago, before returning to KAIST. The\n precise timing of the research stay will be flexible, taking into\n account the candidate's research interests, the progress of\n collaborative projects, and relevant institutional arrangements.\n Additional shorter research visits to the University of Chicago may\n also be arranged, depending on research progress and funding\n availability. Although the formal employment relationship will be\n solely with KAIST, the positions are intended to offer the scientific\n opportunities and collaborative environment of a joint postdoctoral\n appointment. The preferred starting dates are March 1 or September 1,\n 2027, although alternative starting dates may be negotiated. KAIST is\n one of Asia's leading research universities in science and technology.\n It is located in Daejeon, a major scientific research hub in South\n Korea, with convenient high-speed rail connections to Seoul and other\n major cities. Further information about the two research groups can be\n found at: KAIST High Energy Theory Group: https://het.kaist.ac.kr\n University of Chicago Particle Theory Group:\n https://theory.uchicago.edu Application procedure: Applicants should\n have completed a Ph.D. in physics or a closely related field by the\n starting date of the appointment. Applications should be submitted\n through AcademicJobsOnline and should include: A cover letter; A\n curriculum vitae, including a list of publications; A research\n statement; Three l",
-   "contact": [],
-   "apply_urls": [
-    "https://academicjobsonline.org/ajo/jobs/33651/apply"
-   ],
-   "letter_urls": [],
-   "created": "2026-12-10",
-   "first_seen": "2026-12-11",
-   "scores": {
-    "General interest": 0.6,
-    "Dark Matter": 0.584,
-    "Phase Transitions": 0.691,
-    "GW": 0.561
-   },
-   "score": 0.691,
-   "best_topic": "Phase Transitions",
-   "why": {
-    "keywords": {},
-    "similarity": 0.921
-   }
+   "created": "2026-12-11",
+   "first_seen": "2026-12-13"
   },
   {
    "id": "ajo:33649",
@@ -16330,50 +16660,6 @@
    }
   },
   {
-   "id": "ajo:33616",
-   "source": "ajo",
-   "url": "https://academicjobsonline.org/ajo/jobs/33616",
-   "position": "Postdoctoral Research Fellow Theory",
-   "institutions": [
-    "TRIUMF"
-   ],
-   "department": "Theory",
-   "location": "Vancouver, CA",
-   "ranks": [
-    "POSTDOC"
-   ],
-   "regions": [
-    "North America"
-   ],
-   "arxiv_categories": [],
-   "disciplines": [
-    "Physics"
-   ],
-   "deadline_date": "2026-12-11",
-   "end_date": "2027-06-06",
-   "status": "open",
-   "description": "TRIUMF is Canada's particle accelerator centre, and one of the world's\n leading laboratories for particle and nuclear physics and\n accelerator-based science. We are an international centre for\n scientific discovery and innovation. The lab is located in Vancouver,\n Canada, on the traditional, ancestral, and unceded territory of the\n Musqueum First Nation. The TRIUMF Theory Department is inviting\n applications for McDonald Institute Theory Fellowships in the field of\n theoretical nuclear physics in particular to work with Dr. Jason Holt.\n More broadly the Department's research interests include nuclear\n theory, ab initio many-body methods, nuclear astrophysics, fundamental\n symmetries, particle phenomenology, particle cosmology, neutrino\n physics, and hadronic physics. Top-ranked applications will be sent to\n the MI Theory Evaluation committee, who will allocate fellowships.\n First-round offers will be made in January, with an anticipated start\n date of September 2027. Applicants must have a PhD in theoretical\n physics, awarded within the past 5 years, or scheduled to be completed\n prior to the position's start date. The successful candidates will\n show evidence of, or a strong potential for, the ability to carry out\n excellent research in an area that is relevant to the TRIUMF research\n program. The position carries a competitive benefits package and a\n salary commensurate with training and experience, ranging from\n $67000-$78000 CAD annually. Equity, diversity, and inclusion are\n integral to excellence and enhance our ability to create knowledge and\n opportunity for all. Together, we are committed to building an\n inclusive culture that encourages, supports, and celebrates the voices\n of our employees, students, partners, and the people and communities\n we serve. TRIUMF is an equal opportunity employer, and we welcome\n applications from all qualified candidates. As part of the application\n process, we invite applicants to complete a short, voluntary\n demographic survey to support the McDonald Institute's Indigenization,\n Equity, Diversity, and Inclusion (I-EDI) efforts. Information\n collected will support future efforts to promote opportunities to\n diverse communities. Individual responses will be kept confidential\n and will have no impact on your candidacy.\n https://queensu.qualtrics.com/jfe/form/SV_6FPUBsNJGXrnyPc Qualified\n individuals with the above expertise are invited to submit an\n application, including CV, a list of publications, a brief description\n of past research and future plans, and two or more letters of\n recommendation through the application portal at Academic Jobs Online\n (AJO). To ensure full consideration, all application materials should\n be submitted exclusively through the AJO system by December 11, 2026.\n Please do not submit duplicate applications to TRIUMF. Candidates\n under consideration will be contacted directly.",
-   "contact": [],
-   "apply_urls": [
-    "https://academicjobsonline.org/ajo/jobs/33616/apply"
-   ],
-   "letter_urls": [],
-   "created": "2026-12-06",
-   "first_seen": "2026-12-11",
-   "scores": {
-    "General interest": 0.662,
-    "Dark Matter": 0.691,
-    "Phase Transitions": 0.658,
-    "GW": 0.627
-   },
-   "score": 0.691,
-   "best_topic": "Dark Matter",
-   "why": {
-    "keywords": {},
-    "similarity": 0.925
-   }
-  },
-  {
    "id": "ajo:33615",
    "source": "ajo",
    "url": "https://academicjobsonline.org/ajo/jobs/33615",
@@ -16538,11 +16824,11 @@
    ],
    "disciplines": [
     "Astronomy",
+    "Computer Science",
+    "Particle Physics",
     "Neuroscience",
     "Electrical Engineering",
-    "Computer Science",
     "Applied Physics",
-    "Particle Physics",
     "Physics"
    ],
    "deadline_date": null,
@@ -18162,8 +18448,8 @@
     "hep-ex"
    ],
    "disciplines": [
-    "High-Energy Theory",
     "High Energy Physics",
+    "High-Energy Theory",
     "Theoretical Physics",
     "Physics"
    ],
@@ -18213,9 +18499,9 @@
    ],
    "disciplines": [
     "theoretical and computational studies of condensed matter physics",
+    "Astrophysics",
     "Astronomy",
-    "Physics",
-    "Astrophysics"
+    "Physics"
    ],
    "deadline_date": "2027-05-31",
    "end_date": "2027-03-04",
@@ -19093,13 +19379,13 @@
    ],
    "disciplines": [
     "Astrophysics & Cosmology",
+    "Astrophysics",
+    "Particle Physics",
     "Theoretical Physics",
     "Nuclear Physics",
+    "Particle and Astroparticle Phenomenology",
     "Quantum Information Science",
-    "Particle Physics",
-    "Physics",
-    "Astrophysics",
-    "Particle and Astroparticle Phenomenology"
+    "Physics"
    ],
    "deadline_date": null,
    "end_date": "2026-12-20",
@@ -19639,8 +19925,8 @@
     "gr-qc"
    ],
    "disciplines": [
-    "Physics",
-    "Astrophysics"
+    "Astrophysics",
+    "Physics"
    ],
    "deadline_date": "2027-01-15",
    "end_date": "2027-04-30",
@@ -19689,17 +19975,17 @@
     "cond-mat"
    ],
    "disciplines": [
-    "Electrical and Computer Engineering",
     "Electrical Engineering and Computer Science",
+    "Electrical and Computer Engineering",
     "Condensed Matter and Statistical Physics",
-    "Mathematical and Information Science",
-    "Theoretical Physics",
     "Computer Science",
+    "Mathematical and Information Science",
     "Quantum Computing",
+    "Theoretical Physics",
+    "Quantum Information Science",
+    "Quantum Science & Engineering",
     "Mathematical Physics",
     "Condensed Matter Physics",
-    "Quantum Science & Engineering",
-    "Quantum Information Science",
     "Physics",
     "Information Theory",
     "Complex Systems"
@@ -20121,9 +20407,9 @@
     "Particle Theory",
     "Quantum Field Theory",
     "String Theory and Mathematical Physics",
+    "Quantum Information Science",
     "Mathematical Physics",
     "Condensed Matter Physics",
-    "Quantum Information Science",
     "Physics"
    ],
    "deadline_date": null,
@@ -20352,15 +20638,15 @@
     "physics"
    ],
    "disciplines": [
+    "Computer Science",
     "Condensed Matter and Statistical Physics",
+    "Astrophysics",
     "Biophysics",
     "Probability",
     "String Theory and Mathematical Physics",
-    "Computer Science",
     "Mathematical Physics",
     "Fluid Mechanics",
-    "Computational and Applied Mathematics",
-    "Astrophysics"
+    "Computational and Applied Mathematics"
    ],
    "deadline_date": "2026-12-24",
    "end_date": "2026-12-24",
@@ -20809,64 +21095,6 @@
    }
   },
   {
-   "id": "ajo:33043",
-   "source": "ajo",
-   "url": "https://academicjobsonline.org/ajo/jobs/33043",
-   "position": "Postdoctoral Research Associate",
-   "institutions": [
-    "University of Illinois at Urbana-Champaign"
-   ],
-   "department": "Physics",
-   "location": "Urbana, US",
-   "ranks": [
-    "POSTDOC"
-   ],
-   "regions": [
-    "North America"
-   ],
-   "arxiv_categories": [
-    "astro-ph",
-    "hep-th",
-    "hep-ph",
-    "hep-ex",
-    "hep-lat",
-    "nucl-th",
-    "quant-ph"
-   ],
-   "disciplines": [
-    "High Energy Physics",
-    "High-Energy Theory",
-    "Lattice Field Theory",
-    "Quantum Information Science",
-    "Physics",
-    "Astrophysics",
-    "Lattice QCD and Heavy Ion Physics"
-   ],
-   "deadline_date": "2026-12-11",
-   "end_date": "2027-04-12",
-   "status": "open",
-   "description": "The High Energy Theory group at the University of Illinois\n Urbana-Champaign (UIUC) invites applications for one or more\n postdoctoral research positions, some of which may be joint between\n UIUC and Fermi National Accelerator Laboratory (Fermilab), starting in\n the Fall of 2027. Appointments will be for two-year terms with\n possible extension to a third year.\n\n We are seeking candidates with research interests in any of the\n following: dark matter phenomenology (especially at the intersection\n of HEP, condensed matter physics, and quantum sensing), lattice field\n theory, lattice QCD, particle cosmology, particle phenomenology,\n quantum field theory, quantum gravity/string theory, and quantum\n information science (QIS and applications to quantum gravity). The\n UIUC High Energy Theory group faculty working in these research areas\n include Patrick Draper, Aida El-Khadra, Tom Faulkner, Jessie Shelton,\n and Tanner Trickle. Successful candidates will benefit from the UIUC\n High Energy Theory group's integration with campus research centers,\n including the Illinois Center for Advanced Study of the Universe\n (ICASU), the Anthony J. Leggett Institute for Condensed Matter Theory\n (AJL-ICMT), and the Illinois Quantum Information Science and\n Technology Center (IQUIST), alongside close external connections to\n Argonne National Laboratory and Fermilab.\n\n Additionally, the ideal candidate for possible joint Fermilab-UIUC\n positions will have interests in HEP, lattice field theory, lattice\n QCD, particle cosmology, or quantum information science that overlap\n with those of Fermilab Theory Division scientists and UIUC High Energy\n Theory group faculty.\n\n Candidates should have a Ph.D. awarded within 10 years of the start\n date of the position, and must apply via Academic Jobs Online (AJO) by\n December 11, 2026 to receive full consideration. Candidates should\n submit a curriculum vitae including a list of publications, a research\n statement, and arrange to have at least three reference letters sent\n through AJO.\n\n For joint Fermilab-UIUC positions, the hired candidate is expected to\n spend time at both Fermilab and UIUC. Specific logistics will be\n agreed upon by the candidate and hiring committee.\n\n If you have any questions or concerns, please contact Tonya Ayers (ayers1@illinois.edu).\n\n --\n\n Postdoctoral research positions at the University of Illinois are\n intended to be eligible for benefits. This includes health, dental,\n vision, life insurance, a retirement plan, paid time off, and tuition\n waivers for employees and dependents.\n\n The University of Illinois must also comply with applicable federal\n export control laws and regulations and, as such, reserves the right\n to employ restricted party screening procedures for applicants.\n\n The University of Illinois System is an equal opportunity employer,\n including but not limited to disability and/or veteran status, and\n complies with all applicable state and federal employment mandates.\n Please visit Required Employment Notices and Posters to view our\n non-discrimination statement and find additional information about\n required background checks, sexual harassment/misconduct disclosures,\n and employment eligibility review through E-Verify.",
-   "contact": [],
-   "apply_urls": [
-    "https://academicjobsonline.org/ajo/jobs/33043/apply"
-   ],
-   "letter_urls": [],
-   "created": "2026-10-12",
-   "first_seen": "2026-12-11",
-   "scores": {
-    "General interest": 0.787,
-    "Dark Matter": 0.64,
-    "Phase Transitions": 0.582,
-    "GW": 0.936
-   },
-   "score": 0.936,
-   "best_topic": "GW",
-   "why": {
-    "keywords": {},
-    "similarity": 0.941
-   }
-  },
-  {
    "id": "ajo:33039",
    "source": "ajo",
    "url": "https://academicjobsonline.org/ajo/jobs/33039",
@@ -21134,52 +21362,6 @@
    "why": {
     "keywords": {},
     "similarity": 0.945
-   }
-  },
-  {
-   "id": "ajo:32990",
-   "source": "ajo",
-   "url": "https://academicjobsonline.org/ajo/jobs/32990",
-   "position": "MIT Kavli Postdoctoral Fellowships",
-   "institutions": [
-    "Massachusetts Institute of Technology"
-   ],
-   "department": "MIT Kavli Institute",
-   "location": "Cambridge, US",
-   "ranks": [
-    "POSTDOC"
-   ],
-   "regions": [
-    "North America"
-   ],
-   "arxiv_categories": [
-    "astro-ph"
-   ],
-   "disciplines": [
-    "Astrophysics"
-   ],
-   "deadline_date": "2026-12-11",
-   "end_date": "2027-04-05",
-   "status": "open",
-   "description": "The MIT Kavli Institute (MKI) for Astrophysics and Space Research invites applications for two fellowships, the MIT Kavli Postdoctoral Fellowship in Astrophysics and the Juan Carlos Torres Fellowship in Astrophysics. The appointment will be made to two outstanding researchers displaying significant promise in any area of astrophysics, including theory, observation, or instrumentation, and embodying core values of inclusion and belonging.\n\nMKI is an institutional partner in the 6.5 m Magellan Telescopes at Las Campanas Observatory in Chile and offers opportunities to contribute to active experiments and facilities including the Transiting Exoplanet Survey Satellite (TESS), the Laser Interferometer Gravitational-Wave Observatory (LIGO), the Hydrogen Epoch of Reionization Array (HERA), the Canadian Hydrogen Intensity Mapping Experiment (CHIME), the WINTER IR survey telescope, the Chandra X-Ray Center.\n\nFellows may also participate in the development of new facilities and instruments, including REDSoX and GoSoX X-ray polarimetry missions, the Giant Magellan Telescope, Lightspeed, and next-generation gravitational-wave observatory Cosmic Explorer. MKI provides distinctive facilities and staff expertise to support space- and ground-based instrumentation research. Computational research is supported by a dedicated CPU/GPU cluster at the Massachusetts Green High Performance Computing Center.\n\nThe appointment will be for a maximum of three years, with annual renewal contingent on performance. Candidates must have a Ph.D. in astronomy, astrophysics, physics, or equivalent, by the date of their appointment. This position will have a research budget of approximately $15,000.\n\nThe application deadline is December 11, 2026, all materials and letters should be received by this date for full consideration. Applicants should submit a cover letter, a CV, a list of publications (preferably compiled via the NASA Astrophysics Data System (ADS) Libraries), and a statement explaining their past and current research (maximum 1 page) as well as a research proposal (maximum 2 pages) to AJO and should arrange for three letters of recommendation to be uploaded. Only web submissions will be accepted.\n\nNon-U.S. nationals who are offered a postdoctoral fellowship must be eligible for appropriate non-immigrant status, such as J-1, F-1 OPT / STEM, or hold other employment authorization (EAD), for the duration of the fellowship appointment.",
-   "contact": [],
-   "apply_urls": [
-    "https://academicjobsonline.org/ajo/jobs/32990/apply"
-   ],
-   "letter_urls": [],
-   "created": "2026-10-07",
-   "first_seen": "2026-12-11",
-   "scores": {
-    "General interest": 0.547,
-    "Dark Matter": 0.745,
-    "Phase Transitions": 0.584,
-    "GW": 0.791
-   },
-   "score": 0.791,
-   "best_topic": "GW",
-   "why": {
-    "keywords": {},
-    "similarity": 0.931
    }
   },
   {
@@ -21522,9 +21704,9 @@
    "arxiv_categories": [],
    "disciplines": [
     "Biology",
+    "Computer Science",
     "Immunology",
     "Mathematics",
-    "Computer Science",
     "Physics",
     "Computational Biology"
    ],
@@ -21571,9 +21753,9 @@
    "arxiv_categories": [],
    "disciplines": [
     "Biology",
+    "Computer Science",
     "Immunology",
     "Mathematics",
-    "Computer Science",
     "Physics",
     "Computational Biology"
    ],
@@ -21741,48 +21923,6 @@
    "why": {
     "keywords": {},
     "similarity": 0.934
-   }
-  },
-  {
-   "id": "ajo:32850",
-   "source": "ajo",
-   "url": "https://academicjobsonline.org/ajo/jobs/32850",
-   "position": "Assistant Professor- Physics",
-   "institutions": [
-    "University of Minnesota"
-   ],
-   "department": "School of Physics and Astronomy Searches",
-   "location": "Minneapolis, US",
-   "ranks": [
-    "JUNIOR"
-   ],
-   "regions": [
-    "North America"
-   ],
-   "arxiv_categories": [],
-   "disciplines": [
-    "Physics"
-   ],
-   "deadline_date": "2026-12-11",
-   "end_date": "2027-02-13",
-   "status": "open",
-   "description": "The School of Physics and Astronomy at the University of Minnesota Twin Cities seeks candidates conducting innovative research in quantum information science, broadly defined. Areas of interest include, but are not limited to, quantum computation and simulation, quantum algorithms, quantum error correction, quantum sensing and metrology, quantum communication, and the theory of quantum devices. Candidates whose research includes AI or ML components are particularly encouraged to apply.\n\nThe successful candidate will be expected to establish an internationally recognized and externally funded research program; teach effectively at the undergraduate and graduate levels; mentor students and postdoctoral researchers; and contribute to the intellectual and service missions of the department and university. Opportunities are available for collaboration with researchers both within physics and in departments, such as chemistry and computer science.",
-   "contact": [],
-   "apply_urls": [],
-   "letter_urls": [],
-   "created": "2026-09-27",
-   "first_seen": "2026-12-11",
-   "scores": {
-    "General interest": 0.255,
-    "Dark Matter": 0.215,
-    "Phase Transitions": 0.598,
-    "GW": 0.294
-   },
-   "score": 0.598,
-   "best_topic": "Phase Transitions",
-   "why": {
-    "keywords": {},
-    "similarity": 0.918
    }
   },
   {
@@ -21985,8 +22125,8 @@
     "gr-qc"
    ],
    "disciplines": [
-    "Physics",
-    "Astrophysics"
+    "Astrophysics",
+    "Physics"
    ],
    "deadline_date": null,
    "end_date": "2027-03-06",
@@ -22150,52 +22290,6 @@
    }
   },
   {
-   "id": "ajo:32740",
-   "source": "ajo",
-   "url": "https://academicjobsonline.org/ajo/jobs/32740",
-   "position": "Via Postdoctoral Fellowship",
-   "institutions": [
-    "Stanford University"
-   ],
-   "department": "Via Project",
-   "location": "Palo Alto, US",
-   "ranks": [
-    "POSTDOC"
-   ],
-   "regions": [
-    "North America"
-   ],
-   "arxiv_categories": [
-    "astro-ph"
-   ],
-   "disciplines": [
-    "Astrophysics"
-   ],
-   "deadline_date": "2026-12-11",
-   "end_date": "2027-03-17",
-   "status": "open",
-   "description": "We invite applications for recent or soon-to-be Ph.D. graduates for\n postdoctoral fellowships to work on the Via Project. We expect to have\n 1-2 positions available. The position(s) will offer the opportunity to\n conduct an innovative and independent research program in any area of\n astrophysics enabled by Via Survey, expected to start operations in\n 2027-28. The Via Survey is a forthcoming spectroscopic survey designed\n to achieve 100 m/s radial velocity stability for millions of faint\n stars across the full sky while reaching LSST’s single visit depth for\n transient spectroscopy, opening a new observational regime at the\n intersection of dark matter physics, galaxy formation, and time-domain\n astrophysics.\n\n Applicants will have the opportunity to take up the position at one or\n more Via partner institutions: Carnegie Observatories (Pasadena, CA),\n Harvard-Smithsonian Center for Astrophysics (Cambridge, MA), Stanford\n University (Palo Alto, CA), or Yale University (New Haven, CT). The\n location(s) of the fellowship will be negotiated with the individual\n applicant.\n\n Via Fellows will be members of the Via Collaboration with access to\n Via data, and will have the opportunity to work on any of the core\n science pillars: stellar streams, dwarf galaxies, cold gas, or\n transient astronomy, or on any other ancillary science topic enabled\n by Via data, and will have the opportunity to contribute to Via\n commissioning, observations, and data analysis. The Via Project and\n Via Survey are described in the Via Science Book.\n\n The Via Fellowship will have a term of up to four years, preferably\n split equally between two Via Partner Institutions. Fellows will be\n encouraged to collaborate broadly with Via core team members at\n multiple institutions.\n\n The position offers excellent salary and benefits, and will provide\n support for observing, travel, computing and publications. The\n observing and computational facilities at each host institution will\n be accessible for the entire duration of the position.\n\n Further information on the host institutions is available at\n\n * \n\n carnegiescience.edu/obs\n\n * \n\n cfa.harvard.edu\n\n * \n\n kipac.stanford.edu\n\n * \n\n astro.yale.edu\n\n Candidates should have a recent Ph.D. in astronomy or physics\n (generally granted between 2024-2027) or expect to receive the degree\n prior to starting their appointment.\n\n Candidates should provide a curriculum vitae including a publication\n list, a 3-page statement of research interests and plans, including\n plans for engaging with the Via Project, and arrange to have at least\n three letters of recommendation submitted to the same site. The\n application form requests information about which host institutions\n the applicant will consider. We encourage applicants to provide any\n further information about their preferred host institutions in the\n cover letter. In general, we encourage applicants to follow the\n structure of the AAS advice on the contents of CVs and research\n statements: https://jobregister.aas.org/postdoc-application-guidelines.\n\n The deadline for applications and letters of recommendation is Friday,\n December 11, 2026 (by midnight Eastern Time). Late applications may be\n considered at the discretion of the search committee.",
-   "contact": [],
-   "apply_urls": [
-    "https://academicjobsonline.org/ajo/jobs/32740/apply"
-   ],
-   "letter_urls": [],
-   "created": "2026-09-17",
-   "first_seen": "2026-12-11",
-   "scores": {
-    "General interest": 0.406,
-    "Dark Matter": 0.669,
-    "Phase Transitions": 0.203,
-    "GW": 0.576
-   },
-   "score": 0.669,
-   "best_topic": "Dark Matter",
-   "why": {
-    "keywords": {},
-    "similarity": 0.924
-   }
-  },
-  {
    "id": "ajo:32729",
    "source": "ajo",
    "url": "https://academicjobsonline.org/ajo/jobs/32729",
@@ -22348,8 +22442,8 @@
     "astro-ph"
    ],
    "disciplines": [
-    "Artificial Intelligence",
     "Astronomy",
+    "Artificial Intelligence",
     "Artificial Intelligence, Machine Learning and Autonomy",
     "Computer Science and Electrical and Computer Engineering"
    ],
@@ -22444,10 +22538,10 @@
    ],
    "disciplines": [
     "Artificial Intelligence",
+    "Astrophysics",
     "Computer Science",
     "Data Science",
-    "Physics",
-    "Astrophysics"
+    "Physics"
    ],
    "deadline_date": "2026-12-15",
    "end_date": "2027-02-28",
@@ -23218,14 +23312,14 @@
     "cond-mat"
    ],
    "disciplines": [
+    "Particle Physics",
+    "Quantum Computing",
     "Theoretical Physics",
     "Quantum Field Theory",
-    "Quantum Computing",
     "Quantum Condensed Matter Theory",
     "quantum statistical physics",
-    "Astroparticle Physics",
-    "Particle Physics",
     "Physics",
+    "Astroparticle Physics",
     "quantum gravity/quantum cosmology"
    ],
    "deadline_date": null,
@@ -23913,9 +24007,9 @@
     "Interdisciplinary",
     "Other",
     "Engineering",
+    "Computer Science",
     "Mathematical and Information Science",
     "Chemistry",
-    "Computer Science",
     "Medical Science",
     "Physics"
    ],
@@ -24657,7 +24751,22 @@
   "ajo:31692": "2026-12-11",
   "ajo:31056": "2026-12-11",
   "ajo:29470": "2026-12-11",
-  "ajo:29381": "2026-12-11"
+  "ajo:29381": "2026-12-11",
+  "3241363": "2026-12-13",
+  "3241362": "2026-12-13",
+  "3241361": "2026-12-13",
+  "3241355": "2026-12-13",
+  "3241354": "2026-12-13",
+  "3241206": "2026-12-13",
+  "3241202": "2026-12-13",
+  "3241199": "2026-12-13",
+  "3241195": "2026-12-13",
+  "3241191": "2026-12-13",
+  "3240801": "2026-12-13",
+  "3240800": "2026-12-13",
+  "3240799": "2026-12-13",
+  "ajo:33667": "2026-12-13",
+  "ajo:33661": "2026-12-13"
  },
  "settings": {
   "categories": [
@@ -24682,10 +24791,10 @@
   "Phase Transitions",
   "GW"
  ],
- "open_total": 814,
+ "open_total": 823,
  "open_by_source": {
-  "inspire": 378,
+  "inspire": 390,
   "ajo": 520
  },
- "generated": "2026-12-11T17:18:54+00:00"
+ "generated": "2026-12-13T23:51:10+00:00"
 }
