@@ -13,7 +13,24 @@
 <script defer src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
 <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body class="locked">
+<!-- Lock screen: the app stays hidden until a token with write access to the repository is verified (app.js unlock). -->
+<section id="gate" class="gate" aria-labelledby="gate-h">
+  <form id="gate-form" class="gate-form" novalidate>
+    <h1 id="gate-h" class="brand"><span class="gauge" style="--v:.3" aria-hidden="true"></span>arXiv Radar</h1>
+    <p id="gate-status" class="muted small" aria-live="polite">Checking access…</p>
+    <div id="gate-fields" class="gate-fields" hidden>
+      <p class="muted small">This dashboard opens for whoever can write to <b id="gate-repo"></b>. Paste a
+        <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">fine-grained token</a>
+        for it with <i>Contents: read and write</i>, the same token Sync uses. It is stored only in this browser.</p>
+      <label id="gate-repo-row" hidden>Repository <input id="gate-repo-input" placeholder="owner/repo" autocomplete="off"></label>
+      <label>Token <input id="gate-token" type="password" placeholder="github_pat_…" autocomplete="off"></label>
+      <div id="gate-msg" class="err" aria-live="polite"></div>
+      <button class="btn primary" id="gate-btn">Unlock</button>
+    </div>
+  </form>
+</section>
+
 <header class="topbar">
   <div class="brand"><span class="gauge" style="--v:.3" aria-hidden="true"></span>arXiv Radar</div>
   <nav class="tabs" aria-label="Views">
@@ -58,10 +75,11 @@
     <h3>Sync</h3>
     <p class="muted small">Edits (deletes, "I care" marks, checked days, folders, authors, my papers) are saved in this browser and committed to the repo when you press <b>Sync</b>.
       Use a <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">fine-grained token</a> limited to this repository with <i>Contents: read and write</i>.
-      It is stored only in this browser.</p>
+      It also unlocks this page, and is stored only in this browser.</p>
     <label>Repository <input id="set-repo" placeholder="owner/repo" autocomplete="off"></label>
     <label>Branch <input id="set-branch" placeholder="main" autocomplete="off"></label>
     <label>Token <input id="set-token" type="password" placeholder="github_pat_…" autocomplete="off"></label>
+    <div><button type="button" class="btn small" id="set-lock" title="Remove the token from this browser and lock the page">Forget token and lock</button></div>
     </section>
     <section class="set-sec">
     <h3>Feed</h3>

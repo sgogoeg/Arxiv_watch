@@ -109,6 +109,9 @@ Check memory and step time before raising any of these.
   is still the base the dashboard editor compares against.
 
 ### Dashboard (`site/app.js`)
+- **Lock screen** (`unlock` / `checkAccess`): `init` loads `config.json`, then shows only `#gate` (`body.locked`)
+  until `GET /repos/<config repo>` with the stored or entered token returns `permissions.push`. It runs on every load;
+  a new token in Settings reloads the page to re-check. It hides the UI only: `data/*.json` stays public on Pages.
 - Edits are recorded as **ops** in localStorage. The same `applyOp` function renders the view (base data + pending
   ops) and builds the Sync commit: it re-reads the remote files, re-applies the ops, and makes one commit via the
   Git Data API, retrying when the ref moved.
@@ -163,6 +166,8 @@ The bot's own data commits use `GITHUB_TOKEN`, so they don't retrigger the workf
 - `embedding.backend: hashing` skips model downloads; with it, `classify` deliberately falls back to similarity.
 - For dashboard changes:
   1. `build-site` into a scratch dir and serve it.
-  2. Drive it with Playwright, desktop and a phone viewport.
+  2. Drive it with Playwright, desktop and a phone viewport. Get past the lock screen by routing
+     `https://api.github.com/repos/<repo>` to `{"permissions": {"push": true}}` and aborting other API calls
+     (`build-site` takes the repo from `GITHUB_REPOSITORY`).
   3. Check for horizontal overflow and console errors.
   4. If cdnjs is unreachable, serve KaTeX from a local copy.
