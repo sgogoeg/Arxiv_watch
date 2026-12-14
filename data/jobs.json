@@ -106,7 +106,9 @@
     "Sungwoo Hong"
    ],
    "apply_urls": [],
-   "letter_urls": [],
+   "letter_urls": [
+    "https://academicjobsonline.org/ajo/jobs/33651"
+   ],
    "created": "2026-12-13",
    "also": [
     {
@@ -159,7 +161,7 @@
    "url": "https://inspirehep.net/jobs/3241354",
    "position": "PhD positions in LHCb",
    "institutions": [
-    "Eotvos Lorand U., Budapest, Inst. Theor. Phys."
+    "Eotvos U., Dept. Atomic Phys."
    ],
    "ranks": [
     "PHD"
@@ -173,7 +175,7 @@
    ],
    "deadline_date": "2026-12-25",
    "status": "open",
-   "description": "The LHCb/CODEX-b group at ELTE is inviting applications for PhD in experimental particle physics, via the Stipendium Hungaricum fellowship:\nhttps://stipendiumhungaricum.hu/apply/\n\nWe are particularly looking for candidates with expertise/experience in LLM-based HEP analyses and quantum machine learning algorithms for fast calorimeter reconstruction and simulation.\n\nThe Stipendium fellowship is competitive and covers tuition, health insurance, and a salary. Additional salary will be paid from the PI's grant to allow comfortable living in Budapest. Funds are available to access frontier models, and GPUs, as well travel to CERN and conferences.\n\nApplications received before 25th December will be given the highest consideration.",
+   "description": "The LHCb/CODEX-b group at ELTE is inviting applications for PhD in experimental particle physics, via the Stipendium Hungaricum fellowship:\nhttps://stipendiumhungaricum.hu/apply/\n\nWe are particularly looking for candidates with expertise/experience in LLM-based HEP analyses and quantum machine learning algorithms for fast calorimeter reconstruction and simulation.\n\nThe Stipendium fellowship is competitive and covers tuition, health insurance, and a salary. Additional salary will be paid from the PI's grant to allow comfortable living in Budapest. Funds are available to access frontier models, GPUs, as well travel to CERN and conferences.\n\nApplications received before 25th December will be given the highest consideration.",
    "contact": [
     "Dey, Biplab"
    ],
@@ -5166,47 +5168,6 @@
    }
   },
   {
-   "id": "3231477",
-   "source": "inspire",
-   "url": "https://inspirehep.net/jobs/3231477",
-   "position": "ERC-funded Postdoctoral Position in Perturbative QCD and Collider Phenomenology",
-   "institutions": [
-    "Tech. U., Dortmund (main)"
-   ],
-   "ranks": [
-    "POSTDOC"
-   ],
-   "regions": [
-    "Europe"
-   ],
-   "arxiv_categories": [
-    "hep-ph"
-   ],
-   "deadline_date": "2026-12-13",
-   "status": "open",
-   "description": "The High-Energy Theory group at the Department of Physics at TU Dortmund University expects to open a position for a Postdoctoral Researcher in Perturbative QCD and Collider Phenomenology, funded through the “PROMETHEUS” ERC Starting Grant. The project focuses on a broad range of topics in precision QCD, including parton-shower development, resummation, higher-order QCD corrections, multi-loop calculations, and collider phenomenology in the context of the PYTHIA Monte-Carlo event generator. The appointment is initially for two years with a tentative starting date in autumn 2027. The position will be based at TU Dortmund University.\n\nApplicants are expected to hold a PhD, or expect to complete it before the start date, in Particle Physics and have prior experience in at least one of the research areas listed above. TU Dortmund University is committed to promoting diversity and equal opportunities. In accordance with applicable legal provisions, preference will be given to female applicants. Applications from suitably qualified candidates with severe disabilities are expressly encouraged.\n\nThe Department of Physics at TU Dortmund University offers a rapidly growing research environment with high international visibility and close interaction between theoretical and experimental groups. Strong collaborations exist with groups at the University of Bonn, the University of Siegen, and Forschungszentrum Jülich through the “Color meets Flavor” Cluster of Excellence. Beyond this, the group maintains a large network of national and international collaborators, including researchers at CERN, Fermilab, Lund University, the University of Jyväskylä, Monash University, the University of Cincinnati, and RWTH Aachen University.\n\nSkills\n• experience with higher-order calculations, higher-logarithmic resummation, or parton-shower development\n• strong programming skills (C++, Python, …) or experience with multi-loop calculations\n• ability to work in international collaborations\n• excellent writing skills, demonstrated through previous publications in peer-reviewed journals (desirable)\n• excellent interpersonal and verbal communication skills, demonstrated through previous participation in conferences and workshops (desirable)\n• experience in the responsible and sustainable use of LLMs for research and agentic code-development workflows, see the PYTHIA LLM policy (desirable)\nResponsibilities\n• analytic higher-order calculations in QCD\n• development of novel analytical and numerical resummation techniques in perturbative QCD\n• development of the APOLLO parton shower in PYTHIA\n• publication and presentation of research results\n• contribution to the supervision of PhD students\nSalary\nEmployment will be based on a fixed-term contract according to the collective agreement for the public sector in Germany. Remuneration will be in accordance with pay scale E13 TV-L (full time, 100%), subject to personal and collective\nbargaining requirements. Further information can be found at https://oeffentlicher-dienst.info.\n\nApplication\nInterested candidates are invited to send their application, including a cover letter, CV, publication list, and research statement, to Christian Preuss (preuss@cern.ch). Candidates are kindly requested to arrange for two to three recommendation letters to be sent to the same address. Short-listed candidates will be invited to an online interview.\n\nApplications are accepted until the position is filled, but preference will be given to applications received before Dec 13, 2026.",
-   "contact": [
-    "Christian Preuss"
-   ],
-   "apply_urls": [],
-   "letter_urls": [],
-   "created": "2026-11-20",
-   "also": [],
-   "first_seen": "2026-12-07",
-   "scores": {
-    "General interest": 0.369,
-    "Dark Matter": 0.536,
-    "Phase Transitions": 0.623,
-    "GW": 0.116
-   },
-   "score": 0.623,
-   "best_topic": "Phase Transitions",
-   "why": {
-    "keywords": {},
-    "similarity": 0.918
-   }
-  },
-  {
    "id": "3231475",
    "source": "inspire",
    "url": "https://inspirehep.net/jobs/3231475",
@@ -5397,50 +5358,6 @@
    "why": {
     "keywords": {},
     "similarity": 0.927
-   }
-  },
-  {
-   "id": "3231008",
-   "source": "inspire",
-   "url": "https://inspirehep.net/jobs/3231008",
-   "position": "Expressions of interest for a Postdoc in Theoretical Physics",
-   "institutions": [
-    "U. Bologna (main)"
-   ],
-   "ranks": [
-    "POSTDOC"
-   ],
-   "regions": [
-    "Europe"
-   ],
-   "arxiv_categories": [
-    "gr-qc",
-    "hep-th",
-    "astro-ph",
-    "hep-ph"
-   ],
-   "deadline_date": "2026-12-13",
-   "status": "open",
-   "description": "The joint Theory Group of the Department of Physics and Astronomy (DIFA) of the University of Bologna (https://site.unibo.it/theory-fundamental-interactions/en) and the Bologna INFN Section (https://www.bo.infn.it/gruppo4/en/home/) invites expressions of interest for a 2-year postdoctoral position in Theoretical Physics starting in Fall 2027. The position is open only to candidates who obtained their Master degree after March 2021.\n\nPossible research lines include: integrability and (supersymmetric) gauge/gravity theories, classical and quantum gravity, black hole physics and theoretical cosmology, worldline methods in quantum field theory and gravity.\n\nThe applications have to be sent by e-mail to postdoc.theory@lists.bo.infn.it and have to include:\n\n1) A cover letter including a few keywords describing the applicant's research interests, the members of our group with whom the applicant would like to collaborate, the names and email addresses of three referees who should send their recommendation letters to the same email address by the same deadline\n2) CV (which must include the personal ORCID iD and the exact date of the Master degree)\n3) List of publications\n4) Research statement\n5) Declaration (can be included in the cover letter) of having read and agreeing with the INFN policies about the treatment of personal data. See https://dpo.infn.it/wp-content/uploads/2020/07/Informativa_generale_181204_EN.pdf\n\nAll this information has to be put in a single pdf file attached to the e-mail.",
-   "contact": [
-    "Cicoli, Michele"
-   ],
-   "apply_urls": [],
-   "letter_urls": [],
-   "created": "2026-11-19",
-   "also": [],
-   "first_seen": "2026-12-07",
-   "scores": {
-    "General interest": 0.863,
-    "Dark Matter": 0.743,
-    "Phase Transitions": 0.851,
-    "GW": 0.727
-   },
-   "score": 0.863,
-   "best_topic": "General interest",
-   "why": {
-    "keywords": {},
-    "similarity": 0.947
    }
   },
   {
@@ -8145,54 +8062,6 @@
    }
   },
   {
-   "id": "3227082",
-   "source": "inspire",
-   "url": "https://inspirehep.net/jobs/3227082",
-   "position": "Postdoc Application in the MPP Theory Department",
-   "institutions": [
-    "Garching, Max Planck Inst."
-   ],
-   "ranks": [
-    "POSTDOC"
-   ],
-   "regions": [
-    "Europe"
-   ],
-   "arxiv_categories": [
-    "astro-ph",
-    "hep-ph",
-    "hep-th",
-    "math-ph",
-    "math",
-    "gr-qc"
-   ],
-   "deadline_date": "2026-12-13",
-   "status": "open",
-   "description": "The Theory Group at the Max Planck Institute for Physics in Garching plans to make appointments at the postdoctoral level starting in Fall 2027.\nThe Theory Group is led by directors Georgi Dvali, Johannes Henn, Dieter Lüst, and Giulia Zanderighi, with staff members and group leaders Arnd Behring, Lasha Berezhiani, Ralph Blumenhagen, Rhorry Gauld, Ulrich Haisch, Dmitri Pavlov, Georg Raffelt, Martin Schmaltz, Frank Steffen, Stephan Stieberger, Cristian Vergu, and Qinglin Yang.\nThe interests of the group include a wide range of topics in theoretical and phenomenological particle physics relevant for the LHC and future colliders, physics beyond the Standard Model, effective field theories, scattering amplitudes, string theory, astroparticle physics and cosmology, gravitational theories, and mathematical and non-perturbative aspects of field theory.\nFor more information see https://www.mpp.mpg.de/en/research/.",
-   "contact": [
-    "A. Sturm"
-   ],
-   "apply_urls": [
-    "https://apply.mpp.mpg.de/TH-2027/"
-   ],
-   "letter_urls": [],
-   "created": "2026-11-11",
-   "also": [],
-   "first_seen": "2026-12-07",
-   "scores": {
-    "General interest": 0.658,
-    "Dark Matter": 0.723,
-    "Phase Transitions": 0.762,
-    "GW": 0.642
-   },
-   "score": 0.762,
-   "best_topic": "Phase Transitions",
-   "why": {
-    "keywords": {},
-    "similarity": 0.924
-   }
-  },
-  {
    "id": "3227079",
    "source": "inspire",
    "url": "https://inspirehep.net/jobs/3227079",
@@ -9765,7 +9634,7 @@
    ],
    "deadline_date": "2026-12-31",
    "status": "open",
-   "description": "The Theoretical Physics Group in the Department of Mathematical Sciences at the University of Liverpool expects to open a position for a Postdoctoral Research Associate in Quantum Field Theory for Particle Physics and Precision Phenomenology starting in October 2027. The position is funded by an ERC Starting Grant and is for two years initially, with the possibility of an extension to a third year depending on performance.\nThe focus of the project will be development of the Monte Carlo code McMule for low-energy precision QED in the group of Yannick Ulrich.\nPreference will be given to candidates with a strong research record and experience in Monte Carlo development, SCET and/or QED. You should have a PhD by the starting date of the appointment and a track record of publications in internationally recognised journals. You will be expected to work effectively as a member of the research group in Theoretical Physics, to demonstrate excellent verbal and written communication skills and to be able to write clearly and succinctly for publication. You will be appointed in the Department of Mathematical Sciences, which is part of the School of Physical Sciences. You will not be expected to contribute to departmental teaching.\n\nThe Theoretical Physics group is based in the Department of Mathematical Sciences, part of the School of Physical Sciences. The group includes world-leading expertise in String Theory, String Phenomenology, Cosmology, Astroparticle Physics, Quantum Field Theory, Particle Physics Phenomenology, Lattice Field Theory, and Lattice Phenomenology.\nThe School of Physical Sciences is working to create an inclusive environment which values a diverse workforce. We particularly welcome applications from groups that are currently under-represented within the School. As an institution, we are committed to gender equality and dedicated to enhancing the representation, advancement, and achievement of minority ethnic staff members.\n\nResponsibilities\n• Development of Monte Carlo codes in precision QED\n• Development of resummation techniques in QED\n• Help develop the group’s cutting edge research portfolio;\n• Contributions to the supervision of PhD students;\n• Publication of research results in high impact journals;\n• Presentation of research results at international workshops and conferences;\nExperience\n• Experience in precision Standard Model calculations (e.g. QED, QCD, EW)\n• Has published scientific papers and presented work at international conferences\n• Experience in either Monte Carlo development or resummation techniques (desirable)\n• Track record of successful teamwork and research collaborations (desirable)\n• Experience in software development (desirable)\nSkills\n• Working knowledge of Python, Mathematica and/or Fortran\n• Able to carry out excellent research in quantum field theory related to particle physics\n• Good communication skills\n• Able to assist in advising research students (desirable)\n• Expertise in Monte Carlo codes and their application (desirable)\n• Experience with resummation (analytical or numerical) (desirable)\n• Excellent written and verbal communication skills to communicate progress on the project with Liverpool staff and external collaborators (desirable)\nPersonal attributes \n• Ability to work as part of a team\n• Ability to work independently on complex problems\n• Ability and willingness to contribute to the academic life of the group and department\n• Commitment to outreach and public engagement (desirable)\n• Due to the nature of the role, a willingness to travel (desirable)\n\nInformal enquiries can be directed to Dr Yannick Ulrich (yannick.ulrich@liverpool.ac.uk). Expressions of interests, consisting of a research statement, a CV incl. publication list, and three references can be submitted on Academic Jobs Online or via email to fellowships_mathematical_sciences@liverpool.ac.uk, specifying that you are interested in the ERC-funded position.",
+   "description": "The Theoretical Physics Group in the Department of Mathematical Sciences at the University of Liverpool expects to open a position for a Postdoctoral Research Associate in Quantum Field Theory for Particle Physics and Precision Phenomenology starting in October 2027. The position is funded by an ERC Starting Grant and is for two years initially, with the possibility of an extension to a third year depending on performance.\nThe focus of the project will be development of the Monte Carlo code McMule for low-energy precision QED in the group of Yannick Ulrich.\nPreference will be given to candidates with a strong research record and experience in Monte Carlo development, SCET and/or QED. You should have a PhD by the starting date of the appointment and a track record of publications in internationally recognised journals. You will be expected to work effectively as a member of the research group in Theoretical Physics, to demonstrate excellent verbal and written communication skills and to be able to write clearly and succinctly for publication. You will be appointed in the Department of Mathematical Sciences, which is part of the School of Physical Sciences. You will not be expected to contribute to departmental teaching.\n\nThe Theoretical Physics group is based in the Department of Mathematical Sciences, part of the School of Physical Sciences. The group includes world-leading expertise in String Theory, String Phenomenology, Cosmology, Astroparticle Physics, Quantum Field Theory, Particle Physics Phenomenology, Lattice Field Theory, and Lattice Phenomenology.\nThe School of Physical Sciences is working to create an inclusive environment which values a diverse workforce. We particularly welcome applications from groups that are currently under-represented within the School. As an institution, we are committed to gender equality and dedicated to enhancing the representation, advancement, and achievement of minority ethnic staff members.\n\nResponsibilities\n• Development of Monte Carlo codes in precision QED\n• Development of resummation techniques in QED\n• Help develop the group’s cutting edge research portfolio;\n• Contributions to the supervision of PhD students;\n• Publication of research results in high impact journals;\n• Presentation of research results at international workshops and conferences;\nExperience\n• Experience in precision Standard Model calculations (e.g. QED, QCD, EW)\n• Has published scientific papers and presented work at international conferences\n• Experience in either Monte Carlo development or resummation techniques (desirable)\n• Track record of successful teamwork and research collaborations (desirable)\n• Experience in software development (desirable)\nSkills\n• Working knowledge of Python, Mathematica and/or Fortran\n• Able to carry out excellent research in quantum field theory related to particle physics\n• Good communication skills\n• Able to assist in advising research students (desirable)\n• Expertise in Monte Carlo codes and their application (desirable)\n• Experience with resummation (analytical or numerical) (desirable)\n• Excellent written and verbal communication skills to communicate progress on the project with Liverpool staff and external collaborators (desirable)\nPersonal attributes \n• Ability to work as part of a team\n• Ability to work independently on complex problems\n• Ability and willingness to contribute to the academic life of the group and department\n• Commitment to outreach and public engagement (desirable)\n• Due to the nature of the role, a willingness to travel (desirable)\n\nInformal enquiries can be directed to Dr Yannick Ulrich (yannick.ulrich@liverpool.ac.uk). Applications, consisting of a research statement, a CV incl. publication list, and three references can be submitted on the University Portal.",
    "contact": [
     "Ulrich, Yannick"
    ],
@@ -9814,7 +9683,7 @@
    ],
    "deadline_date": "2026-12-31",
    "status": "open",
-   "description": "The Theoretical Physics Group in the Department of Mathematical Sciences at the University of Liverpool expects to open a position for a Postdoctoral Research Associate in Quantum Field Theory for Particle Physics and Precision Phenomenology starting in October 2027. The position is funded by an STFC Consolidated Grant and is for two years initially, with the possibility to combine with funding from the Horizon Europe Project HADRON-2030 to extend for a third year.\nThe focus of the project will be on perturbative precision calculations in the Standard Model and extensions beyond, including applications to collider physics, effective field theories and lattice matching. You will be expected to work with one or more colleagues including M. Gorbahn, J. Gracey, J. Smirnov, T. Teubner and Y. Ulrich.\nPreference will be given to candidates with a strong research record and experience in the above areas. You should have a PhD by the starting date of the appointment and a track record of publications in internationally recognised journals. You will be expected to work effectively as a member of the Theoretical Physics Group, to demonstrate excellent verbal and written communication skills and to be able to write clearly and succinctly for publication. You will be appointed in the Department of Mathematical Sciences, which is part of the School of Physical Sciences. You will not be expected to contribute to departmental teaching.\n\nThe Theoretical Physics group is based in the Department of Mathematical Sciences, part of the School of Physical Sciences. The group includes world-leading expertise in String Theory, String Phenomenology, Cosmology, Astroparticle Physics, Quantum Field Theory, Particle Physics Phenomenology, Lattice Field Theory, and Lattice Phenomenology.\n\nThe School of Physical Sciences is working to create an inclusive environment which values a diverse workforce. We particularly welcome applications from groups that are currently under-represented within the School. As an institution, we are committed to gender equality and dedicated to enhancing the representation, advancement, and achievement of minority ethnic staff members.\n\nResponsibilities\n• Perturbative precision calculations in the standard model of particle physics with applications for improving sensitivity to new physics;\n• For the HADRON-2030 extension: development of a database of Monte Carlo tools and comparison\n• Help develop the group’s cutting edge research portfolio;\n• Contributions to the supervision of PhD students;\n• Publication of research results in high impact journals;\n• Presentation of research results at international workshops and conferences;\nExperience\n• Experience in precision calculations (e.g. QED, QCD, electroweak or physics beyond the standard model)\n• Has published scientific papers and presented work at international conferences.\n• Background in one or more of the following: collider physics, effective field theories, physics of extra light degrees of freedom, or Monte Carlo codes (desirable)\n• Track record of successful teamwork and research collaborations (desirable)\nSkills\n• Able to carry out excellent research in quantum field theory related to particle physics\n• Expertise in precision calculations including the required tools\n• Good communication skills\n• Able to assist in advising research students (desirable)\n• Background in particle physics phenomenology including model building for new physics (desirable)\nPersonal attributes \n• Ability to work as part of a team\n• Ability to work independently on complex problems\n• Ability and willingness to contribute to the academic life of the group and department\n• Commitment to outreach and public engagement (desirable)\n• Due to the nature of the role, a willingness to travel (desirable)\nInformal enquiries can be directed to Professor Martin Gorbahn (martin.gorbahn@liverpool.ac.uk) or Dr Yannick Ulrich (yannick.ulrich@liverpool.ac.uk). Expressions of interests, consisting of a research st",
+   "description": "The Theoretical Physics Group in the Department of Mathematical Sciences at the University of Liverpool expects to open a position for a Postdoctoral Research Associate in Quantum Field Theory for Particle Physics and Precision Phenomenology starting in October 2027. The position is funded by an STFC Consolidated Grant and is for two years initially, with the possibility to combine with funding from the Horizon Europe Project HADRON-2030 to extend for a third year.\nThe focus of the project will be on perturbative precision calculations in the Standard Model and extensions beyond, including applications to collider physics, effective field theories and lattice matching. You will be expected to work with one or more colleagues including M. Gorbahn, J. Gracey, J. Smirnov, T. Teubner and Y. Ulrich.\nPreference will be given to candidates with a strong research record and experience in the above areas. You should have a PhD by the starting date of the appointment and a track record of publications in internationally recognised journals. You will be expected to work effectively as a member of the Theoretical Physics Group, to demonstrate excellent verbal and written communication skills and to be able to write clearly and succinctly for publication. You will be appointed in the Department of Mathematical Sciences, which is part of the School of Physical Sciences. You will not be expected to contribute to departmental teaching.\n\nThe Theoretical Physics group is based in the Department of Mathematical Sciences, part of the School of Physical Sciences. The group includes world-leading expertise in String Theory, String Phenomenology, Cosmology, Astroparticle Physics, Quantum Field Theory, Particle Physics Phenomenology, Lattice Field Theory, and Lattice Phenomenology.\n\nThe School of Physical Sciences is working to create an inclusive environment which values a diverse workforce. We particularly welcome applications from groups that are currently under-represented within the School. As an institution, we are committed to gender equality and dedicated to enhancing the representation, advancement, and achievement of minority ethnic staff members.\n\nResponsibilities\n• Perturbative precision calculations in the standard model of particle physics with applications for improving sensitivity to new physics;\n• For the HADRON-2030 extension: development of a database of Monte Carlo tools and comparison\n• Help develop the group’s cutting edge research portfolio;\n• Contributions to the supervision of PhD students;\n• Publication of research results in high impact journals;\n• Presentation of research results at international workshops and conferences;\nExperience\n• Experience in precision calculations (e.g. QED, QCD, electroweak or physics beyond the standard model)\n• Has published scientific papers and presented work at international conferences.\n• Background in one or more of the following: collider physics, effective field theories, physics of extra light degrees of freedom, or Monte Carlo codes (desirable)\n• Track record of successful teamwork and research collaborations (desirable)\nSkills\n• Able to carry out excellent research in quantum field theory related to particle physics\n• Expertise in precision calculations including the required tools\n• Good communication skills\n• Able to assist in advising research students (desirable)\n• Background in particle physics phenomenology including model building for new physics (desirable)\nPersonal attributes \n• Ability to work as part of a team\n• Ability to work independently on complex problems\n• Ability and willingness to contribute to the academic life of the group and department\n• Commitment to outreach and public engagement (desirable)\n• Due to the nature of the role, a willingness to travel (desirable)\nInformal enquiries can be directed to Professor Martin Gorbahn (martin.gorbahn@liverpool.ac.uk) or Dr Yannick Ulrich (yannick.ulrich@liverpool.ac.uk). Applications, consisting of a research statement, a C",
    "contact": [
     "Ulrich, Yannick",
     "Gorbahn, Martin"
@@ -10981,63 +10850,6 @@
    "why": {
     "keywords": {},
     "similarity": 0.939
-   }
-  },
-  {
-   "id": "3219606",
-   "source": "inspire",
-   "url": "https://inspirehep.net/jobs/3219606",
-   "position": "Postdoctoral positions in Cosmology, Gravitation and Particle Physics",
-   "institutions": [
-    "Basque U., Bilbao"
-   ],
-   "ranks": [
-    "POSTDOC"
-   ],
-   "regions": [
-    "Europe"
-   ],
-   "arxiv_categories": [
-    "astro-ph",
-    "gr-qc",
-    "hep-ex",
-    "hep-ph",
-    "hep-th",
-    "nucl-th",
-    "nucl-ex"
-   ],
-   "deadline_date": "2026-12-13",
-   "status": "open",
-   "description": "University of the Basque Country (EHU) - EHU Quantum Center\n\nApplications are invited for up to three (3) postdoctoral positions in fundamental physics at the Department of Physics of the University of the Basque Country (EHU), in the Bilbao metropolitan area, Spain, with an expected starting date around September 2027. The positions are funded by the Basque Government and will be for two years.\n\nCandidates working in any of the following areas, as well as at their interfaces, are strongly encouraged to apply:\n- Early-Universe Cosmology (inflation and early-Universe dynamics, topological defects, primordial black holes and gravitational waves,...)\n- Observational Cosmology and Astrophysics (dark matter and dark energy, large-scale structure, observational cosmology, gravitational lensing, and neutrino cosmology and astrophysics,...)\n- Gravitation (general relativity, relativistic astrophysics, black holes, loop quantum gravity and quantum cosmology,...)\n- Experimental and Theoretical Particle Physics (QCD, heavy-ion physics, neutrino physics, quantum computing for high-energy physics, supergravity and string theory,...)\n\nThe research community associated with the positions includes, in alphabetical order, Asier Alonso-Bardaji, Igor Bandos, José J. Blanco-Pillado, Mariam Bouhmadi-López, David Brizuela, Tom Broadhurst, Miguel G. Echevarría, Iván Esteban, Iñaki Garay, Ruth Lazkoz, Joanes Lizarraga, Asier López-Eiguren, Juan Luis Mañes, Andrey Sadofyev, Gunar Schnell, Kepa Sousa, Sara F. Uria, Ander Urio, Mikel Urkiola, Jon Urrestilla, and Raül Vera, together with postdoctoral researchers and graduate students.\n\nThe positions will be embedded in a broad and active research environment, with strong connections to the EHU Quantum Center and extensive international collaborations in cosmology, gravitation, particle physics and related areas.\n\nSalary:\nThe expected gross annual salary is approximately €40,000, typically corresponding to around €2,300-€2,500 net per payment over 14 payments, depending on personal and tax circumstances.\n\nApplicant Qualifications:\nApplicants should hold, or be about to obtain, a PhD in Physics or a closely related field by the starting date of the appointment.\n\nApplication Materials:\n- Curriculum vitae including a publication list\n- Research statement\n- Three (3) reference letters, to be submitted directly by the reference writers through AcademicJobsOnline\n\nApply via AJO: https://academicjobsonline.org/ajo/jobs/33249\n\n*** Applicants should select in the application form the research area that best matches their application.\n\nParticular emphasis will be placed on the scientific fit of the candidate’s expertise and research plans with the group, and on the potential for fruitful interaction and collaboration (publication volume alone will not be the determining criterion). Applicants are therefore encouraged to explain in their research statement how their interests could connect with and complement the research activities of the group.\n\nAdministrative note:\nAppointments are subject to the administrative requirements of the University of the Basque Country (EHU). Candidates holding a PhD awarded outside Spain should be aware that an official declaration of equivalence to the Spanish doctoral level may be required before the employment contract can be formalised. Selected candidates will receive guidance regarding the necessary administrative procedures.\n\nApplication Deadline: December 13, 2026.\n\nMore Information: th-phys@ehu.eus",
-   "contact": [
-    "Gravitation, Cosmology and Fundamental Physics Group"
-   ],
-   "apply_urls": [
-    "https://academicjobsonline.org/ajo/jobs/33249"
-   ],
-   "letter_urls": [
-    "https://academicjobsonline.org/ajo/jobs/33249"
-   ],
-   "created": "2026-10-28",
-   "also": [
-    {
-     "id": "ajo:33249",
-     "source": "ajo",
-     "url": "https://academicjobsonline.org/ajo/jobs/33249"
-    }
-   ],
-   "first_seen": "2026-12-07",
-   "scores": {
-    "General interest": 0.88,
-    "Dark Matter": 0.832,
-    "Phase Transitions": 0.81,
-    "GW": 0.683
-   },
-   "score": 0.88,
-   "best_topic": "General interest",
-   "why": {
-    "keywords": {},
-    "similarity": 0.949
    }
   },
   {
@@ -16087,6 +15899,42 @@
    }
   },
   {
+   "id": "ajo:33668",
+   "source": "ajo",
+   "url": "https://academicjobsonline.org/ajo/jobs/33668",
+   "position": "Postdoctoral position in particle phenomenology at Theoretical Particle Group",
+   "institutions": [
+    "SISSA"
+   ],
+   "department": "Physics Area",
+   "location": "Trieste, IT",
+   "ranks": [
+    "POSTDOC"
+   ],
+   "regions": [
+    "Europe"
+   ],
+   "arxiv_categories": [
+    "hep-th",
+    "hep-ph",
+    "hep-ex"
+   ],
+   "disciplines": [
+    "High-Energy Theory"
+   ],
+   "deadline_date": "2027-01-07",
+   "end_date": "2027-06-14",
+   "status": "open",
+   "description": "The theoretical particle physics group (https://old.sissa.it/tpp/) at\n SISSA (Trieste, Italy) expects to open a postdoctoral position on\n particle phenomenology starting in autumn 2027, with a duration of two\n years. Extension to a third year is subject to the availability of\n funds. The research interests of our group cover a wide variety of\n topics in theoretical particle physics, such as model building beyond\n the Standard Model, flavour physics, collider physics, quantum field\n theory, dark matter and cosmology. The members of the TPP group\n working on phenomenology are A. Azatov, D. Marzocca, T. Opferkuch and\n A. Romanino. The group has strong connections with the other\n institutions in the Trieste area, including ICTP, INFN, IFPU and the\n University of Trieste. For full consideration, expressions of interest\n should be received by January 7, 2027. Candidates should submit a\n curriculum vitae, a publication list, a research statement and the\n contact details of three referees through this site.",
+   "contact": [],
+   "apply_urls": [
+    "https://academicjobsonline.org/ajo/jobs/33668/apply"
+   ],
+   "letter_urls": [],
+   "created": "2026-12-14",
+   "first_seen": "2026-12-14"
+  },
+  {
    "id": "ajo:33667",
    "source": "ajo",
    "url": "https://academicjobsonline.org/ajo/jobs/33667",
@@ -16512,7 +16360,6 @@
    "apply_urls": [],
    "letter_urls": [],
    "created": "2026-12-08",
-   "duplicate_of": "3227082",
    "first_seen": "2026-12-11",
    "scores": {
     "General interest": 0.569,
@@ -16823,13 +16670,13 @@
     "hep-ex"
    ],
    "disciplines": [
-    "Astronomy",
     "Computer Science",
     "Particle Physics",
     "Neuroscience",
     "Electrical Engineering",
     "Applied Physics",
-    "Physics"
+    "Physics",
+    "Astronomy"
    ],
    "deadline_date": null,
    "end_date": "2027-05-19",
@@ -17067,8 +16914,8 @@
     "astro-ph"
    ],
    "disciplines": [
-    "Astronomy",
-    "Planetary Sciences"
+    "Planetary Sciences",
+    "Astronomy"
    ],
    "deadline_date": "2027-01-07",
    "end_date": "2027-01-07",
@@ -17394,8 +17241,8 @@
    ],
    "disciplines": [
     "High-Energy Theory",
-    "High Energy Physics",
-    "Cosmology/Particle Astrophysics"
+    "Cosmology/Particle Astrophysics",
+    "High Energy Physics"
    ],
    "deadline_date": "2027-01-08",
    "end_date": "2027-05-28",
@@ -18179,8 +18026,8 @@
    ],
    "disciplines": [
     "High-Energy Theory",
-    "High Energy Physics",
-    "Physics"
+    "Physics",
+    "High Energy Physics"
    ],
    "deadline_date": "2026-12-31",
    "end_date": "2027-05-19",
@@ -18448,10 +18295,10 @@
     "hep-ex"
    ],
    "disciplines": [
-    "High Energy Physics",
     "High-Energy Theory",
     "Theoretical Physics",
-    "Physics"
+    "Physics",
+    "High Energy Physics"
    ],
    "deadline_date": "2027-02-20",
    "end_date": "2027-04-09",
@@ -18499,9 +18346,9 @@
    ],
    "disciplines": [
     "theoretical and computational studies of condensed matter physics",
-    "Astrophysics",
+    "Physics",
     "Astronomy",
-    "Physics"
+    "Astrophysics"
    ],
    "deadline_date": "2027-05-31",
    "end_date": "2027-03-04",
@@ -19061,7 +18908,16 @@
     "hep-ex"
    ],
    "disciplines": [
-    "Cosmology/Particle Astrophysics"
+    "Particle Astrophysics",
+    "Particle Physics",
+    "Cosmology/Particle Astrophysics",
+    "Astronomy",
+    "Astrophysics",
+    "High Energy Physics",
+    "quantum gravity/quantum cosmology",
+    "Astroparticle Physics",
+    "Information Theory",
+    "Gravitational Physics"
    ],
    "deadline_date": "2026-12-27",
    "end_date": "2026-12-27",
@@ -19379,13 +19235,13 @@
    ],
    "disciplines": [
     "Astrophysics & Cosmology",
-    "Astrophysics",
     "Particle Physics",
     "Theoretical Physics",
     "Nuclear Physics",
     "Particle and Astroparticle Phenomenology",
     "Quantum Information Science",
-    "Physics"
+    "Physics",
+    "Astrophysics"
    ],
    "deadline_date": null,
    "end_date": "2026-12-20",
@@ -19660,8 +19516,8 @@
     "hep-ex"
    ],
    "disciplines": [
-    "High Energy Physics",
-    "Physics"
+    "Physics",
+    "High Energy Physics"
    ],
    "deadline_date": "2026-12-15",
    "end_date": "2027-04-28",
@@ -19925,8 +19781,8 @@
     "gr-qc"
    ],
    "disciplines": [
-    "Astrophysics",
-    "Physics"
+    "Physics",
+    "Astrophysics"
    ],
    "deadline_date": "2027-01-15",
    "end_date": "2027-04-30",
@@ -19975,17 +19831,17 @@
     "cond-mat"
    ],
    "disciplines": [
-    "Electrical Engineering and Computer Science",
     "Electrical and Computer Engineering",
-    "Condensed Matter and Statistical Physics",
+    "Electrical Engineering and Computer Science",
     "Computer Science",
+    "Condensed Matter and Statistical Physics",
     "Mathematical and Information Science",
     "Quantum Computing",
     "Theoretical Physics",
     "Quantum Information Science",
-    "Quantum Science & Engineering",
     "Mathematical Physics",
     "Condensed Matter Physics",
+    "Quantum Science & Engineering",
     "Physics",
     "Information Theory",
     "Complex Systems"
@@ -20638,15 +20494,15 @@
     "physics"
    ],
    "disciplines": [
-    "Computer Science",
     "Condensed Matter and Statistical Physics",
-    "Astrophysics",
+    "Computer Science",
     "Biophysics",
     "Probability",
     "String Theory and Mathematical Physics",
     "Mathematical Physics",
     "Fluid Mechanics",
-    "Computational and Applied Mathematics"
+    "Computational and Applied Mathematics",
+    "Astrophysics"
    ],
    "deadline_date": "2026-12-24",
    "end_date": "2026-12-24",
@@ -22063,48 +21919,6 @@
    }
   },
   {
-   "id": "ajo:32796",
-   "source": "ajo",
-   "url": "https://academicjobsonline.org/ajo/jobs/32796",
-   "position": "Assistant Professor - Physics",
-   "institutions": [
-    "University of Minnesota"
-   ],
-   "department": "School of Physics and Astronomy Searches",
-   "location": "Minneapolis, US",
-   "ranks": [
-    "JUNIOR"
-   ],
-   "regions": [
-    "North America"
-   ],
-   "arxiv_categories": [],
-   "disciplines": [
-    "Physics"
-   ],
-   "deadline_date": "2026-12-15",
-   "end_date": "2027-02-13",
-   "status": "open",
-   "description": "The School of Physics and Astronomy at the University of Minnesota Twin Cities seeks candidates conducting innovative research in quantum information science, broadly defined. Areas of interest include, but are not limited to, quantum computation and simulation, quantum algorithms, quantum error correction, quantum sensing and metrology, quantum communication, and the theory of quantum devices. Candidates whose research includes AI or ML components are particularly encouraged to apply.\n\nThe successful candidate will be expected to establish an internationally recognized and externally funded research program; teach effectively at the undergraduate and graduate levels; mentor students and postdoctoral researchers; and contribute to the intellectual and service missions of the department and university. Opportunities are available for collaboration with researchers both within physics and in departments, such as chemistry and computer science.",
-   "contact": [],
-   "apply_urls": [],
-   "letter_urls": [],
-   "created": "2026-09-22",
-   "first_seen": "2026-12-11",
-   "scores": {
-    "General interest": 0.253,
-    "Dark Matter": 0.217,
-    "Phase Transitions": 0.6,
-    "GW": 0.296
-   },
-   "score": 0.6,
-   "best_topic": "Phase Transitions",
-   "why": {
-    "keywords": {},
-    "similarity": 0.918
-   }
-  },
-  {
    "id": "ajo:32776",
    "source": "ajo",
    "url": "https://academicjobsonline.org/ajo/jobs/32776",
@@ -22125,8 +21939,8 @@
     "gr-qc"
    ],
    "disciplines": [
-    "Astrophysics",
-    "Physics"
+    "Physics",
+    "Astrophysics"
    ],
    "deadline_date": null,
    "end_date": "2027-03-06",
@@ -22442,10 +22256,10 @@
     "astro-ph"
    ],
    "disciplines": [
-    "Astronomy",
     "Artificial Intelligence",
     "Artificial Intelligence, Machine Learning and Autonomy",
-    "Computer Science and Electrical and Computer Engineering"
+    "Computer Science and Electrical and Computer Engineering",
+    "Astronomy"
    ],
    "deadline_date": "2026-12-20",
    "end_date": "2026-12-20",
@@ -22538,10 +22352,10 @@
    ],
    "disciplines": [
     "Artificial Intelligence",
-    "Astrophysics",
     "Computer Science",
     "Data Science",
-    "Physics"
+    "Physics",
+    "Astrophysics"
    ],
    "deadline_date": "2026-12-15",
    "end_date": "2027-02-28",
@@ -23319,8 +23133,8 @@
     "Quantum Condensed Matter Theory",
     "quantum statistical physics",
     "Physics",
-    "Astroparticle Physics",
-    "quantum gravity/quantum cosmology"
+    "quantum gravity/quantum cosmology",
+    "Astroparticle Physics"
    ],
    "deadline_date": null,
    "end_date": "2027-06-24",
@@ -23432,50 +23246,6 @@
    "why": {
     "keywords": {},
     "similarity": 0.885
-   }
-  },
-  {
-   "id": "ajo:32071",
-   "source": "ajo",
-   "url": "https://academicjobsonline.org/ajo/jobs/32071",
-   "position": "Postdoc in Physics, Giant Rashba splitting in Pb quantum wells on Metal/Semiconductor",
-   "institutions": [
-    "Karlstad University"
-   ],
-   "department": "Dept. of Engineering and Physics",
-   "location": "Karlstad, SE",
-   "ranks": [
-    "POSTDOC"
-   ],
-   "regions": [
-    "Europe"
-   ],
-   "arxiv_categories": [],
-   "disciplines": [
-    "Physics"
-   ],
-   "deadline_date": "2026-12-13",
-   "end_date": "2026-12-13",
-   "status": "open",
-   "description": "Description of Job: As a Postdoc fellow, you will have the chance to\n conduct cutting-edge research in materials physics, taking advantage\n of state-of-the-art tools that will lead to attractive future job\n opportunities in academia or industry. Being part of this research\n project gives you the one-of-a-kind experience in form of doing\n experiments at the world´s first 4th generation synchrotron, MAX IV in\n Lund, Sweden. The successful candidate will contribute to the\n experimental and theoretical investigation of two-dimensional Pb films\n coupled to metal and semiconductor surfaces. This work builds on our\n ongoing, long-term research program centered on spin-split electronic\n structures of quantum wells—an area that has attracted significant\n attention in the context of spintronics. Complemented with density\n functional theory (DFT) calculations to build scientific and technical\n competence as well as strengthen transferrable skills, this position\n provides you with the skills, knowledge and competence needed to be\n successful in your field. Description of the workplace: The Faculty of\n Health, Science and Technology invites applications for a\n post-doctoral fellowship in Physics at the Department of Engineering\n and Physics. Materials science is one of the faculty’s strategic\n research areas and has an inspiring multidisciplinary atmosphere. The\n materials physics group has a broad scope of interests encompassing\n research on metal/semiconductors, nano-materials, organic molecular\n and silicon-based solar cells, (see\n https://www.kau.se/en/physics/research/materials-physics ). The\n research on metal/semiconductor surfaces and interfaces is focused on\n surface structures; metal thin films, and organic crystalline layers,\n using experimental techniques such as scanning tunneling microscopy\n and synchrotron radiation methods such as angle-resolved photoelectron\n spectroscopy (1-3). The materials physics group presently consists of\n seven senior scientists, two post-docs and seven PhD students, and is\n now growing strongly by the recruitments of more post-docs. What we\n offer: The research group of Hanmin Zhang at Karlstad University\n invites applications for a two-year postdoctoral position, starting in\n 2026 (start date negotiable). The position includes funding for travel\n and is supported by the Carl Trygger Foundation through the grant\n “Giant Rashba splitting in Pb quantum wells on metal/semiconductor.”\n Salary will be provided in the form of a tax-free scholarship, 30000\n SEK/month. Duties: The successful candidate will contribute to the\n experimental and theoretical investigation of two-dimensional Pb films\n coupled to the metal and semiconductor surfaces. This work builds on\n our ongoing, long-term research program centered on spin-split\n electronic structures of quantum wells—an area that has attracted\n significant attention in the context of spintronics. Qualification\n requirements: Admission is based on individual assessment. The\n following merits are required: • A Ph.D. (completed or near\n completion) in surface physics or a closely related field • A strong\n background (alt. a good knowledge ) in condensed matter theory,\n quantum many-body physics, or related areas • Familiarity with STM and\n synchrotron-based techniques (ARPES, XPS) is highly desirable •\n Familiarity with DFT calculations would be regarded as an extra merit.\n APPLICATION INSTRUCTIONS: Please submit the following materials\n through the AcademicJobsOnline portal: • Cover letter describing your\n background, research interests, and suitability for the position •\n Curriculum vitae, including a publication list • A brief statement of\n research interests (1–2 pages) • Two reference letters Applications\n will be considered until the position is filled. For questions\n regarding the position or the application process, please contact\n Hanmin Zhang at hanmin.zhang@kau.se. References: 1. Spin coupling of\n Ag thin film growth on Sn/Ge(111)-(√3×√3), Surf. Sci.",
-   "contact": [],
-   "apply_urls": [
-    "https://academicjobsonline.org/ajo/jobs/32071/apply"
-   ],
-   "letter_urls": [],
-   "created": "2026-05-15",
-   "first_seen": "2026-12-11",
-   "scores": {
-    "General interest": 0.0,
-    "Dark Matter": 0.0,
-    "Phase Transitions": 0.112,
-    "GW": 0.0
-   },
-   "score": 0.112,
-   "best_topic": "Phase Transitions",
-   "why": {
-    "keywords": {},
-    "similarity": 0.895
    }
   },
   {
@@ -23863,8 +23633,8 @@
    ],
    "disciplines": [
     "Chemical Engineering",
-    "High Energy Physics",
-    "Material Science and Engineering"
+    "Material Science and Engineering",
+    "High Energy Physics"
    ],
    "deadline_date": null,
    "end_date": "2027-02-16",
@@ -24766,7 +24536,8 @@
   "3240800": "2026-12-13",
   "3240799": "2026-12-13",
   "ajo:33667": "2026-12-13",
-  "ajo:33661": "2026-12-13"
+  "ajo:33661": "2026-12-13",
+  "ajo:33668": "2026-12-14"
  },
  "settings": {
   "categories": [
@@ -24791,10 +24562,10 @@
   "Phase Transitions",
   "GW"
  ],
- "open_total": 823,
+ "open_total": 817,
  "open_by_source": {
-  "inspire": 390,
-  "ajo": 520
+  "inspire": 386,
+  "ajo": 517
  },
- "generated": "2026-12-13T23:51:10+00:00"
+ "generated": "2026-12-14T10:46:17+00:00"
 }
