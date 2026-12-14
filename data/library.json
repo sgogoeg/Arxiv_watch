@@ -31,6 +31,8 @@
   "Dark Matter": {
    "topic": null,
    "papers": [
+    "2612.17097",
+    "2612.15478",
     "2612.06394",
     "2611.39452",
     "2611.34172",
@@ -50,6 +52,9 @@
   "Phase Transitions": {
    "topic": null,
    "papers": [
+    "2612.17097",
+    "2612.12486",
+    "2612.13696",
     "2612.11411",
     "2612.07970",
     "2611.38848",
@@ -69,6 +74,7 @@
   "GW": {
    "topic": null,
    "papers": [
+    "2612.15478",
     "2612.10954",
     "2612.07970",
     "2611.38848",
@@ -1394,6 +1400,105 @@
     "GW"
    ],
    "saved": "2026-12-09"
+  },
+  "2612.13696": {
+   "id": "2612.13696",
+   "title": "Linear Perturbation Theory for Cosmological First-Order Phase Transitions",
+   "authors": [
+    "Yann Gouttenoire",
+    "Marek Lewicki",
+    "Piotr Toczek",
+    "Ville Vaskonen"
+   ],
+   "abstract": "We develop linear cosmological perturbation theory for slow first-order phase transitions, in which the randomness of bubble nucleation sources the density and metric perturbations. We average the linearised Einstein and energy-momentum conservation equations over comoving spherical volumes and solve them for each nucleation history. The walls carry energy across the boundary of these volumes, a contribution that earlier semi-analytical calculations left out. After the walls collide, we bracket their evolution between free streaming and instant thermalisation. We reconstruct the curvature power spectrum as a broken power law and compute the abundance of primordial black holes, comparing each nucleation history, at the scale where its compaction peaks, with a threshold set by the shape of its profile.",
+   "abs_url": "https://arxiv.org/abs/2612.13696",
+   "pdf_url": "https://arxiv.org/pdf/2612.13696v1",
+   "primary_category": "astro-ph.CO",
+   "categories": [
+    "astro-ph.CO",
+    "gr-qc",
+    "hep-ph"
+   ],
+   "published": "2026-12-08T18:59:35Z",
+   "date": "2026-12-09",
+   "inspire_url": "https://inspirehep.net/literature/3239958",
+   "topics": [
+    "General interest",
+    "Phase Transitions"
+   ],
+   "saved": "2026-12-11"
+  },
+  "2612.12486": {
+   "id": "2612.12486",
+   "title": "Gauge dependence in bubble wall velocity calculation: a local thermal equilibrium study",
+   "authors": [
+    "Rongfeng Ou",
+    "Mengchao Zhang"
+   ],
+   "abstract": "We study the gauge dependence problem in the calculation of the bubble wall velocity $v_w$ during a cosmological first order phase transition (FOPT). To simplify the analysis, we work in the local thermal equilibrium (LTE) approximation, which is known to provide a reasonably accurate estimate of the bubble wall velocity $v_w$ in a broad range of scenarios. We explicitly demonstrate how the predicted bubble wall velocity $v_w$ depends on the gauge parameter $ξ$ within the conventional computational framework. We then identify the origin of this gauge dependence and discuss how a gauge-independent prediction for the bubble wall velocity $v_w$ can be obtained by performing a consistent perturbative expansion.",
+   "abs_url": "https://arxiv.org/abs/2612.12486",
+   "pdf_url": "https://arxiv.org/pdf/2612.12486v1",
+   "primary_category": "hep-ph",
+   "categories": [
+    "hep-ph"
+   ],
+   "published": "2026-12-08T05:11:39Z",
+   "date": "2026-12-09",
+   "inspire_url": "https://inspirehep.net/literature/3239788",
+   "topics": [
+    "General interest"
+   ],
+   "saved": "2026-12-11"
+  },
+  "2612.15478": {
+   "id": "2612.15478",
+   "title": "Dark Matter Direct-Detection Experiments as Gravitational-Wave Telescopes at X-Ray Frequencies",
+   "authors": [
+    "Pablo Figueroa",
+    "Camilo García-Cely",
+    "Giacomo Landini"
+   ],
+   "abstract": "We propose a new strategy for probing high-frequency gravitational waves (GWs) through their conversion into electromagnetic radiation in the microscopic electric fields of atoms, opening the possibility of using dark matter direct-detection experiments as GW telescopes. We derive the conversion cross section in atomic targets and show that the conversion in crystals is coherent when the Bragg condition is satisfied. Using data from liquid-xenon experiments, we obtain world-leading laboratory constraints on GWs at X-ray frequencies, reaching a $(S_h^{\\rm noise})^{1/2} \\sim 10^{-36}\\,\\mathrm{Hz}^{-1/2}$ at $f\\sim 10^{19}\\,\\mathrm{Hz}$. These results significantly extend those of CAST, previously the only laboratory experiment constraining GWs above $10^{17}\\,\\mathrm{Hz}$. We also investigate crystalline detectors, including SuperCDMS and RES-NOVA, where Bragg conversions may, in principle, enable directional GW searches. Although detecting astrophysical and cosmological GW signals remains a challenge across high-frequency GW searches, our results open a new experimental avenue beyond the reach of conventional interferometers.",
+   "abs_url": "https://arxiv.org/abs/2612.15478",
+   "pdf_url": "https://arxiv.org/pdf/2612.15478v1",
+   "primary_category": "hep-ph",
+   "categories": [
+    "hep-ph",
+    "hep-ex"
+   ],
+   "published": "2026-12-09T18:55:13Z",
+   "date": "2026-12-10",
+   "inspire_url": "https://inspirehep.net/literature/3240379",
+   "topics": [
+    "General interest",
+    "GW"
+   ],
+   "saved": "2026-12-14"
+  },
+  "2612.17097": {
+   "id": "2612.17097",
+   "title": "Dark Matter Relic Abundance from a Late First-Order Phase Transition",
+   "authors": [
+    "Rouzbeh Allahverdi",
+    "Cash Hauptmann",
+    "Peisi Huang"
+   ],
+   "abstract": "We propose a scenario in which the dark matter (DM) relic abundance is not tied to its present-day mass and annihilation cross section. In this scenario, thermal freeze-out of DM is followed by a first-order phase transition (FOPT) in a dark sector. The observed relic abundance is then set by the pre-FOPT annihilation cross section and the ratio of the DM masses before and after the transition, up to dilution from entropy released by the FOPT. As an explicit realization, we study Dirac fermion DM charged under a dark $U(1)^{\\prime}$ that is broken by the FOPT, with kinetic mixing as the only portal to the Standard Model. Thermal equilibrium before freeze-out and current direct-detection limits confine the kinetic mixing to a viable window, and post-FOPT annihilation lies well below limits from DM indirect-detection searches. The FOPT also sources a stochastic background of gravitational waves (GWs). We present benchmarks that fit the NANOGrav signal or lie within reach of LISA and THEIA, and show how a measured GW spectrum would imply lower bounds on DM masses.",
+   "abs_url": "https://arxiv.org/abs/2612.17097",
+   "pdf_url": "https://arxiv.org/pdf/2612.17097v1",
+   "primary_category": "hep-ph",
+   "categories": [
+    "hep-ph",
+    "astro-ph.CO"
+   ],
+   "published": "2026-12-10T16:57:56Z",
+   "date": "2026-12-11",
+   "inspire_url": "https://inspirehep.net/literature/3241132",
+   "topics": [
+    "General interest",
+    "Dark Matter"
+   ],
+   "saved": "2026-12-14"
   }
  }
 }

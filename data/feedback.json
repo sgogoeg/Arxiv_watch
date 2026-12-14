@@ -258,6 +258,57 @@
     "General interest",
     "GW"
    ]
+  },
+  "2612.13696": {
+   "date": "2026-12-11",
+   "title": "Linear Perturbation Theory for Cosmological First-Order Phase Transitions",
+   "abstract": "We develop linear cosmological perturbation theory for slow first-order phase transitions, in which the randomness of bubble nucleation sources the density and metric perturbations. We average the linearised Einstein and energy-momentum conservation equations over comoving spherical volumes and solve them for each nucleation history. The walls carry energy across the boundary of these volumes, a contribution that earlier semi-analytical calculations left out. After the walls collide, we bracket their evolution between free streaming and instant thermalisation. We reconstruct the curvature power spectrum as a broken power law and compute the abundance of primordial black holes, comparing each nucleation history, at the scale where its compaction peaks, with a threshold set by the shape of its profile.",
+   "topics": [
+    "General interest",
+    "Phase Transitions"
+   ]
+  },
+  "2612.12486": {
+   "date": "2026-12-11",
+   "title": "Gauge dependence in bubble wall velocity calculation: a local thermal equilibrium study",
+   "abstract": "We study the gauge dependence problem in the calculation of the bubble wall velocity $v_w$ during a cosmological first order phase transition (FOPT). To simplify the analysis, we work in the local thermal equilibrium (LTE) approximation, which is known to provide a reasonably accurate estimate of the bubble wall velocity $v_w$ in a broad range of scenarios. We explicitly demonstrate how the predicted bubble wall velocity $v_w$ depends on the gauge parameter $ξ$ within the conventional computational framework. We then identify the origin of this gauge dependence and discuss how a gauge-independent prediction for the bubble wall velocity $v_w$ can be obtained by performing a consistent perturbative expansion.",
+   "topics": [
+    "General interest"
+   ]
+  },
+  "2612.13270": {
+   "date": "2026-12-11",
+   "title": "Revisiting the maximum size of neutron star mountains",
+   "abstract": "The maximum non-axisymmetric deformation in neutron stars or the size of so-called ``mountains\", is among the crucial questions that determine the detectability of the resulting continuous gravitational wave emission. Previous studies derived important estimates for the maximum sustainable quadrupolar deformation within Newtonian and general relativistic frameworks, while more recent works rectified the boundary conditions at the fluid-elastic interfaces. Here, we revise the formation of mountains within a general relativistic framework using realistic crustal composition and equation of state, while ignoring the possible appearance of a nuclear-pasta mantle. Specifically, we introduce a novel approach that follows the progressive growth of yielded regions and consistently accounts for the evolving liquid-solid boundaries. This method enables us to determine the maximum sustainable deformation beyond the initial crustal fracture. The resulting ellipticities exceed previous estimates by more than two orders of magnitude, and can therefore modify the expected gravitational wave signal, improving the prospects for detection with next-generation instruments. We also demonstrate how future measurements could reveal valuable insights into the mechanisms responsible for mountain formation in neutron stars.",
+   "topics": [
+    "General interest"
+   ]
+  },
+  "2612.14011": {
+   "date": "2026-12-11",
+   "title": "Physics Nobel Prize 2026: Using deep Antarctic ice to explore outer space",
+   "abstract": "The Nobel Prize in Physics 2026 was awarded to Francis Halzen for his crucial role in masterminding the IceCube observatory near the South Pole. It uses about 1 km$^{3}$ of Antarctic ice as its detector material to hunt for neutrino events. Since the 1990s, Halzen planned this project and pushed it forward until it was constructed in the period from 2004 to 2011, during the Antarctic summers. A total of 86 bore-holes were used to instal the optical sensors, extending up to a depth of 2450 m into the ice. In 2013 IceCube reported strong evidence for the detection of neutrinos of astrophysical origin, referring to 28 high-energy events up to the PeV regime, i.e. with energies up to O$(10^{15})~{\\rm eV}$. Such neutrinos reach us from astronomical distances, without being deflected. Meanwhile IceCube has identified hundreds of high-energy neutrino candidates, some of them can be associated with specific astrophysical sources. They reveal direct and interesting information about these sources. Thus this block of Antarctic ice provides the basis for the identification of powerful distant events in our galaxy and beyond.",
+   "topics": [
+    "General interest"
+   ]
+  },
+  "2612.15478": {
+   "date": "2026-12-14",
+   "title": "Dark Matter Direct-Detection Experiments as Gravitational-Wave Telescopes at X-Ray Frequencies",
+   "abstract": "We propose a new strategy for probing high-frequency gravitational waves (GWs) through their conversion into electromagnetic radiation in the microscopic electric fields of atoms, opening the possibility of using dark matter direct-detection experiments as GW telescopes. We derive the conversion cross section in atomic targets and show that the conversion in crystals is coherent when the Bragg condition is satisfied. Using data from liquid-xenon experiments, we obtain world-leading laboratory constraints on GWs at X-ray frequencies, reaching a $(S_h^{\\rm noise})^{1/2} \\sim 10^{-36}\\,\\mathrm{Hz}^{-1/2}$ at $f\\sim 10^{19}\\,\\mathrm{Hz}$. These results significantly extend those of CAST, previously the only laboratory experiment constraining GWs above $10^{17}\\,\\mathrm{Hz}$. We also investigate crystalline detectors, including SuperCDMS and RES-NOVA, where Bragg conversions may, in principle, enable directional GW searches. Although detecting astrophysical and cosmological GW signals remains a challenge across high-frequency GW searches, our results open a new experimental avenue beyond the reach of conventional interferometers.",
+   "topics": [
+    "General interest",
+    "GW"
+   ]
+  },
+  "2612.17097": {
+   "date": "2026-12-14",
+   "title": "Dark Matter Relic Abundance from a Late First-Order Phase Transition",
+   "abstract": "We propose a scenario in which the dark matter (DM) relic abundance is not tied to its present-day mass and annihilation cross section. In this scenario, thermal freeze-out of DM is followed by a first-order phase transition (FOPT) in a dark sector. The observed relic abundance is then set by the pre-FOPT annihilation cross section and the ratio of the DM masses before and after the transition, up to dilution from entropy released by the FOPT. As an explicit realization, we study Dirac fermion DM charged under a dark $U(1)^{\\prime}$ that is broken by the FOPT, with kinetic mixing as the only portal to the Standard Model. Thermal equilibrium before freeze-out and current direct-detection limits confine the kinetic mixing to a viable window, and post-FOPT annihilation lies well below limits from DM indirect-detection searches. The FOPT also sources a stochastic background of gravitational waves (GWs). We present benchmarks that fit the NANOGrav signal or lie within reach of LISA and THEIA, and show how a measured GW spectrum would imply lower bounds on DM masses.",
+   "topics": [
+    "General interest",
+    "Dark Matter"
+   ]
   }
  },
  "checked": {
@@ -280,6 +331,10 @@
   "2026-12-01": "2026-12-02",
   "2026-12-02": "2026-12-03",
   "2026-12-03": "2026-12-07",
-  "2026-12-07": "2026-12-07"
+  "2026-12-07": "2026-12-07",
+  "2026-12-08": "2026-12-09",
+  "2026-12-09": "2026-12-11",
+  "2026-12-10": "2026-12-14",
+  "2026-12-11": "2026-12-14"
  }
 }
