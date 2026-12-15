@@ -52,6 +52,7 @@
   "Phase Transitions": {
    "topic": null,
    "papers": [
+    "2612.18791",
     "2612.17097",
     "2612.12486",
     "2612.13696",
@@ -1499,6 +1500,35 @@
     "Dark Matter"
    ],
    "saved": "2026-12-14"
+  },
+  "2612.18791": {
+   "id": "2612.18791",
+   "title": "Probing dissipative effects in cosmological phase transitions with space-based gravitational-wave detectors",
+   "authors": [
+    "Hansong Zhang",
+    "Qingyuan Liang",
+    "Sihao Xiao",
+    "Yang Xiao",
+    "Huai-Ke Guo"
+   ],
+   "abstract": "Gravitational waves from first-order phase transitions (PTs) in the early Universe are natural targets for space-based detectors. Dissipative effects can suppress the high-frequency part of the standard sound-wave spectrum. We introduce a dissipation scale $f_{\\rm silk}$ to characterize the strength of this effect. We investigate how dissipation affects the detectability of PT signals with Taiji and under what conditions the dissipative spectrum can be distinguished from the standard sound-wave spectrum. We use simulated Taiji data incorporating realistic instrumental noise, a Galactic double-white-dwarf (DWD) foreground, and an extragalactic compact-binary background. In our Bayesian analysis, strong parameter degeneracies lead to complex posterior distributions and substantial variations in the estimated Bayesian evidence across independent sampling runs. We therefore use frequentist profile-likelihood tests calibrated with mock data. Detecting a PT signal is particularly challenging when the peak frequency of the standard PT spectrum lies near the DWD turnover, where dissipation can further enhance the degeneracy between the two spectra and increase the signal-to-noise ratio (SNR) required for detection. For a PT peak frequency of 1.13 mHz, the required SNR in ideal data rises from about 27 in the weak-dissipation limit to about 147 when $f_{\\rm silk} = 1.73$ mHz. For sufficiently strong PT signals, the two PT spectra are generally easier to distinguish at intermediate values of $f_{\\rm silk}$. However, at certain values, the dissipative spectrum closely resembles a standard PT spectrum with a lower amplitude and shifted peak, producing sharp drops in detection probability. These results demonstrate Taiji's potential to detect dissipative features in PT spectra. Accounting for them is important for detecting PT signals and may help reveal the underlying new physics.",
+   "abs_url": "https://arxiv.org/abs/2612.18791",
+   "pdf_url": "https://arxiv.org/pdf/2612.18791v1",
+   "primary_category": "gr-qc",
+   "categories": [
+    "gr-qc",
+    "astro-ph.CO",
+    "astro-ph.IM",
+    "hep-ph"
+   ],
+   "published": "2026-12-11T16:29:54Z",
+   "date": "2026-12-14",
+   "inspire_url": "https://inspirehep.net/literature/3241617",
+   "topics": [
+    "General interest",
+    "GW"
+   ],
+   "saved": "2026-12-15"
   }
  }
 }

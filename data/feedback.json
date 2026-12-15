@@ -309,6 +309,15 @@
     "General interest",
     "Dark Matter"
    ]
+  },
+  "2612.18791": {
+   "date": "2026-12-15",
+   "title": "Probing dissipative effects in cosmological phase transitions with space-based gravitational-wave detectors",
+   "abstract": "Gravitational waves from first-order phase transitions (PTs) in the early Universe are natural targets for space-based detectors. Dissipative effects can suppress the high-frequency part of the standard sound-wave spectrum. We introduce a dissipation scale $f_{\\rm silk}$ to characterize the strength of this effect. We investigate how dissipation affects the detectability of PT signals with Taiji and under what conditions the dissipative spectrum can be distinguished from the standard sound-wave spectrum. We use simulated Taiji data incorporating realistic instrumental noise, a Galactic double-white-dwarf (DWD) foreground, and an extragalactic compact-binary background. In our Bayesian analysis, strong parameter degeneracies lead to complex posterior distributions and substantial variations in the estimated Bayesian evidence across independent sampling runs. We therefore use frequentist profile-likelihood tests calibrated with mock data. Detecting a PT signal is particularly challenging when the peak frequency of the standard PT spectrum lies near the DWD turnover, where dissipation can further enhance the degeneracy between the two spectra and increase the signal-to-noise ratio (SNR) required for detection. For a PT peak frequency of 1.13 mHz, the required SNR in ideal data rises from about 27 in the weak-dissipation limit to about 147 when $f_{\\rm silk} = 1.73$ mHz. For sufficiently strong PT signals, the two PT spectra are generally easier to distinguish at intermediate values of $f_{\\rm silk}$. However, at certain values, the dissipative spectrum closely resembles a standard PT spectrum with a lower amplitude and shifted peak, producing sharp drops in detection probability. These results demonstrate Taiji's potential to detect dissipative features in PT spectra. Accounting for them is important for detecting PT signals and may help reveal the underlying new physics.",
+   "topics": [
+    "General interest",
+    "GW"
+   ]
   }
  },
  "checked": {
@@ -335,6 +344,7 @@
   "2026-12-08": "2026-12-09",
   "2026-12-09": "2026-12-11",
   "2026-12-10": "2026-12-14",
-  "2026-12-11": "2026-12-14"
+  "2026-12-11": "2026-12-14",
+  "2026-12-14": "2026-12-15"
  }
 }
