@@ -1,6 +1,48 @@
 {
  "jobs": [
   {
+   "id": "3242186",
+   "source": "inspire",
+   "url": "https://inspirehep.net/jobs/3242186",
+   "position": "Long term senior researcher position",
+   "institutions": [
+    "Lomonosov Moscow State U."
+   ],
+   "ranks": [
+    "SENIOR"
+   ],
+   "regions": [
+    "Europe"
+   ],
+   "arxiv_categories": [
+    "hep-th",
+    "hep-ph",
+    "gr-qc",
+    "math-ph"
+   ],
+   "deadline_date": "2027-03-01",
+   "status": "open",
+   "description": "The Institute for Theoretical and Mathematical Physics (ITMP) of the M.V. Lomonosov Moscow State University (MSU) invites applications for\n\nsenior researcher (professorial level) positions in Theoretical and Mathematical Physics\n\nstarting in autumn 2027.\n\nThe Institute for Theoretical and Mathematical Physics is a new division of the M.V. Lomonosov Moscow State University founded in December 2018. The aim of the Institute is to advance high-level research and education in fundamental areas of theoretical and mathematical physics. At present the activity of the Institute is focused in the following areas: mathematical physics, quantum field theory, theoretical particle physics, conformal field theory and holography, string theory, gravity and cosmology. For more information see http://itmp.msu.ru/en/ .\n\nApplicants should have a PhD in theoretical or mathematical physics and a track record of active research at international level. Fluent English is a requirement.\n\nIn addition to research the duties of senior researchers include teaching at master and PhD level (around 2-3 semester lecture courses a year) as well as supervising research students.\n\nThe starting salary will be 300-350 thousand rubles per month (after tax) and its level may be negotiated depending on qualifications. Funding for research related expenses of 300 thousand roubles per year will also be available. The position is initially for 5 years with possible extension subject to performance and availability of funding. ITMP provides a relocation allowance, health insurance and administrative support.\n\nThe application deadline is March 1, 2027.\n\nThe applicants should :\n\n1) submit a list of publications, curriculum vitae and short research statement via\nhttps://academicjobsonline.org/ajo/jobs/33672 .\n2) provide contacts of three researchers who are ready to give recommendation letters.\n\nIf you have any questions, contact us at mkalenkov@itmp.msu.ru.\nMore Information: http://itmp.msu.ru/en/calls/",
+   "contact": [
+    "Mikhail Kalenkov"
+   ],
+   "apply_urls": [
+    "http://itmp.msu.ru/en/calls/"
+   ],
+   "letter_urls": [
+    "https://academicjobsonline.org/ajo/jobs/33672"
+   ],
+   "created": "2026-12-14",
+   "also": [
+    {
+     "id": "ajo:33672",
+     "source": "ajo",
+     "url": "https://academicjobsonline.org/ajo/jobs/33672"
+    }
+   ],
+   "first_seen": "2026-12-15"
+  },
+  {
    "id": "3241801",
    "source": "inspire",
    "url": "https://inspirehep.net/jobs/3241801",
@@ -1560,7 +1602,7 @@
    ],
    "deadline_date": "2026-12-20",
    "status": "open",
-   "description": "Applications are invited for a three-year postdoctoral position funded by the ERC Consolidator Grant \"Ultimate Precision Generation of Recursive Events AT the Large Hadron Collider\" (UPGREAT-LHC) of Marius Wiesemann in the High-Energy Theory Group at the Department of Physics of TU Dortmund University. The anticipated starting date is in Fall 2027, with some flexibility.\n\nThe appointment is full-time for a period of three years, with a competitive salary according to the German TV-L (E13) pay scale, with the salary level determined by professional experience.\n\nThe scientific focus of the UPGREAT-LHC project is the development of a new generation of Monte Carlo event generators to provide robust and reliable theoretical predictions for the Large Hadron Collider. The project spans a variety of topics in collider phenomenology, including higher-order perturbative calculations, resummation, and Monte Carlo event generation. Candidates with expertise in any of these or related areas are encouraged to apply. Applicants should hold a PhD in theoretical particle physics or a related field by the starting date of the appointment and have research experience in at least one of the areas mentioned above or a closely related area. For further information about the project or the position, please do not hesitate to contact me at marius.wiesemann@tu-dortmund.de.\n\nThe Department of Physics at TU Dortmund University offers a vibrant and growing research environment with strong international visibility and close interaction between theoretical and experimental particle physics. Research interests in theoretical particle physics cover a broad range of topics, including precision collider phenomenology, perturbative QCD, flavor physics, effective field theories, and physics beyond the Standard Model. The department is actively involved in the ATLAS and LHCb experiments at CERN. Strong research collaborations exist with the University of Bonn, the University of Siegen, and Forschungszentrum Jülich through the Cluster of Excellence \"Color meets Flavor\". The successful candidate will also benefit from an extensive network of international collaborators within the UPGREAT-LHC project.\nThe position offers extensive opportunities for international collaboration, participation in workshops and conferences, and research visits, including potential stays at CERN, supported by the ERC project.\n\nTU Dortmund University promotes diversity and equal opportunities. In accordance with applicable legal provisions, applications from women will receive preferential consideration. Applications from suitably qualified candidates with severe disabilities are particularly welcome.\n\nApplication:\nApplicants should submit a curriculum vitae, a list of publications, and a brief description of their research interests and plans. A cover letter is optional. Three letters of recommendation should be sent separately by the referees to the email address indicated below.\nApplications and letters of recommendation should be sent by email to:\n\nmarius.wiesemann@tu-dortmund.de\n\nPreference will be given to applications received by December 20, 2026, when the review of applications will begin. However, applications will continue to be accepted until the final deadline of January 7, 2027.",
+   "description": "Applications are invited for a three-year postdoctoral position funded by the ERC Consolidator Grant \"Ultimate Precision Generation of Recursive Events AT the Large Hadron Collider\" (UPGREAT-LHC) of Marius Wiesemann in the High-Energy Theory Group at the Department of Physics of TU Dortmund University. The anticipated starting date is in Fall 2027, with some flexibility.\n\nThe appointment is full-time for a period of three years, with a competitive salary according to the German TV-L (E13) pay scale, with the salary level determined by professional experience.\n\nThe scientific focus of the UPGREAT-LHC project is the development of a new generation of Monte Carlo event generators to provide robust and reliable theoretical predictions for the Large Hadron Collider. The project spans a variety of topics in collider phenomenology, including higher-order perturbative calculations, resummation, and Monte Carlo event generation. Candidates with expertise in any of these or related areas are encouraged to apply. Applicants should hold a PhD in theoretical particle physics or a related field by the starting date of the appointment and have research experience in at least one of the areas mentioned above or a closely related area. For further information about the project or the position, please do not hesitate to contact me at marius.wiesemann@tu-dortmund.de.\n\nThe Department of Physics at TU Dortmund University offers a vibrant and growing research environment with strong international visibility and close interaction between theoretical and experimental particle physics. Research interests in theoretical particle physics cover a broad range of topics, including precision collider phenomenology, perturbative QCD, flavor physics, effective field theories, and physics beyond the Standard Model. The department is actively involved in the ATLAS and LHCb experiments at CERN. Strong research collaborations exist with the University of Bonn, the University of Siegen, and Forschungszentrum Jülich through the Cluster of Excellence \"Color meets Flavor\". The successful candidate will also benefit from an extensive network of international collaborators within the UPGREAT-LHC project.\nThe position offers extensive opportunities for international collaboration, participation in workshops and conferences, and research visits, including potential stays at CERN, supported by the ERC project.\n\nTU Dortmund University promotes diversity and equal opportunities. In accordance with applicable legal provisions, applications from women will receive preferential consideration. Applications from suitably qualified candidates with severe disabilities are particularly welcome.\n\nApplication:\nApplicants should submit a curriculum vitae, a list of publications, and a brief description of their research interests and plans. A cover letter is optional. Three letters of recommendation should be sent separately by the referees to the email address indicated below.\nApplications and letters of recommendation should be sent by email to:\n\npositions.nwg-wiesemann.physik@tu-dortmund.de\n\n(Any applications or recommendation letters sent to marius.wiesemann@tu-dortmund.de will be accounted for as well)\n\nPreference will be given to applications received by December 20, 2026, when the review of applications will begin. However, applications will continue to be accepted until the final deadline of January 7, 2027.",
    "contact": [
     "Wiesemann, Marius"
    ],
@@ -2307,7 +2349,7 @@
    ],
    "deadline_date": "2027-02-28",
    "status": "open",
-   "description": "Applications are invited for a postdoctoral position at IIT Bombay, working with [your name] on semiclassical approaches to quantum gravity, with a particular focus on the gravitational path integral and connections to quantum information theory.\nThe successful candidate will have the opportunity to contribute to the development of a new quantum gravity group, pursue research at the interface of gravity and quantum information, and participate in Mumbai’s growing theoretical physics community.\nApplications are welcome from Indian and international candidates who meet the relevant fellowship eligibility criteria. Details of eligibility, fellowship terms, and application procedures are available through the following advertisements.\n• Institute Postdoctoral Fellowships for Indian applicants\n• Postdoctoral fellowships for international applicants\nProspective applicants are encouraged to contact Pratik Rath at pratik.rath93@gmail.com with questions about research interests and the position.",
+   "description": "Applications are invited for a postdoctoral position at IIT Bombay, working with Pratik Rath on semiclassical approaches to quantum gravity, with a particular focus on the gravitational path integral and connections to quantum information theory.\nThe successful candidate will have the opportunity to contribute to the development of a new quantum gravity group, pursue research at the interface of gravity and quantum information, and participate in Mumbai’s growing theoretical physics community.\nApplications are welcome from Indian and international candidates who meet the relevant fellowship eligibility criteria. Details of eligibility, fellowship terms, and application procedures are available through the following advertisements.\n• Institute Postdoctoral Fellowships for Indian applicants\n• Postdoctoral fellowships for international applicants\nProspective applicants are encouraged to contact Pratik Rath at pratik.rath93@gmail.com with questions about research interests and the position.",
    "contact": [
     "Pratik Rath"
    ],
@@ -11189,49 +11231,6 @@
    }
   },
   {
-   "id": "3219266",
-   "source": "inspire",
-   "url": "https://inspirehep.net/jobs/3219266",
-   "position": "Expressions of Interest: Hardware & Machine Learning Research Positions",
-   "institutions": [
-    "INFN, Pisa"
-   ],
-   "ranks": [
-    "POSTDOC"
-   ],
-   "regions": [
-    "Europe"
-   ],
-   "arxiv_categories": [
-    "hep-ex",
-    "physics.ins-det",
-    "physics"
-   ],
-   "deadline_date": "2026-12-14",
-   "status": "open",
-   "description": "The Belle II group at the University of Pisa and INFN Pisa invites expressions of interest from early-career researchers interested in detector development and machine learning applications to experimental instrumentation. Two research positions are envisaged, covering the following topics.\n\n1. R&D for the Belle II vertex detector upgrade\n\nThe research will contribute to the development of the upgraded Belle II vertex detector (VTX), based on monolithic CMOS pixel sensors. The upgrade aims to improve tracking and vertex reconstruction performance in the challenging background conditions expected at higher SuperKEKB luminosities.\n\nThe proposed activities include laboratory characterization of OBELIX pixel sensors, development of experimental test setups, participation in beam tests, and data analysis to assess sensor performance.\n\nThis opportunity is intended for candidates with a background in experimental particle physics, detector instrumentation or a related field. Experience with silicon detectors, electronics, data acquisition or scientific programming would be an asset. Candidates for this position must be within six years of obtaining their Master’s degree (Laurea Magistrale or equivalent). A PhD is not required for this position. The precise eligibility conditions will be specified in the formal call.\n\nFurther information on the VTX upgrade and OBELIX sensors is available here.\n\n2. Machine learning for monitoring CAEN power supply systems\n\nThe research will focus on the development of machine learning techniques to monitor CAEN power supply systems, with the aim of identifying anomalous behaviour and supporting reliable operation of experimental instrumentation.\n\nThe proposed activities include analysing monitoring data, studying correlations and time-dependent patterns in operating parameters, and developing and validating machine learning algorithms for anomaly detection.\n\nThis opportunity is intended for candidates holding a PhD in physics or a related field, with programming and data analysis skills. Experience with machine learning, time-series analysis or experimental instrumentation would be an asset.\n\nFurther information on CAEN power supply systems is available here.\n\nExpressions of interest and expected timeline\n\nThis advertisement is a preliminary request for expressions of interest and does not constitute a formal recruitment call. Formal calls for applications, including full eligibility requirements, contractual conditions and application procedures, will be published separately.\n\nThe first position is expected to open soon, before the end of the year. The second position is also expected to open in early 2027, subject to sufficient expressions of interest being received. Interested candidates are encouraged to contact Giulia Casarosa at giulia.casarosa@pi.infn.it as soon as possible, ideally within the next few weeks, to help us plan the opening of the formal calls. Please indicate the position of interest and briefly describe your background and research interests.\n\nAn expression of interest does not replace the formal application, which must be submitted separately once the relevant call is published.",
-   "contact": [
-    "Giulia Casarosa"
-   ],
-   "apply_urls": [],
-   "letter_urls": [],
-   "created": "2026-10-28",
-   "also": [],
-   "first_seen": "2026-12-07",
-   "scores": {
-    "General interest": 0.063,
-    "Dark Matter": 0.031,
-    "Phase Transitions": 0.044,
-    "GW": 0.171
-   },
-   "score": 0.171,
-   "best_topic": "GW",
-   "why": {
-    "keywords": {},
-    "similarity": 0.905
-   }
-  },
-  {
    "id": "3219260",
    "source": "inspire",
    "url": "https://inspirehep.net/jobs/3219260",
@@ -11757,58 +11756,6 @@
    "why": {
     "keywords": {},
     "similarity": 0.938
-   }
-  },
-  {
-   "id": "3217024",
-   "source": "inspire",
-   "url": "https://inspirehep.net/jobs/3217024",
-   "position": "Postdoctoral fellow in “Elementary Particles in Curved Spacetime” project",
-   "institutions": [
-    "Warsaw U. (main)"
-   ],
-   "ranks": [
-    "POSTDOC"
-   ],
-   "regions": [
-    "Europe"
-   ],
-   "arxiv_categories": [
-    "hep-th",
-    "math-ph"
-   ],
-   "deadline_date": "2026-12-14",
-   "status": "open",
-   "description": "Professor Taylor and the Chair of Quantum Mathematical Physics invite applications for a postdoctoral position in the Department of Physics at the University of Warsaw in Warsaw, Poland. The position will start in Fall 2027 and will be for three years. The candidate is expected to have a solid background in quantum field theory, general relativity and mathematical physics, with the research interest including quantum field theory in curved spacetime and related topics. This position is funded by the National Science Centre of Poland, under the MAESTRO grant \"Elementary Particles in Curved Spacetime\". The post carries with it the benefit of substantial opportunities for travel and scientific interaction with Warsaw's Chair of Quantum Mathematical Physics and with the international Simons Collaboration on Celestial Holography. Please apply through the portal https://academicjobsonline.org . The application should include a cover letter, a CV, a research statement, and a list of publications. The applicant should also arrange for at least three letters of recommendation to be submitted through the same portal. Priority will be given to applications received by December 14, 2026, when the process of reviewing applications will start. Submissions will be considered until the position is filled.",
-   "contact": [
-    "Tomasz Taylor"
-   ],
-   "apply_urls": [
-    "https://academicjobsonline.org/ajo/jobs/32880"
-   ],
-   "letter_urls": [
-    "https://academicjobsonline.org/ajo/jobs/32880"
-   ],
-   "created": "2026-10-21",
-   "also": [
-    {
-     "id": "ajo:32880",
-     "source": "ajo",
-     "url": "https://academicjobsonline.org/ajo/jobs/32880"
-    }
-   ],
-   "first_seen": "2026-12-07",
-   "scores": {
-    "General interest": 0.464,
-    "Dark Matter": 0.685,
-    "Phase Transitions": 0.676,
-    "GW": 0.58
-   },
-   "score": 0.685,
-   "best_topic": "Dark Matter",
-   "why": {
-    "keywords": {},
-    "similarity": 0.926
    }
   },
   {
@@ -14537,7 +14484,7 @@
     "hep-th",
     "math-ph"
    ],
-   "deadline_date": "2027-07-01",
+   "deadline_date": "2027-08-01",
    "status": "open",
    "description": "The Physics Department of Ariel University\n(https://www.ariel.ac.il/wp/physics/en/)\ninvites applications for a PhD position in Theoretical High Energy Physics and Mathematical Physics in the research group of Prof. Vladimir Belavin.\n\nResearch Topics\n• Two-Dimensional Conformal Field Theory\n• Integrable Models\n• Liouville Gravity and Matrix Models\n• String Theory\n• AdS3/CFT2\nApplicants should hold an M.Sc. (or equivalent) in Physics or Mathematics with a strong background in quantum field theory and mathematical physics.\nThe position is intended for candidates with demonstrated research experience in analytical aspects of one or more of the following areas:\n• two-dimensional conformal field theory,\n• integrable models,\n• string theory,\n• Liouville theory,\n• matrix models.\nIn particular, competitive applicants are expected to have previous experience with analytical methods of two-dimensional conformal field theory, such as the Virasoro or affine conformal algebras, operator product expansions, conformal blocks, BPZ equations, minimal models, or closely related techniques.\n\nResearch experience based primarily on holography, quantum information, entanglement entropy, numerical methods, phenomenology, or higher-dimensional conformal field theories is generally not considered sufficient preparation for this position unless it includes substantial work directly related to the analytical methods listed above.\n\nApplicants should submit the following documents as a single PDF file:\n• Curriculum Vitae (maximum two pages);\n• Cover Letter (maximum one page);\n• List of publications (if applicable);\n• Master's thesis (or a draft if not yet defended);\n• Academic transcripts.\nApplications should be sent to\nProf. Vladimir Belavin\nvlbelavin@gmail.com\nTwo or three letters of recommendation should be sent directly by the referees.\nSelected candidates may be asked to provide additional documents in accordance with the University regulations.\nApplications will be reviewed on a rolling basis until the position is filled.",
    "contact": [
@@ -16193,48 +16140,6 @@
    }
   },
   {
-   "id": "ajo:33671",
-   "source": "ajo",
-   "url": "https://academicjobsonline.org/ajo/jobs/33671",
-   "position": "2028 Perimeter Scholars International (PSI) Program",
-   "institutions": [
-    "Perimeter Institute for Theoretical Physics"
-   ],
-   "department": "Academic Programs",
-   "location": "Waterloo, CA",
-   "ranks": [],
-   "regions": [
-    "North America"
-   ],
-   "arxiv_categories": [],
-   "disciplines": [
-    "Theoretical Physics"
-   ],
-   "deadline_date": null,
-   "end_date": "2027-06-14",
-   "status": "open",
-   "description": "Perimeter Scholars International (PSI) is a master's program focused\n on theoretical physics, designed to bring exceptionally motivated and\n highly qualified graduate students to the foreground of cutting-edge\n physics while offering an intensive and interactive training\n environment. PSI is a condensed 10-month program offered in\n collaboration with the University of Waterloo.\n\n Applications received by Jan 24, 2027 11:59 pm ET will receive first\n consideration. Late applications may be considered until all positions\n are filled.\n\n Students being considered for admission into PSI may be contacted for\n a short oral interview.\n\n Visit PSI website FAQ for more information\n\n Perimeter Institute is committed to diversity within its community and\n especially welcomes applications from racialized persons, women,\n Indigenous/Aboriginal People of North America, persons with\n disabilities, LGBTQ2+ persons, and others who may contribute to the\n further diversification of ideas. Perimeter Institute provides support\n throughout the application process for applicants with disabilities.\n We work with you to understand the impact of your disability to\n appropriately accommodate you during the application/interview\n process. Please contact accessibility@perimeterinstitute.ca for\n assistance.",
-   "contact": [],
-   "apply_urls": [
-    "https://academicjobsonline.org/ajo/jobs/33671/apply"
-   ],
-   "letter_urls": [],
-   "created": "2026-12-14",
-   "first_seen": "2026-12-14",
-   "scores": {
-    "General interest": 0.083,
-    "Dark Matter": 0.144,
-    "Phase Transitions": 0.361,
-    "GW": 0.367
-   },
-   "score": 0.367,
-   "best_topic": "GW",
-   "why": {
-    "keywords": {},
-    "similarity": 0.914
-   }
-  },
-  {
    "id": "ajo:33667",
    "source": "ajo",
    "url": "https://academicjobsonline.org/ajo/jobs/33667",
@@ -16994,12 +16899,12 @@
     "hep-ex"
    ],
    "disciplines": [
-    "Computer Science",
     "Physics",
-    "Particle Physics",
     "Neuroscience",
+    "Computer Science",
     "Electrical Engineering",
     "Applied Physics",
+    "Particle Physics",
     "Astronomy"
    ],
    "deadline_date": null,
@@ -17565,8 +17470,8 @@
    ],
    "disciplines": [
     "High-Energy Theory",
-    "Cosmology/Particle Astrophysics",
-    "High Energy Physics"
+    "High Energy Physics",
+    "Cosmology/Particle Astrophysics"
    ],
    "deadline_date": "2027-01-08",
    "end_date": "2027-05-28",
@@ -17664,8 +17569,8 @@
     "math-ph"
    ],
    "disciplines": [
-    "Mathematical Physics",
-    "Theoretical Physics"
+    "Theoretical Physics",
+    "Mathematical Physics"
    ],
    "deadline_date": "2027-03-01",
    "end_date": "2027-05-27",
@@ -18671,8 +18576,8 @@
    "disciplines": [
     "theoretical and computational studies of condensed matter physics",
     "Physics",
-    "Astronomy",
-    "Astrophysics"
+    "Astrophysics",
+    "Astronomy"
    ],
    "deadline_date": "2027-05-31",
    "end_date": "2027-03-04",
@@ -18955,8 +18860,8 @@
    ],
    "disciplines": [
     "Materials Science",
-    "Engineering",
-    "Physics"
+    "Physics",
+    "Engineering"
    ],
    "deadline_date": "2027-02-01",
    "end_date": "2027-05-13",
@@ -19232,12 +19137,12 @@
     "hep-ex"
    ],
    "disciplines": [
+    "Astrophysics",
+    "High Energy Physics",
     "Particle Astrophysics",
     "Particle Physics",
     "Cosmology/Particle Astrophysics",
     "Astronomy",
-    "Astrophysics",
-    "High Energy Physics",
     "quantum gravity/quantum cosmology",
     "Astroparticle Physics",
     "Information Theory",
@@ -19560,12 +19465,12 @@
    "disciplines": [
     "Astrophysics & Cosmology",
     "Physics",
-    "Particle Physics",
     "Nuclear Physics",
     "Particle and Astroparticle Phenomenology",
-    "Quantum Information Science",
     "Theoretical Physics",
-    "Astrophysics"
+    "Astrophysics",
+    "Quantum Information Science",
+    "Particle Physics"
    ],
    "deadline_date": null,
    "end_date": "2026-12-20",
@@ -19588,6 +19493,44 @@
     "keywords": {},
     "similarity": 0.904
    }
+  },
+  {
+   "id": "ajo:33334",
+   "source": "ajo",
+   "url": "https://academicjobsonline.org/ajo/jobs/33334",
+   "position": "USCMS Computing Intern",
+   "institutions": [
+    "University of Wisconsin - Madison"
+   ],
+   "department": "Physics",
+   "location": "Batavia, US",
+   "ranks": [
+    "UNDERGRADUATE"
+   ],
+   "regions": [
+    "North America"
+   ],
+   "arxiv_categories": [
+    "hep-th",
+    "hep-ph",
+    "hep-ex"
+   ],
+   "disciplines": [
+    "Computer Science and Engineering",
+    "Computer Science",
+    "High Energy Physics"
+   ],
+   "deadline_date": "2027-03-31",
+   "end_date": "2027-05-04",
+   "status": "open",
+   "description": "Application review has begun, and the position will remain open until\n filled. The CMS “Data Management” team is looking for a highly\n motivated and skilled DevOps and AI Engineer to join our team. In this\n role, you will play a crucial role in developing, operating and\n evolving the data management system of the Compact Muon Solenoid\n (CMS). You will also help with a chatbot with RAG or contribute to\n setting up more artificial intelligence (AI) operations. Come help us\n manage more than half an Exabyte of tape storage, 250 PB of disk, and\n about half a million CPU cores, provided by various data centers,\n including High Performance Computing. We support the central\n operations of CMS in both data management and in operational AI. We\n are looking for one Research Intern employed by UW-Madison but based\n at Fermilab to operate the CMS transfer system. On average, about 10\n PB is transferred weekly between all CMS sites. The successful\n candidate would monitor the system, maintain its health, and debug\n transfer problems together with site admins and transfer system\n developers. The successful candidate would ensure smooth operation by\n developing and optimizing tools and monitoring transfers using the\n RUCIO data management system. The successful candidate would receive\n training and ongoing technical advice and would work with development\n teams across other parts of the CMS computing infrastructure. Interns\n can also work with an Operational AI team on an LLM-based chatbot with\n RAG capabilities, and potentially on more complex AI/ML methods such\n as training anomaly detection algorithms.\n CMS Program Description The Compact Muon Solenoid (CMS) is an\n experiment that investigates a wide range of physics using the Large\n Hadron Collider (LHC) at CERN in Geneva, Switzerland. The CMS\n collaboration uses a large and distributed computing infrastructure to\n record, process, and analyze CMS data and simulation at petabyte\n scales. Centrally, we ensure that data processing jobs are run\n correctly and their output is safely stored. CMS Computing Operations\n manages these central workflows, starting with processing freshly\n recorded data at CERN, re-processing data, and producing Monte Carlo\n simulations at worldwide distributed computing centers. CMS Computing\n Operations also maintains and manages large-scale data movements\n between these different centers and collaborates with the admins of\n the more than 70 computing sites across the world to maintain and\n sustain functional services and resources used by central workflows\n and physicists performing analysis of detector data and simulations.\n Computing systems used at and between the different sites are based on\n Grid technologies and use sophisticated software to achieve the\n required high scales of transfer volumes and processing throughput.\n State-of-the-art programming technologies are used for the different\n systems. The processing infrastructure is based on distributed state\n machines that handle job submission and tracking. The data transfer\n system is based on a highly performant node computing infrastructure\n both centrally and at the individual computing centers. All systems\n use the latest database technologies, both local and distributed,\n including relational and NoSQL database systems. Central services use\n a hierarchical HTTP cache infrastructure to provide access to\n alignment and calibration constants of the detector to all jobs\n running on the Grid. To check site performance, a sophisticated test\n suite regularly probes the different services of each Grid site and\n enables early discovery and mitigation of problems. Uninterrupted\n service across all sites and central services is essential to deliver\n centrally produced samples to the CMS collaboration and to guarantee\n analysis access for all physicists to produce high-quality physics\n results. Expert operators are needed to continually monitor all\n central workflows, transfers, and site performance because most",
+   "contact": [],
+   "apply_urls": [
+    "https://academicjobsonline.org/ajo/jobs/33334/apply"
+   ],
+   "letter_urls": [],
+   "created": "2026-11-04",
+   "first_seen": "2026-12-15"
   },
   {
    "id": "ajo:33328",
@@ -19817,6 +19760,40 @@
     "keywords": {},
     "similarity": 0.924
    }
+  },
+  {
+   "id": "ajo:33274",
+   "source": "ajo",
+   "url": "https://academicjobsonline.org/ajo/jobs/33274",
+   "position": "Simons Postdoc in the Physics of Learning and Neural Computation",
+   "institutions": [
+    "Syracuse University"
+   ],
+   "department": "Institute for Quantum and Information Sciences",
+   "location": "Syracuse, US",
+   "ranks": [
+    "POSTDOC"
+   ],
+   "regions": [
+    "North America"
+   ],
+   "arxiv_categories": [],
+   "disciplines": [
+    "Physics",
+    "Theoretical Physics",
+    "Computer Science"
+   ],
+   "deadline_date": "2027-01-01",
+   "end_date": "2027-06-29",
+   "status": "open",
+   "description": "Syracuse University's Institute for Quantum and Information Sciences\n invites applications for a postdoctoral position at the intersection\n of physics and machine learning in Alexander Maloney's research group,\n as part of the Simons Collaboration on the Physics of Learning and\n Neural Computation. The anticipated start date is September 2027, but\n is flexible.\n This position is targeted towards researchers who wish to apply\n physics techniques – broadly defined – to the study of artificial\n intelligence. Potential research areas include the application of\n field theory, random matrix theory, and statistical\n mechanics/disordered systems techniques to the study of neural\n networks. Potential applications include: neural scaling laws, phase\n transitions in neural networks, statistical models of data, and\n physics inspired architectures. Given the rapidly evolving nature of\n the subject, we welcome applicants with broader interests.\n The successful applicant will join an exciting theory group that spans\n physics, mathematics and computer science, with active research\n programs in machine learning, theoretical physics, quantum information\n theory, and soft condensed matter physics.\n This position is open to candidates with either a physics or a machine\n learning background, and also to candidates with a pure physics\n background that are interested in switching into machine learning.\n Application Instructions: Applicants should submit a cover letter, a\n curriculum vitae, a list of publications, a statement of research\n interests and at least three letters of recommendation to this posting\n on academic jobs online.",
+   "contact": [],
+   "apply_urls": [
+    "https://academicjobsonline.org/ajo/jobs/33274/apply"
+   ],
+   "letter_urls": [],
+   "created": "2026-10-29",
+   "first_seen": "2026-12-15"
   },
   {
    "id": "ajo:33269",
@@ -20155,18 +20132,18 @@
     "cond-mat"
    ],
    "disciplines": [
-    "Electrical and Computer Engineering",
     "Electrical Engineering and Computer Science",
-    "Computer Science",
+    "Electrical and Computer Engineering",
     "Physics",
     "Condensed Matter and Statistical Physics",
     "Mathematical and Information Science",
     "Quantum Computing",
+    "Computer Science",
+    "Theoretical Physics",
     "Quantum Information Science",
     "Condensed Matter Physics",
     "Quantum Science & Engineering",
     "Mathematical Physics",
-    "Theoretical Physics",
     "Information Theory",
     "Complex Systems"
    ],
@@ -20509,54 +20486,6 @@
    }
   },
   {
-   "id": "ajo:33172",
-   "source": "ajo",
-   "url": "https://academicjobsonline.org/ajo/jobs/33172",
-   "position": "Seeking a few Research Scientists (FQSP Distinguished Fellowships Program)",
-   "institutions": [
-    "RIKEN"
-   ],
-   "department": "Fundamental Quantum Science Program",
-   "location": "Wako, JP",
-   "ranks": [
-    "STAFF"
-   ],
-   "regions": [
-    "Asia"
-   ],
-   "arxiv_categories": [
-    "hep-th",
-    "math-ph",
-    "quant-ph"
-   ],
-   "disciplines": [
-    "Mathematics",
-    "Physics",
-    "Mathematical Physics"
-   ],
-   "deadline_date": "2026-12-14",
-   "end_date": "2026-12-14",
-   "status": "open",
-   "description": "Laboratory / Division\n ---------------------\n\n Fundamental Quantum Science Program,\n TRIP Headquarters\n (Program Director: Naoto Nagaosa)\n\n Outline of Laboratory / Division\n --------------------------------\n\n Fundamental Quantum Science Program (FQSP) aims to establish a\n world-class research center in the field of fundamental quantum\n science, build a research hub, and foster talent. Centered on four\n core fields —fundamental physics and chemistry, mathematics, quantum\n information, and non-equilibrium science— the program returns to the\n fundamentals of quantum science and conducts research from a medium-\n to long-term perspective.\n\n In the theoretical field of quantum science, an environment where\n young researchers can tackle their own unique research themes from an\n early stage, transcending the boundaries of individual laboratories\n and principal investigators (PIs), is key to producing innovative\n results.\n\n In light of this, the FQSP launched the “FQSP Distinguished\n Fellowships” in fiscal year 2026. This program aims to ensure an\n environment where emerging researchers can pursue their research with\n complete independence, with the goal of nurturing them into\n international researchers who will lead their fields in the future.\n\n Please note that this program will be implemented on the basis of a\n recommendation received for an early-career researchers with\n outstanding research achievements and potential (below, the\n “candidate”) from an individual who can appropriately attest to the\n research abilities of the candidate, such as their current supervisor\n or advising professor (below, the “reference”).\n\n Job title and Job description\n -----------------------------\n\n Job title\n\n Research Scientist, a few positions\n\n Job description\n\n In the research fields of fundamental physics and chemistry,\n mathematics, quantum information, and non-equilibrium science —which\n are the focus of the FQSP— you will be expected to advance theoretical\n research that explores the fundamentals of quantum theory.\n\n The job description may be changed during the contract period or upon\n contract renewal to the extent described above.\n\n Qualification\n -------------\n\n Candidates who, as of November 13, 2026, have held a Ph.D. for four\n years or less (including those expected to receive their Ph.D. by the\n hiring date)\n\n *Periods during which research activities were interrupted due to\n maternity leave, paternity leave, or childcare leave following the\n award of the Ph.D. are excluded.\n Eligible candidates should include details regarding the reason for\n and duration of any such interruptions in their resume.\n\n Work location\n -------------\n\n RIKEN Wako Campus (2-1 Hirosawa, Wako, Saitama 351-0198)\n RIKEN may order the employee to change work locations, if necessary,\n in accordance with RIKEN regulations.\n\n Salary and benefits\n -------------------\n\n * 1.A successful candidate will sign a multi-year employment\n contract as a Fixed-term Employee. This contract lasts from the\n date of hire until the end of the fiscal year (March 31) when they\n reach their third year of employment. After the initial contract\n period, the contract may be renewed for up to a maximum of four\n years from the date of hire.\n Example: If hired on May 1, 2027\n At the time of hiring, the employee will sign a multi-year\n employment contract from May 1, 2027 to March 31, 2031. On and\n after April 1, 2031, the contract may be renewed, with April 30,\n 2031 as the last possible date.\n\n * 2.RIKEN may adjust the above maximum period of renewability based\n on a) the employee’s abilities, workload at the time of contract\n completion, performance and work attitude and b) the continuation\n of the employee’s center, laboratory or project and RIKEN’s\n management situation and budget at the time. In principle,\n employment contracts will not be renewed for individuals older\n than 70 years.\n\n In principle, the first two months of employment are considered a\n trial period.\n\n Salary will be an ",
-   "contact": [],
-   "apply_urls": [],
-   "letter_urls": [],
-   "created": "2026-10-21",
-   "first_seen": "2026-12-11",
-   "scores": {
-    "General interest": 0.395,
-    "Dark Matter": 0.152,
-    "Phase Transitions": 0.438,
-    "GW": 0.154
-   },
-   "score": 0.438,
-   "best_topic": "Phase Transitions",
-   "why": {
-    "keywords": {},
-    "similarity": 0.914
-   }
-  },
-  {
    "id": "ajo:33158",
    "source": "ajo",
    "url": "https://academicjobsonline.org/ajo/jobs/33158",
@@ -20819,19 +20748,19 @@
    ],
    "disciplines": [
     "Condensed Matter and Statistical Physics",
-    "Computer Science",
     "Biophysics",
     "Probability",
+    "Astrophysics",
+    "Computer Science",
     "String Theory and Mathematical Physics",
     "Mathematical Physics",
     "Fluid Mechanics",
-    "Computational and Applied Mathematics",
-    "Astrophysics"
+    "Computational and Applied Mathematics"
    ],
    "deadline_date": "2026-12-24",
    "end_date": "2026-12-24",
    "status": "open",
-   "description": "ICTS Postdoctoral program 2027 (Fall Cycle) -\n https://www.icts.res.in/academic/postdoctoral-fellowships\n International Centre for Theoretical Sciences, Tata Institute of\n Fundamental Research (ICTS-TIFR), Bengaluru hosts a vibrant in-house\n postdoctoral program. Founded in 2007, ICTS is a new initiative in\n Indian science. It is conceived to contribute to the growth of\n excellence in the basic sciences through its programs, interactions\n and cross-fertilization between disciplines. ICTS provides a platform\n and infrastructure to organize various activities in theoretical\n natural sciences and mathematics. ICTS has an active in-house research\n program. Current research spans the following broad areas: Complex\n systems: Nonlinear dynamics and Data assimilation, Statistical\n physics, Fluid dynamics and turbulence, Condensed matter physics,\n Biological Physics; Space-time physics: String theory and Quantum\n field theory, Astrophysical relativity; Mathematics: Differential\n geometry, Mathematical physics, Dynamical systems, Data assimilation,\n Monsoon dynamics, Analysis of partial differential equations and\n applications. Other areas under active consideration are cosmology,\n multiscale and complex systems including interfaces with theoretical\n biology, computer science and computational sciences with a strong\n interface to other research areas at ICTS. ICTS invites applications\n for various postdoctoral positions twice every year, once in summer\n and then in fall. Outstanding applicants may be considered for a\n special Postdoctoral Prize Fellowship: Ashok & Gita Vaish Postdoctoral\n Fellowship that provides a fellowship enhancement along with\n additional support for travel and research expenses. Interested\n candidates should apply online. Important Information: • Selection of\n candidates under this hiring cycle will be subject to the availability\n of funding. • This hiring cycle will also provide selected candidates\n with an opportunity to apply for the ANRF National Postdoctoral\n Fellowship (N-PDF) in the subsequent application cycle. Candidates\n selected by ICTS may be considered for institutional endorsement,\n subject to the availability of a faculty mentor at ICTS-TIFR. If the\n N-PDF application is successful, ICTS-TIFR would be pleased to host\n the candidate as a Postdoctoral Fellow for the duration of the\n fellowship tenure. Please note that the NPDF applicant must be an\n Indian citizen and more details about the fellowship are available at\n https://anrfonline.in/ANRF/npdf. • Additionally, ICTS will offer the\n remaining 1 special postdoctoral position supported by the Targeted\n Simons Research Group on Cosmic Magnetism, in the area of Astrophysics\n and Relativity.The positions will focus on the origin, evolution, and\n dynamics of magnetic fields in astrophysical and cosmological systems.\n The expected start date is August 1, 2027. The selected postdocs will\n be part of an International Simons Collaboration, with opportunities\n for interaction across participating institutions. The appointments\n will be for up to three years, renewable annually based on academic\n review. Applicants should apply through the regular ICTS postdoctoral\n application portal for the fall cycle and indicate their interest in\n the Simons Collaboration on Cosmic Magnetism positions in their cover\n letter or research statement. For scientific queries, please contact\n pallavi.bhat@icts.res.in • Applications are also invited for the\n CALIBRE (AI in Biology) Postdoctoral Fellowship, supporting\n interdisciplinary research at the interface of artificial\n intelligence, computational science, and biology. The fellowship is\n for two years, extendable to a third year based on academic review,\n with opportunities to engage in research, teaching, workshops, and\n outreach. Fellows will receive a monthly fellowship of up to Rs.\n 1,25,000 and research/ travel support of up to Rs. 3,00,000 per year.\n Applicants should indicate their interest in CALIBRE by ticking the\n",
+   "description": "ICTS Postdoctoral program 2027 (Fall Cycle) -\n https://www.icts.res.in/academic/postdoctoral-fellowships\n International Centre for Theoretical Sciences, Tata Institute of\n Fundamental Research (ICTS-TIFR), Bengaluru hosts a vibrant in-house\n postdoctoral program. Founded in 2007, ICTS is a new initiative in\n Indian science. It is conceived to contribute to the growth of\n excellence in the basic sciences through its programs, interactions\n and cross-fertilization between disciplines. ICTS provides a platform\n and infrastructure to organize various activities in theoretical\n natural sciences and mathematics. ICTS has an active in-house research\n program. Current research spans the following broad areas: Complex\n systems: Nonlinear dynamics and Data assimilation, Statistical\n physics, Fluid dynamics and turbulence, Condensed matter physics,\n Biological Physics; Space-time physics: String theory and Quantum\n field theory, Astrophysical relativity; Mathematics: Differential\n geometry, Mathematical physics, Dynamical systems, Data assimilation,\n Monsoon dynamics, Analysis of partial differential equations and\n applications. Other areas under active consideration are cosmology,\n multiscale and complex systems including interfaces with theoretical\n biology, computer science and computational sciences with a strong\n interface to other research areas at ICTS. ICTS invites applications\n for various postdoctoral positions twice every year, once in summer\n and then in fall. Outstanding applicants may be considered for special\n Postdoctoral Prize Fellowships, including the Ashok & Gita Vaish\n Postdoctoral Fellowship that provides an enhanced fellowship along\n with attractive research grants and travel support. Interested\n candidates should apply online. Important Information: • Selection of\n candidates under this hiring cycle will be subject to the availability\n of funding. • This hiring cycle will also provide selected candidates\n with an opportunity to apply for the ANRF National Postdoctoral\n Fellowship (N-PDF) in the subsequent application cycle. Candidates\n selected by ICTS may be considered for institutional endorsement,\n subject to the availability of a faculty mentor at ICTS-TIFR. If the\n N-PDF application is successful, ICTS-TIFR would be pleased to host\n the candidate as a Postdoctoral Fellow for the duration of the\n fellowship tenure. Please note that the NPDF applicant must be an\n Indian citizen and more details about the fellowship are available at\n https://anrfonline.in/ANRF/npdf. • Additionally, ICTS will offer the\n remaining 1 special postdoctoral position supported by the Targeted\n Simons Research Group on Cosmic Magnetism, in the area of Astrophysics\n and Relativity.The positions will focus on the origin, evolution, and\n dynamics of magnetic fields in astrophysical and cosmological systems.\n The expected start date is August 1, 2027. The selected postdocs will\n be part of an International Simons Collaboration, with opportunities\n for interaction across participating institutions. The appointments\n will be for up to three years, renewable annually based on academic\n review. Applicants should apply through the regular ICTS postdoctoral\n application portal for the fall cycle and indicate their interest in\n the Simons Collaboration on Cosmic Magnetism positions in their cover\n letter or research statement. For scientific queries, please contact\n pallavi.bhat@icts.res.in • Applications are also invited for the\n CALIBRE (AI in Biology) Postdoctoral Fellowship, supporting\n interdisciplinary research at the interface of artificial\n intelligence, computational science, and biology. The fellowship is\n for two years, extendable to a third year based on academic review,\n with opportunities to engage in research, teaching, workshops, and\n outreach. Fellows will receive a monthly fellowship of up to Rs.\n 1,25,000 and research/ travel support of up to Rs. 3,00,000 per year.\n Applicants should indicate their interest in CALIBRE by ticking",
    "contact": [],
    "apply_urls": [
     "https://academicjobsonline.org/ajo/jobs/33081/apply"
@@ -21884,10 +21813,10 @@
    "arxiv_categories": [],
    "disciplines": [
     "Biology",
-    "Computer Science",
     "Physics",
     "Immunology",
     "Mathematics",
+    "Computer Science",
     "Computational Biology"
    ],
    "deadline_date": "2026-12-31",
@@ -21933,10 +21862,10 @@
    "arxiv_categories": [],
    "disciplines": [
     "Biology",
-    "Computer Science",
     "Physics",
     "Immunology",
     "Mathematics",
+    "Computer Science",
     "Computational Biology"
    ],
    "deadline_date": "2027-09-16",
@@ -22428,53 +22357,6 @@
    }
   },
   {
-   "id": "ajo:32729",
-   "source": "ajo",
-   "url": "https://academicjobsonline.org/ajo/jobs/32729",
-   "position": "Postdoctoral Positions in Nuclear Theory",
-   "institutions": [
-    "Los Alamos National Laboratory"
-   ],
-   "department": "",
-   "location": "Los Alamos, US",
-   "ranks": [
-    "POSTDOC"
-   ],
-   "regions": [
-    "North America"
-   ],
-   "arxiv_categories": [
-    "nucl-th",
-    "nucl-ex"
-   ],
-   "disciplines": [
-    "Nuclear Theory"
-   ],
-   "deadline_date": "2026-12-14",
-   "end_date": "2026-12-16",
-   "status": "open",
-   "description": "The T-2 group (Nuclear and Particle Physics, Astrophysics and Cosmology)\n in the Theoretical Division at Los Alamos National Laboratory invites\n applications for two-year postdoctoral positions in Nuclear Theory to\n begin in Fall 2027. Candidates are expected to have a Ph.D. in nuclear\n theory or a closely related field by the beginning of the postdoctoral\n appointment (but no earlier than December 2021 per LANL policy). We\n conduct research on a broad set of topics, including effective\n theories of strong and weak interactions, heavy-ion physics and\n physics of the quark-gluon plasma, low-energy phenomenology within and\n beyond the Standard Model, neutrino physics and astrophysics, nuclear\n astrophysics, nuclear structure, perturbative QCD, and quantum few-\n and many-body systems, and quantum computing. Candidates in all these\n areas are strongly encouraged to apply. Scientists in the group\n working in these areas include Joe Carlson, Stefano Gandolfi, Emanuele\n Mereghetti, Duff Neill, Ingo Tews, and Ivan Vitev. We collaborate\n actively with our colleagues in high-energy theory and applied nuclear\n theory in T-2 and have close ties with our colleagues in astrophysics,\n cosmology, condensed matter/quantum information and experimental\n physics. LANL offers Distinguished Postdoctoral Fellowships (Curie,\n Feynman, Hoffman, Oppenheimer) and Director’s funded postdoc positions\n through a lab-wide competitive selection process. Exceptionally well\n qualified candidates, that wish to be considered for these\n Postdoctoral Fellowships, must have all application materials\n submitted by Monday, October 5, 2026. Interested applicants should\n submit their applications (CV, research statement, and list of\n publications) on https://lanl.jobs/ for the opening with Req. Number\n IRC145807 as well as on academicjobsonline.org and arrange to have at\n least three letters of recommendation uploaded on your behalf.\n Applications for group postdoc positions should be submitted by\n Monday, December 14, 2026, for full consideration. For eligibility and\n salary information, please see\n https://www.lanl.gov/careers/career-options/postdoctoral-research/index.php.\n For further information please contact Duff Neill (dneill@lanl.gov) or\n Ingo Tews (itews@lanl.gov).",
-   "contact": [],
-   "apply_urls": [
-    "https://academicjobsonline.org/ajo/jobs/32729/apply"
-   ],
-   "letter_urls": [],
-   "created": "2026-09-16",
-   "first_seen": "2026-12-11",
-   "scores": {
-    "General interest": 0.791,
-    "Dark Matter": 0.887,
-    "Phase Transitions": 0.702,
-    "GW": 0.476
-   },
-   "score": 0.887,
-   "best_topic": "Dark Matter",
-   "why": {
-    "keywords": {},
-    "similarity": 0.936
-   }
-  },
-  {
    "id": "ajo:32720",
    "source": "ajo",
    "url": "https://academicjobsonline.org/ajo/jobs/32720",
@@ -22676,10 +22558,10 @@
    ],
    "disciplines": [
     "Artificial Intelligence",
-    "Computer Science",
     "Physics",
-    "Data Science",
-    "Astrophysics"
+    "Astrophysics",
+    "Computer Science",
+    "Data Science"
    ],
    "deadline_date": "2026-12-15",
    "end_date": "2027-02-28",
@@ -23451,12 +23333,12 @@
    ],
    "disciplines": [
     "Physics",
-    "Particle Physics",
     "Quantum Computing",
     "Quantum Field Theory",
     "Quantum Condensed Matter Theory",
-    "quantum statistical physics",
     "Theoretical Physics",
+    "quantum statistical physics",
+    "Particle Physics",
     "quantum gravity/quantum cosmology",
     "Astroparticle Physics"
    ],
@@ -23502,9 +23384,9 @@
    "arxiv_categories": [],
    "disciplines": [
     "Computational Science",
-    "Interdisciplinary",
     "Physics",
-    "Mathematical and Information Science"
+    "Mathematical and Information Science",
+    "Interdisciplinary"
    ],
    "deadline_date": null,
    "end_date": "2027-02-11",
@@ -23588,11 +23470,11 @@
    ],
    "arxiv_categories": [],
    "disciplines": [
-    "Biology",
     "Computational Science",
-    "Engineering",
+    "Biology",
     "Physics",
     "Mathematical and Information Science",
+    "Engineering",
     "Chemistry",
     "Medical Science",
     "Interdisciplinary Areas"
@@ -23957,8 +23839,8 @@
    ],
    "disciplines": [
     "Chemical Engineering",
-    "Material Science and Engineering",
-    "High Energy Physics"
+    "High Energy Physics",
+    "Material Science and Engineering"
    ],
    "deadline_date": null,
    "end_date": "2027-02-16",
@@ -24096,15 +23978,15 @@
    ],
    "arxiv_categories": [],
    "disciplines": [
-    "Biology",
     "Computational Science",
-    "Interdisciplinary",
     "Other",
-    "Engineering",
-    "Computer Science",
+    "Biology",
     "Physics",
     "Mathematical and Information Science",
+    "Engineering",
+    "Computer Science",
     "Chemistry",
+    "Interdisciplinary",
     "Medical Science"
    ],
    "deadline_date": null,
@@ -24866,7 +24748,10 @@
   "3241795": "2026-12-14",
   "3241787": "2026-12-14",
   "3241699": "2026-12-14",
-  "ajo:33671": "2026-12-14"
+  "ajo:33671": "2026-12-14",
+  "3242186": "2026-12-15",
+  "ajo:33334": "2026-12-15",
+  "ajo:33274": "2026-12-15"
  },
  "settings": {
   "categories": [
@@ -24891,10 +24776,10 @@
   "Phase Transitions",
   "GW"
  ],
- "open_total": 820,
+ "open_total": 818,
  "open_by_source": {
-  "inspire": 389,
-  "ajo": 518
+  "inspire": 388,
+  "ajo": 517
  },
- "generated": "2026-12-14T16:26:06+00:00"
+ "generated": "2026-12-15T12:17:21+00:00"
 }
