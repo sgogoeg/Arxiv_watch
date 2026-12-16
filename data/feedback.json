@@ -318,6 +318,15 @@
     "General interest",
     "GW"
    ]
+  },
+  "2612.21844": {
+   "date": "2026-12-16",
+   "title": "Viscous Dissipation of Gravitational Waves from Cosmic Strings",
+   "abstract": "When gravitational waves (GWs) continuously propagate through a viscous fluid, viscous dissipation heats the fluid, while the GWs lose a corresponding amount of energy. In this study, we develop a method for incorporating the viscous dissipation during GW propagation into the calculation of the GW spectrum from continuously emitting sources. In particular, as an example, we consider neutral hydrogen during the Dark Ages as the dissipative medium and the cosmic strings as the GW source. We further analytically investigate the frequency dependence of the dissipated GW energy spectrum, focusing on the case in which the cosmic string network fully follows the scaling solution in radiation dominant universe, and performed numerical calculations by using the extended VOS model. Although we find that the dissipation effect on GW spectrum is extremely small and difficult to detect in this particular case, our method can be applied to other cosmological epochs, dissipative media, and GW sources, making it a useful framework for systematically investigating GW dissipation in a wide range of cosmological scenarios.",
+   "topics": [
+    "General interest",
+    "GW"
+   ]
   }
  },
  "checked": {
@@ -345,6 +354,7 @@
   "2026-12-09": "2026-12-11",
   "2026-12-10": "2026-12-14",
   "2026-12-11": "2026-12-14",
-  "2026-12-14": "2026-12-15"
+  "2026-12-14": "2026-12-15",
+  "2026-12-15": "2026-12-16"
  }
 }

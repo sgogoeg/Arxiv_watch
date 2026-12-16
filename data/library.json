@@ -75,6 +75,7 @@
   "GW": {
    "topic": null,
    "papers": [
+    "2612.21844",
     "2612.15478",
     "2612.10954",
     "2612.07970",
@@ -1529,6 +1530,29 @@
     "GW"
    ],
    "saved": "2026-12-15"
+  },
+  "2612.21844": {
+   "id": "2612.21844",
+   "title": "Viscous Dissipation of Gravitational Waves from Cosmic Strings",
+   "authors": [
+    "Kazuto Nakamura"
+   ],
+   "abstract": "When gravitational waves (GWs) continuously propagate through a viscous fluid, viscous dissipation heats the fluid, while the GWs lose a corresponding amount of energy. In this study, we develop a method for incorporating the viscous dissipation during GW propagation into the calculation of the GW spectrum from continuously emitting sources. In particular, as an example, we consider neutral hydrogen during the Dark Ages as the dissipative medium and the cosmic strings as the GW source. We further analytically investigate the frequency dependence of the dissipated GW energy spectrum, focusing on the case in which the cosmic string network fully follows the scaling solution in radiation dominant universe, and performed numerical calculations by using the extended VOS model. Although we find that the dissipation effect on GW spectrum is extremely small and difficult to detect in this particular case, our method can be applied to other cosmological epochs, dissipative media, and GW sources, making it a useful framework for systematically investigating GW dissipation in a wide range of cosmological scenarios.",
+   "abs_url": "https://arxiv.org/abs/2612.21844",
+   "pdf_url": "https://arxiv.org/pdf/2612.21844v1",
+   "primary_category": "astro-ph.CO",
+   "categories": [
+    "astro-ph.CO",
+    "gr-qc",
+    "hep-ph"
+   ],
+   "published": "2026-12-14T09:41:48Z",
+   "date": "2026-12-15",
+   "topics": [
+    "General interest",
+    "GW"
+   ],
+   "saved": "2026-12-16"
   }
  }
 }
