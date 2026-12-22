@@ -31,6 +31,7 @@
   "Dark Matter": {
    "topic": null,
    "papers": [
+    "2612.31329",
     "2612.17097",
     "2612.15478",
     "2612.06394",
@@ -52,6 +53,9 @@
   "Phase Transitions": {
    "topic": null,
    "papers": [
+    "2612.31337",
+    "2612.27342",
+    "2612.27476",
     "2612.18791",
     "2612.17097",
     "2612.12486",
@@ -75,6 +79,7 @@
   "GW": {
    "topic": null,
    "papers": [
+    "2612.31140",
     "2612.21844",
     "2612.15478",
     "2612.10954",
@@ -1553,6 +1558,139 @@
     "GW"
    ],
    "saved": "2026-12-16"
+  },
+  "2612.27476": {
+   "id": "2612.27476",
+   "title": "Ultra-Low Nucleation Phase Transitions: Super-Hubble Bubbles and Non-Standard Dynamics",
+   "authors": [
+    "Haibin Chen",
+    "Qiqi Fan",
+    "Yun Jiang"
+   ],
+   "abstract": "Strongly supercooled first-order phase transitions (FOPTs) have attracted considerable interest as potential sources of nanohertz gravitational waves. We identify a distinct regime of ultra-low-nucleation FOPTs, in which bubble nucleation is so strongly suppressed that the nucleation temperature becomes ill-defined and vacuum domination (VD) sets in before bubble collisions. In this regime, the expansion histories inside and outside bubbles differ substantially, leading to nonstandard phase-transition dynamics. We derive the physical false-vacuum volume fraction accounting for this inhomogeneous expansion and find that it can first decrease and then increase, so that apparent percolation does not necessarily imply successful completion. Nevertheless, we demonstrate that the phase transition can complete through the eventual collision of a small number of widely separated bubbles, whose mean separation can exceed the Hubble radius by an order of magnitude in the weak-coupling regime. We further show that reheating after bubble collisions can raise the temperature above the critical temperature, potentially triggering symmetry restoration and a subsequent phase transition. Our results establish ultra-low-nucleation FOPTs as a distinct dynamical regime, characterized by nonstandard completion, nontrivial percolation dynamics, and collision-driven reheating, with potential implications for primordial black hole formation, gravitational-wave production, and other cosmological relics.",
+   "abs_url": "https://arxiv.org/abs/2612.27476",
+   "pdf_url": "https://arxiv.org/pdf/2612.27476v1",
+   "primary_category": "hep-ph",
+   "categories": [
+    "hep-ph"
+   ],
+   "published": "2026-12-16T19:59:52Z",
+   "date": "2026-12-18",
+   "inspire_url": "https://inspirehep.net/literature/3244864",
+   "topics": [
+    "General interest",
+    "Phase Transitions"
+   ],
+   "saved": "2026-12-22"
+  },
+  "2612.27342": {
+   "id": "2612.27342",
+   "title": "Dark Matter from a Second-Order Phase Transition",
+   "authors": [
+    "Edward W. Kolb",
+    "Gio Leone",
+    "Sarunas Verner"
+   ],
+   "abstract": "A stable dark matter scalar $χ$ can obtain a mass from its coupling to a scalar field $φ$ that undergoes a second-order thermal phase transition. If $φ$ tracks its equilibrium minimum through the transition, the condensate contribution to the squared mass of $χ$ switches on linearly at the critical temperature $T_c$, creating $χ$ particles through non-adiabatic mass generation. The $χ$ modes obey the Airy equation, and the yield is set by the momentum scale $k_*^3 = 2m_χ^2H_c$, with $H_c$ the Hubble rate at $T_c$. For example, if $T_c\\sim10^{12}\\,\\mathrm{GeV}$, this would account for dark matter with $m_χ\\sim 10^{8}\\,\\mathrm{GeV}$. Evolving $φ$ numerically from a small displacement that survives reheating, we reproduce the observed dark matter abundance, with nearly $90\\%$ produced in the first roll of $φ$.",
+   "abs_url": "https://arxiv.org/abs/2612.27342",
+   "pdf_url": "https://arxiv.org/pdf/2612.27342v1",
+   "primary_category": "hep-ph",
+   "categories": [
+    "hep-ph",
+    "astro-ph.CO",
+    "gr-qc"
+   ],
+   "published": "2026-12-16T19:00:01Z",
+   "date": "2026-12-18",
+   "inspire_url": "https://inspirehep.net/literature/3244843",
+   "topics": [
+    "General interest",
+    "Dark Matter",
+    "Phase Transitions"
+   ],
+   "saved": "2026-12-22"
+  },
+  "2612.31337": {
+   "id": "2612.31337",
+   "title": "Determination of Bubble Wall Velocity from Entropy Production",
+   "authors": [
+    "Marcela Carena",
+    "Aurora Ireland",
+    "Benoit Laurent",
+    "Tong Ou",
+    "Isaac R. Wang"
+   ],
+   "abstract": "The terminal bubble wall velocity is a key input for predicting the cosmological signatures of first-order phase transitions, but its first-principles determination requires solving the scalar field equation of motion coupled to the Boltzmann equations of the plasma. We generalize the local thermal equilibrium (LTE) approach, in which entropy conservation closes the hydrodynamic system, by requiring instead that the entropy-flux discontinuity across the wall match the entropy produced microscopically by departures from equilibrium. This entropy production vanishes in LTE and is expected to be maximal in the ballistic limit. We compute it in the near-LTE regime with a Chapman-Enskog expansion and interpolate between the two limits using a single relaxation time per species, computed once for a given model. Applied to the $\\mathbb{Z}_2$-symmetric singlet scalar extension of the Standard Model, our method reproduces the wall velocities obtained with the package WallGo with a median difference of 2%, compared with 21% in the LTE approximation. It agrees with WallGo on the existence of a deflagration or hybrid solution for 98.5% of the parameter points, against 62.5% in LTE.",
+   "abs_url": "https://arxiv.org/abs/2612.31337",
+   "pdf_url": "https://arxiv.org/pdf/2612.31337v1",
+   "primary_category": "hep-ph",
+   "categories": [
+    "hep-ph",
+    "astro-ph.CO"
+   ],
+   "published": "2026-12-18T18:50:58Z",
+   "date": "2026-12-21",
+   "inspire_url": "https://inspirehep.net/literature/3245946",
+   "topics": [
+    "General interest",
+    "Phase Transitions"
+   ],
+   "saved": "2026-12-22"
+  },
+  "2612.31140": {
+   "id": "2612.31140",
+   "title": "An upper bound on soft gravitational wave emission from the early Universe thermal plasma",
+   "authors": [
+    "Satyanarayan Mukhopadhyay"
+   ],
+   "abstract": "There has been significant progress in the computation of the cosmic gravitational wave background (CGWB) emitted by the standard model (SM) plasma. For every additional degree of freedom beyond the SM undergoing scatterings in the early Universe thermal bath, we obtain an upper bound on the soft gravitational radiation contribution to the CGWB. This follows from the application of the universal leading soft graviton theorem by Weinberg, in conjunction with the general upper bound on the corresponding hard process $S$-matrix elements from partial wave unitarity. Taking an example of high energy elastic scattering between a scalar particle pair, we apply this bound to estimate the upper envelope of its soft contribution to the CGWB, along with its spectral features and implications for the so-called $N_{\\rm eff}$ parameter.",
+   "abs_url": "https://arxiv.org/abs/2612.31140",
+   "pdf_url": "https://arxiv.org/pdf/2612.31140v1",
+   "primary_category": "hep-ph",
+   "categories": [
+    "hep-ph",
+    "astro-ph.CO"
+   ],
+   "published": "2026-12-18T16:50:10Z",
+   "date": "2026-12-21",
+   "inspire_url": "https://inspirehep.net/literature/3245877",
+   "topics": [
+    "General interest"
+   ],
+   "saved": "2026-12-22"
+  },
+  "2612.31329": {
+   "id": "2612.31329",
+   "title": "Searching for Ultralight Dark Matter with Pulsar Timing Correlations as a Smoking Gun",
+   "authors": [
+    "Yonghao Liu",
+    "Boris Goncharov",
+    "Tao Liu",
+    "Jing Ren",
+    "Zu-Cheng Chen",
+    "Shi Dai",
+    "Qing-Guo Huang",
+    "Ximeng Li",
+    "Jun-Chen Wang",
+    "Yu-Mei Wu"
+   ],
+   "abstract": "We present the first dedicated search for pulsar auto- and cross-correlations induced by ultralight axion-like dark matter (ALDM) in timing, using the third data release of the Parkes Pulsar Timing Array (PTA) program. Pulsar correlations capture the spatial and temporal coherence of the macroscopic ALDM wave field, offering a powerful diagnostic to separate genuine signals from noise. We validate our new methodology with mock analysis. For the Parkes data, we find no evidence of ALDM correlations and establish limits which begin to exclude ALDM as the entirety of the local dark matter at 95% credibility for the low mass regime.",
+   "abs_url": "https://arxiv.org/abs/2612.31329",
+   "pdf_url": "https://arxiv.org/pdf/2612.31329v1",
+   "primary_category": "astro-ph.CO",
+   "categories": [
+    "astro-ph.CO",
+    "astro-ph.HE",
+    "hep-ph"
+   ],
+   "published": "2026-12-18T18:48:14Z",
+   "date": "2026-12-21",
+   "inspire_url": "https://inspirehep.net/literature/3245955",
+   "topics": [
+    "General interest",
+    "GW"
+   ],
+   "saved": "2026-12-22"
   }
  }
 }
