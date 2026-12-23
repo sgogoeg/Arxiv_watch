@@ -381,6 +381,16 @@
     "General interest",
     "GW"
    ]
+  },
+  "2612.37732": {
+   "date": "2026-12-23",
+   "title": "On the naturalness of gravitational waves from strong first-order phase transitions",
+   "abstract": "Strong and slow first-order phase transitions in the early universe can produce a stochastic gravitational-wave background within reach of the Laser Interferometer Space Antenna (LISA). Applying a modified version of Wilson's naturalness criterion to the Abelian Higgs model, we find that naturalness is progressively lost as the transition becomes strong enough to be observed by LISA. Conversely, the large sensitivity to the model parameters that renders such a signal unnatural implies that its detection would allow one to determine a combination of these parameters with high precision. Along the way, using an effective theory for strong transitions, we derive the gauge-invariant effective potential and the nucleation rate at next-to-next-to-leading order.",
+   "topics": [
+    "General interest",
+    "Phase Transitions",
+    "GW"
+   ]
   }
  },
  "checked": {
@@ -413,6 +423,7 @@
   "2026-12-16": "2026-12-22",
   "2026-12-17": "2026-12-22",
   "2026-12-18": "2026-12-22",
-  "2026-12-21": "2026-12-22"
+  "2026-12-21": "2026-12-22",
+  "2026-12-23": "2026-12-23"
  }
 }

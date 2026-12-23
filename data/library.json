@@ -53,6 +53,7 @@
   "Phase Transitions": {
    "topic": null,
    "papers": [
+    "2612.37732",
     "2612.31337",
     "2612.27342",
     "2612.27476",
@@ -1691,6 +1692,32 @@
     "GW"
    ],
    "saved": "2026-12-22"
+  },
+  "2612.37732": {
+   "id": "2612.37732",
+   "title": "On the naturalness of gravitational waves from strong first-order phase transitions",
+   "authors": [
+    "Fabio Bernardo",
+    "Andrea Ianniccari",
+    "Antonio Junior Iovino",
+    "Philipp Schicho"
+   ],
+   "abstract": "Strong and slow first-order phase transitions in the early universe can produce a stochastic gravitational-wave background within reach of the Laser Interferometer Space Antenna (LISA). Applying a modified version of Wilson's naturalness criterion to the Abelian Higgs model, we find that naturalness is progressively lost as the transition becomes strong enough to be observed by LISA. Conversely, the large sensitivity to the model parameters that renders such a signal unnatural implies that its detection would allow one to determine a combination of these parameters with high precision. Along the way, using an effective theory for strong transitions, we derive the gauge-invariant effective potential and the nucleation rate at next-to-next-to-leading order.",
+   "abs_url": "https://arxiv.org/abs/2612.37732",
+   "pdf_url": "https://arxiv.org/pdf/2612.37732v1",
+   "primary_category": "hep-ph",
+   "categories": [
+    "hep-ph",
+    "astro-ph.CO"
+   ],
+   "published": "2026-12-22T18:56:59Z",
+   "date": "2026-12-23",
+   "topics": [
+    "General interest",
+    "Phase Transitions",
+    "GW"
+   ],
+   "saved": "2026-12-23"
   }
  }
 }

@@ -144,6 +144,29 @@
     "hep-th"
    ],
    "starred": "2026-12-22"
+  },
+  "3246543": {
+   "id": "3246543",
+   "source": "inspire",
+   "url": "https://inspirehep.net/jobs/3246543",
+   "position": "Doctoral Supervision in Particle Physics, Astroparticles and Cosmology",
+   "institutions": [
+    "Madrid, IFT",
+    "Madrid, Autonoma U."
+   ],
+   "ranks": [
+    "PHD"
+   ],
+   "regions": [
+    "Europe"
+   ],
+   "deadline_date": "2027-01-12",
+   "arxiv_categories": [
+    "hep-ph",
+    "astro-ph",
+    "hep-th"
+   ],
+   "starred": "2026-12-23"
   }
  },
  "dismissed": {
@@ -203,6 +226,10 @@
   "3246013": "2026-12-22",
   "3246015": "2026-12-22",
   "3246059": "2026-12-22",
+  "3246521": "2026-12-23",
+  "3246527": "2026-12-23",
+  "3246532": "2026-12-23",
+  "3246563": "2026-12-23",
   "ajo:31847": "2026-12-14",
   "ajo:31848": "2026-12-14",
   "ajo:33421": "2026-12-14",
