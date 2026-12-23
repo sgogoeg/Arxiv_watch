@@ -481,10 +481,18 @@ button.cal-cell:hover { border-color: var(--ink); }
 .dup-meta { font-size: 13px; color: var(--dim); }
 .dup-empty { padding: 10px 6px; }
 .dup-form .form-actions { position: sticky; bottom: -18px; margin: 0 -18px -18px; padding: 12px 18px; background: var(--face); border-top: 1px solid var(--rule); }
+/* Application tracker: status next to Track, notes under the actions. */
+.job-status { font-size: 13px; padding: 3px 6px; margin: 0 4px; width: auto; min-width: 0; }
+.job-note textarea { display: block; width: 100%; max-width: 72ch; margin-top: 4px; resize: vertical; }
+details.job-note p.small { font-size: 12px; }
+.job-stat .btn { margin-left: 10px; }
 /* Phones: the title already opens the posting, so the source link gives way and the actions keep one row. */
 @media (max-width: 640px) {
   .job .act-links .src-link { display: none; }
   .job .act { padding-left: 6px; padding-right: 6px; }
+  /* Tracked: the lit star next to the status select says it; the word stays for screen readers. */
+  .job .act.on .act-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .job-status { margin: 0 2px; }
 }
 .check-grid { display: flex; flex-wrap: wrap; gap: 4px 14px; }
 .check-grid label.check { display: inline-flex; flex-direction: row; align-items: center; gap: 6px; margin: 0; }
