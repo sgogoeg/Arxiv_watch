@@ -552,7 +552,7 @@
    ],
    "deadline_date": "2027-01-06",
    "status": "open",
-   "description": "The INFN Section of Florence invites applications for a research position (Incarico di Ricerca) focused on the development and implementation of quantum algorithms for data analysis in the LHCb experiment at CERN.\n\nThe successful candidate will contribute to research activities exploring the potential of quantum computing for high-energy physics, with particular emphasis on the development of quantum algorithms and their application to LHCb data analysis.\n\nThe main activities will include:\n• Definition and development of quantum algorithms for the analysis of LHCb experimental data.\n• Design and implementation of quantum software using quantum computing frameworks such as Qiskit and PyQuil.\n• Execution and testing of quantum algorithms on real quantum computing hardware.\n• Performance evaluation and investigation of potential applications of quantum computing to high-energy physics.\nThe research will provide an opportunity to work at the intersection of particle physics, quantum information and advanced computing, within the LHCb collaboration and the quantum computing research activities at INFN.\n\nFurther information about the position and application procedures is available at:\n\nJob announcement:\nhttps://jobs.dsi.infn.it/dettagli_job.php?id=4794\nOnline application:\nhttps://reclutamento.dsi.infn.it/?GODIVA_AUTH_TOKEN=610b62a0-7fe2-4c77-b0a8-b88cdf7e7693#!bandi/INCARICHI",
+   "description": "The INFN Section of Florence invites applications for a 2-years research position (Incarico di Ricerca) focused on the development and implementation of quantum algorithms for data analysis in the LHCb experiment at CERN.\n\nThe successful candidate will contribute to research activities exploring the potential of quantum computing for high-energy physics, with particular emphasis on the development of quantum algorithms and their application to LHCb data analysis.\n\nThe main activities will include:\n• Definition and development of quantum algorithms for the analysis of LHCb experimental data.\n• Design and implementation of quantum software using quantum computing frameworks such as Qiskit and PyQuil.\n• Execution and testing of quantum algorithms on real quantum computing hardware.\n• Performance evaluation and investigation of potential applications of quantum computing to high-energy physics.\nThe research will provide an opportunity to work at the intersection of particle physics, quantum information and advanced computing, within the LHCb collaboration and the quantum computing research activities at INFN.\n\nFurther information about the position and application procedures is available at:\n\nJob announcement:\nhttps://jobs.dsi.infn.it/dettagli_job.php?id=4794\nOnline application:\nhttps://reclutamento.dsi.infn.it/?GODIVA_AUTH_TOKEN=610b62a0-7fe2-4c77-b0a8-b88cdf7e7693#!bandi/INCARICHI",
    "contact": [
     "Lorenzo Sestini"
    ],
@@ -15644,6 +15644,41 @@
    }
   },
   {
+   "id": "ajo:33741",
+   "source": "ajo",
+   "url": "https://academicjobsonline.org/ajo/jobs/33741",
+   "position": "postdoc in cosmology",
+   "institutions": [
+    "Ariel University"
+   ],
+   "department": "Physics",
+   "location": "Ariel, IL",
+   "ranks": [
+    "POSTDOC"
+   ],
+   "regions": [
+    "Middle East"
+   ],
+   "arxiv_categories": [
+    "astro-ph",
+    "gr-qc"
+   ],
+   "disciplines": [
+    "Physics"
+   ],
+   "deadline_date": "2027-03-31",
+   "end_date": "2027-05-02",
+   "status": "open",
+   "description": "POSTDOCTORAL POSITION IN COSMOLOGY (ARIEL UNIVERSITY) POSITION DETAILS\n Position title: Postdoctoral Position in Cosmology: The Dark Sector\n Beyond LCDM Position type: Postdoctoral Subject area: Cosmology /\n Astrophysics / Theoretical physics Location: Department of Physics,\n Ariel University, Israel Starting date: July 2027 (flexible) Deadline:\n 15 February 2027 (review continues until the position is filled)\n Contact: Dr. Tal Abadi, taladi@ariel.ac.il APPLICATION MATERIALS\n (upload slots) 1. Cover letter (required; one page) 2. CV with\n publication list (required) 3. Research statement (required; up to\n three pages) 4. Selected papers and contributions (required; 2-3\n papers with links, with the applicant's own contribution to each)\n References: names and contact details of 2-3 referees. No\n recommendation letters at submission; letters will be requested from\n shortlisted candidates only. Additional questions (if available):\n earliest possible start date; where the applicant saw the\n advertisement. DESCRIPTION Postdoctoral Position in Cosmology: The\n Dark Sector Beyond ΛCDM Department of Physics, Ariel University,\n Israel The newly established cosmology group of Dr. Tal Abadi in the\n Department of Physics at Ariel University invites applications for a\n postdoctoral position in theoretical and phenomenological cosmology.\n The preferred start date is July 2027, with some flexibility. The\n group The group studies physics beyond ΛCDM, with a focus on the dark\n sector: what current and upcoming data can tell us about dark energy\n and dark matter, and how to distinguish physically different models\n that leave similar imprints on the expansion of the Universe. Current\n interests include dynamical dark energy and interactions in the dark\n sector, the sound horizon and the Hubble tension, and the signatures\n of non-standard dark-sector physics in the growth of large-scale\n structure. The position The postdoc will develop an independent\n research line within or alongside these themes and will collaborate\n closely with the PI on joint projects. As the first member of the\n group, they will help shape its research directions, co-supervise MSc\n and PhD projects as graduate students join, and take part in preparing\n grant proposals. The position has no teaching duties. The appointment\n is for two years, with the possibility of extension subject to funding\n and performance. Requirements - A PhD in physics, astrophysics or a\n closely related field, awarded within the five years preceding the\n start date. Candidates expecting to complete their PhD before the\n start date are welcome to apply. - A research record in cosmology.\n Desirable - Research experience in dark-energy or dark-sector physics\n beyond ΛCDM. - Hands-on experience with Boltzmann codes and\n cosmological parameter inference using current data. - Experience in\n large-scale structure, for example N-body simulations, nonlinear\n modelling or weak lensing. - Interest in collaborative research and in\n mentoring graduate students. We offer - A competitive stipend,\n commensurate with experience. - Dedicated computing resources and\n access to the university's high-performance computing cluster. -\n Support for conference travel and access to AI research tools. -\n Logistical support with relocation (visa, insurance, etc.) from the\n university's international unit. How to apply Please submit the\n documents requested on this page: a one-page cover letter (including\n your earliest possible start date and where you saw this\n advertisement), a CV with a publication list, a research statement of\n up to three pages (past research, plans, and how they relate to the\n group's interests), and a short document listing two or three selected\n papers (with links), each with a description of your own contribution.\n Please also give the names and contact details of two or three\n referees. Recommendation letters will be requested from shortlisted\n candidates only. Applications received by 15 February 2027 w",
+   "contact": [],
+   "apply_urls": [
+    "https://academicjobsonline.org/ajo/jobs/33741/apply"
+   ],
+   "letter_urls": [],
+   "created": "2026-12-23",
+   "first_seen": "2026-12-23"
+  },
+  {
    "id": "ajo:33739",
    "source": "ajo",
    "url": "https://academicjobsonline.org/ajo/jobs/33739",
@@ -16787,11 +16822,11 @@
     "hep-ex"
    ],
    "disciplines": [
+    "Applied Physics",
     "Astronomy",
     "Computer Science",
-    "Applied Physics",
-    "Neuroscience",
     "Electrical Engineering",
+    "Neuroscience",
     "Physics",
     "Particle Physics"
    ],
@@ -19055,8 +19090,8 @@
    ],
    "arxiv_categories": [],
    "disciplines": [
-    "Computer Science",
     "Theoretical Physics",
+    "Computer Science",
     "Physics"
    ],
    "deadline_date": "2027-01-01",
@@ -19990,8 +20025,8 @@
    "disciplines": [
     "Condensed Matter and Statistical Physics",
     "Astrophysics",
-    "Computer Science",
     "Biophysics",
+    "Computer Science",
     "Probability",
     "Mathematical Physics",
     "String Theory and Mathematical Physics",
@@ -20778,9 +20813,9 @@
    ],
    "arxiv_categories": [],
    "disciplines": [
+    "Computational Biology",
     "Biology",
     "Computer Science",
-    "Computational Biology",
     "Immunology",
     "Mathematics",
     "Physics"
@@ -20827,9 +20862,9 @@
    ],
    "arxiv_categories": [],
    "disciplines": [
+    "Computational Biology",
     "Biology",
     "Computer Science",
-    "Computational Biology",
     "Immunology",
     "Mathematics",
     "Physics"
@@ -21157,8 +21192,8 @@
     "nucl-ex"
    ],
    "disciplines": [
-    "Biology",
     "Chemistry and Biochemistry",
+    "Biology",
     "Physics"
    ],
    "deadline_date": null,
@@ -21204,8 +21239,8 @@
     "nucl-ex"
    ],
    "disciplines": [
-    "Physics",
-    "Chemistry"
+    "Chemistry",
+    "Physics"
    ],
    "deadline_date": null,
    "end_date": "2027-03-18",
@@ -22026,12 +22061,12 @@
    ],
    "arxiv_categories": [],
    "disciplines": [
-    "Biology",
     "Computational Science",
     "Engineering",
     "Mathematical and Information Science",
-    "Physics",
+    "Biology",
     "Chemistry",
+    "Physics",
     "Medical Science",
     "Interdisciplinary Areas"
    ],
@@ -22395,8 +22430,8 @@
    ],
    "disciplines": [
     "Material Science and Engineering",
-    "High Energy Physics",
-    "Chemical Engineering"
+    "Chemical Engineering",
+    "High Energy Physics"
    ],
    "deadline_date": null,
    "end_date": "2027-02-16",
@@ -22485,15 +22520,15 @@
    ],
    "arxiv_categories": [],
    "disciplines": [
-    "Biology",
     "Computational Science",
     "Other",
     "Engineering",
-    "Computer Science",
     "Mathematical and Information Science",
+    "Biology",
+    "Computer Science",
+    "Chemistry",
     "Physics",
     "Interdisciplinary",
-    "Chemistry",
     "Medical Science"
    ],
    "deadline_date": null,
@@ -23336,7 +23371,8 @@
   "3246522": "2026-12-23",
   "3246521": "2026-12-23",
   "3246134": "2026-12-23",
-  "ajo:33739": "2026-12-23"
+  "ajo:33739": "2026-12-23",
+  "ajo:33741": "2026-12-23"
  },
  "settings": {
   "categories": [
@@ -23363,8 +23399,8 @@
  ],
  "open_total": 808,
  "open_by_source": {
-  "inspire": 373,
-  "ajo": 510
+  "inspire": 372,
+  "ajo": 511
  },
- "generated": "2026-12-23T08:00:12+00:00"
+ "generated": "2026-12-23T15:59:42+00:00"
 }
