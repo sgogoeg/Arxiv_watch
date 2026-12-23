@@ -261,6 +261,23 @@
     ],
     "inspire_url": "https://inspirehep.net/literature/3214395"
    }
+  ],
+  "Oscar Zapata": [
+   {
+    "id": "2612.37160",
+    "title": "One-loop scotogenic models with a $\\mathbb{Z}_N$ symmetry",
+    "authors": [
+     "Carlos E. Yaguna",
+     "Óscar Zapata"
+    ],
+    "date": "2026-12-23",
+    "abs_url": "https://arxiv.org/abs/2612.37160",
+    "pdf_url": "https://arxiv.org/pdf/2612.37160v1",
+    "abstract": "Neutrino masses and dark matter are two of the clearest indications of physics beyond the Standard Model. Scotogenic models account for both: neutrino masses are generated radiatively by new particles that are charged under a symmetry, which also stabilizes the dark matter. We classify one-loop scotogenic models for Majorana neutrino masses in which this symmetry is an unbroken $\\Z{N}$, with $3\\le N\\le8$, instead of the usual $\\Z2$, and the new fields are up to five $SU(2)$ singlets and doublets. We find 378 field contents with viable dark matter; with one copy of each field, 212 of them give at least two massive neutrinos. Unlike a $\\Z2$, a $\\Z{N}$ allows neutrino masses to arise from loops with Dirac fermions, in which the $\\Z{N}$ charge flows unbroken around the loop. For odd $N$ this is the only possibility, and with one copy of each field it leaves the lightest neutrino massless at one loop. The dark sector displays features that a single $\\Z2$ does not allow: in most models the dark matter necessarily contains a particle that does not take part in neutrino masses, many models have semi-annihilations that produce a monochromatic neutrino, and up to four dark matter particles can be stable. We give benchmark models for each $N$ and the complete catalog, with the main features of each model, also as an interactive file. To our knowledge, most of these models have not been studied before, so the catalog provides a starting point for exploring new scenarios that link neutrino masses and dark matter.",
+    "categories": [
+     "hep-ph"
+    ]
+   }
   ]
  },
  "backfilled": [
