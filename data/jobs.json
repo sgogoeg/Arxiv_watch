@@ -1,6 +1,47 @@
 {
  "jobs": [
   {
+   "id": "3247873",
+   "source": "inspire",
+   "url": "https://inspirehep.net/jobs/3247873",
+   "position": "Study of the ATLAS trigger for Long Lived Particle",
+   "institutions": [
+    "Tel Aviv U."
+   ],
+   "ranks": [
+    "POSTDOC"
+   ],
+   "regions": [
+    "Middle East"
+   ],
+   "arxiv_categories": [
+    "hep-ex"
+   ],
+   "deadline_date": "2027-05-31",
+   "status": "open",
+   "description": "The ATLAS group at Tel Aviv University invites applications for a postdoctoral research position on Level-1 calorimeter triggers for neutral long-lived particles (LLPs). The position is for two years.\n\nThe successful candidate will lead the development of trigger selections for LLPs that decay inside the ATLAS calorimeters. The work combines physics studies, machine learning and the design of algorithms that can run in L1 trigger firmware. The candidate will be based at TAU and will work within the ATLAS LLP and Trigger communities.\nScientific context\n\nMany extensions of the Standard Model predict neutral particles that live long enough to travel metres before they decay. Examples include hidden-sector scalars produced in Higgs boson decays (H → SS). When such a particle decays inside the electromagnetic or hadronic calorimeter, it leaves a distinctive jet. The jet has no tracks, very little energy in the front calorimeter layers, a large hadronic-to-electromagnetic energy ratio, and energy that arrives late.\n\nThese signatures can only be studied if the events are recorded, and the first decision is taken by the Level-1 trigger. Current triggers rely on large transverse-energy thresholds. These work for heavy parents, but they lose most of the signal for light scalars, whose calorimeter deposits are softer than those of ordinary QCD jets.\n\nOur recent emulation studies show that L1 can recover this signal using the longitudinal shape of the shower rather than its energy:\n• the fraction of energy in the presampler and first EM layer, and the HAD/EM ratio, separate LLP decays from dijet background, for scalar masses from 35 to 150 GeV;\n• adding hadronic depth segmentation and timing, which are candidate inputs for the Phase-II upgrade, roughly doubles the efficiency for decays in the ECal;\n• a small convolutional neural network on depth-resolved tower images gives the best trigger across masses.\n\nThe position will turn these results into a trigger strategy for ATLAS.\nResearch programme\n\nThe programme has four connected parts. The candidate will lead at least two of them and help shape the others.\n• Realistic trigger emulation. Move the current cluster-based emulation to the real L1 inputs (trigger towers and jFEX/gFEX objects in Run 3; the Phase-II Global Trigger inputs). Measure rates against a complete background, including low-pT jet slices, minimum bias and high pileup.\n• Machine-learning selections. Develop and compare boosted decision trees, MLPs and CNNs on RoI images. Focus on selections that work for many LLP masses and lifetimes at once, and that do not rely on the energy scale.\n• Firmware-ready algorithms. Reduce the best networks for FPGA deployment through quantisation-aware training, pruning and hls4ml. Assess latency and resource use against the L1 budget, together with the trigger hardware experts.\n• Physics reach. Turn trigger efficiencies into sensitivity to H → SS and other benchmark models. Define the upgrade inputs (HAD depth, timing) that maximise the reach, as input to the Phase-II trigger design.\n\nThe candidate is also expected to take part in an ATLAS LLP physics analysis that uses data recorded with these triggers.\n\nResponsibilities\n• Lead the LLP calorimeter-trigger studies and present them in the relevant ATLAS trigger, upgrade and exotics meetings.\n• Develop and maintain the trigger emulation and ML training software, in a form other group members can reuse.\n• Contribute to ATLAS operations or detector work, for example L1Calo or trigger on-call shifts, as required for ATLAS authorship.\n• Co-supervise PhD and MSc students working on the project.\n• Publish the results in ATLAS internal notes, public notes and peer-reviewed papers, and present them at international conferences.\n\nQualifications\nRequired\n• A PhD in experimental particle physics, or one to be completed before the start date.\n• Experience with collider data analysis, preferably at the LHC.\n• Good programming skills in Python and/or C++, and",
+   "contact": [
+    "Benhammou, Yan"
+   ],
+   "apply_urls": [],
+   "letter_urls": [],
+   "created": "2026-12-24",
+   "also": [],
+   "first_seen": "2026-12-25",
+   "scores": {
+    "General interest": 0.094,
+    "Dark Matter": 0.164,
+    "Phase Transitions": 0.084,
+    "GW": 0.262
+   },
+   "score": 0.262,
+   "best_topic": "GW",
+   "why": {
+    "keywords": {},
+    "similarity": 0.909
+   }
+  },
+  {
    "id": "3247476",
    "source": "inspire",
    "url": "https://inspirehep.net/jobs/3247476",
@@ -47,12 +88,12 @@
    ],
    "first_seen": "2026-12-24",
    "scores": {
-    "General interest": 0.402,
-    "Dark Matter": 0.341,
-    "Phase Transitions": 0.459,
-    "GW": 0.602
+    "General interest": 0.403,
+    "Dark Matter": 0.342,
+    "Phase Transitions": 0.458,
+    "GW": 0.601
    },
-   "score": 0.602,
+   "score": 0.601,
    "best_topic": "GW",
    "why": {
     "keywords": {},
@@ -91,12 +132,12 @@
    "also": [],
    "first_seen": "2026-12-24",
    "scores": {
-    "General interest": 0.161,
+    "General interest": 0.164,
     "Dark Matter": 0.239,
     "Phase Transitions": 0.2,
-    "GW": 0.41
+    "GW": 0.409
    },
-   "score": 0.41,
+   "score": 0.409,
    "best_topic": "GW",
    "why": {
     "keywords": {},
@@ -133,7 +174,7 @@
    "also": [],
    "first_seen": "2026-12-24",
    "scores": {
-    "General interest": 0.714,
+    "General interest": 0.712,
     "Dark Matter": 0.853,
     "Phase Transitions": 0.798,
     "GW": 0.714
@@ -178,10 +219,10 @@
    "scores": {
     "General interest": 0.767,
     "Dark Matter": 0.72,
-    "Phase Transitions": 0.79,
-    "GW": 0.547
+    "Phase Transitions": 0.789,
+    "GW": 0.546
    },
-   "score": 0.79,
+   "score": 0.789,
    "best_topic": "Phase Transitions",
    "why": {
     "keywords": {},
@@ -219,12 +260,12 @@
    "also": [],
    "first_seen": "2026-12-24",
    "scores": {
-    "General interest": 0.614,
-    "Dark Matter": 0.322,
-    "Phase Transitions": 0.349,
-    "GW": 0.649
+    "General interest": 0.613,
+    "Dark Matter": 0.323,
+    "Phase Transitions": 0.35,
+    "GW": 0.648
    },
-   "score": 0.649,
+   "score": 0.648,
    "best_topic": "GW",
    "why": {
     "keywords": {},
@@ -265,9 +306,9 @@
    "also": [],
    "first_seen": "2026-12-24",
    "scores": {
-    "General interest": 0.876,
+    "General interest": 0.875,
     "Dark Matter": 0.955,
-    "Phase Transitions": 0.884,
+    "Phase Transitions": 0.883,
     "GW": 0.845
    },
    "score": 0.955,
@@ -358,9 +399,9 @@
    "also": [],
    "first_seen": "2026-12-24",
    "scores": {
-    "General interest": 0.563,
-    "Dark Matter": 0.449,
-    "Phase Transitions": 0.173,
+    "General interest": 0.562,
+    "Dark Matter": 0.448,
+    "Phase Transitions": 0.174,
     "GW": 0.861
    },
    "score": 0.861,
@@ -409,12 +450,12 @@
    "also": [],
    "first_seen": "2026-12-23",
    "scores": {
-    "General interest": 0.455,
+    "General interest": 0.456,
     "Dark Matter": 0.235,
     "Phase Transitions": 0.337,
     "GW": 0.188
    },
-   "score": 0.455,
+   "score": 0.456,
    "best_topic": "General interest",
    "why": {
     "keywords": {},
@@ -460,12 +501,12 @@
    "also": [],
    "first_seen": "2026-12-23",
    "scores": {
-    "General interest": 0.51,
-    "Dark Matter": 0.555,
-    "Phase Transitions": 0.435,
-    "GW": 0.314
+    "General interest": 0.509,
+    "Dark Matter": 0.554,
+    "Phase Transitions": 0.434,
+    "GW": 0.317
    },
-   "score": 0.555,
+   "score": 0.554,
    "best_topic": "Dark Matter",
    "why": {
     "keywords": {},
@@ -490,9 +531,9 @@
     "hep-ph",
     "hep-th"
    ],
-   "deadline_date": "2026-12-24",
+   "deadline_date": "2027-01-06",
    "status": "open",
-   "description": "I would like to invite applications from motivated students interested in pursuing a PhD in Theoretical Particle Physics at the Department of Physics, Aliah University, Kolkata, India. There is also a possibility of extending the application deadline by one week.\n\nResearch areas include:\n• Dark Matter phenomenology and cosmology\n• Neutrino mass models and phenomenology\n• Inflation and early Universe cosmology\n• Baryogenesis and leptogenesis\n• Beyond the Standard Model (BSM) physics\nThe research group has active collaborations with several research groups and scientists across Europe and Asia, including:\n• Prof. Sandhya Choubey (KTH Royal Institute of Technology, Stockholm, Sweden)\n• Prof. Laura Covi (University of Göttingen, Germany)\n• Prof. Hyun Min Lee (Chung-Ang University, Seoul, South Korea)\n• Prof. Giorgio Arcadi (University of Messina, Italy)\n• Dr Jinsu Kim (Shanghai U. Sci. Tech.)\n• Dr Jongkuk Kim (Kangwon National University, Korea)\nThe group also maintains collaborations with researchers at several institutions in India.\n\nStudents with their own fellowships (CSIR-UGC NET-JRF, GATE, INSPIRE, or other recognised funding schemes) are particularly encouraged to apply.\n\nInterested candidates are welcome to contact me for further information regarding research opportunities and potential PhD supervision.\n\nVisit the Aliah University Admission Portal and select “Online Application for Admission” to submit your application.\n\nPlease carefully review the eligibility criteria before proceeding with the application. More Information: https://aliah.ac.in/doctoral-admission-2026-27\n\nFor more information about the Department of Physics, Aliah University, including its academic programmes and research activities, please visit the Department of Physics website.",
+   "description": "I would like to invite applications from motivated students interested in pursuing a PhD in Theoretical Particle Physics at the Department of Physics, Aliah University, Kolkata, India. \n\nResearch areas include:\n• Dark Matter phenomenology and cosmology\n• Neutrino mass models and phenomenology\n• Inflation and early Universe cosmology\n• Baryogenesis and leptogenesis\n• Beyond the Standard Model (BSM) physics\nThe research group has active collaborations with several research groups and scientists across Europe and Asia, including:\n• Prof. Sandhya Choubey (KTH Royal Institute of Technology, Stockholm, Sweden)\n• Prof. Laura Covi (University of Göttingen, Germany)\n• Prof. Hyun Min Lee (Chung-Ang University, Seoul, South Korea)\n• Prof. Giorgio Arcadi (University of Messina, Italy)\n• Dr Jinsu Kim (Shanghai U. Sci. Tech.)\n• Dr Jongkuk Kim (Kangwon National University, Korea)\nThe group also maintains collaborations with researchers at several institutions in India.\n\nStudents with their own fellowships (CSIR-UGC NET-JRF, GATE, INSPIRE, or other recognised funding schemes) are particularly encouraged to apply.\n\nInterested candidates are welcome to contact me for further information regarding research opportunities and potential PhD supervision.\n\nVisit the Aliah University Admission Portal and select “Online Application for Admission” to submit your application.\n\nPlease carefully review the eligibility criteria before proceeding with the application. More Information: https://aliah.ac.in/doctoral-admission-2026-27\n\nFor more information about the Department of Physics, Aliah University, including its academic programmes and research activities, please visit the Department of Physics website.",
    "contact": [
     "Khan, Sarif"
    ],
@@ -502,12 +543,12 @@
    "also": [],
    "first_seen": "2026-12-23",
    "scores": {
-    "General interest": 0.843,
-    "Dark Matter": 0.953,
-    "Phase Transitions": 0.959,
-    "GW": 0.712
+    "General interest": 0.871,
+    "Dark Matter": 0.947,
+    "Phase Transitions": 0.965,
+    "GW": 0.695
    },
-   "score": 0.959,
+   "score": 0.965,
    "best_topic": "Phase Transitions",
    "why": {
     "keywords": {},
@@ -555,12 +596,12 @@
    "also": [],
    "first_seen": "2026-12-23",
    "scores": {
-    "General interest": 0.857,
+    "General interest": 0.855,
     "Dark Matter": 0.814,
-    "Phase Transitions": 0.835,
-    "GW": 0.629
+    "Phase Transitions": 0.834,
+    "GW": 0.628
    },
-   "score": 0.857,
+   "score": 0.855,
    "best_topic": "General interest",
    "why": {
     "keywords": {},
@@ -607,10 +648,10 @@
    ],
    "first_seen": "2026-12-23",
    "scores": {
-    "General interest": 0.6,
+    "General interest": 0.599,
     "Dark Matter": 0.8,
-    "Phase Transitions": 0.48,
-    "GW": 0.451
+    "Phase Transitions": 0.479,
+    "GW": 0.45
    },
    "score": 0.8,
    "best_topic": "Dark Matter",
@@ -662,7 +703,7 @@
     "General interest": 0.998,
     "Dark Matter": 0.671,
     "Phase Transitions": 0.763,
-    "GW": 0.533
+    "GW": 0.532
    },
    "score": 0.998,
    "best_topic": "General interest",
@@ -692,9 +733,9 @@
     "nucl-th",
     "quant-ph"
    ],
-   "deadline_date": "2026-12-24",
+   "deadline_date": "2027-01-06",
    "status": "open",
-   "description": "The Department of Physics, Aliah University, Kolkata, invites applications (the deadline may be extended by one week) from motivated and enthusiastic students interested in pursuing doctoral research in various areas of theoretical and experimental physics.\n\nFor further information about the research areas, please visit the departmental webpage: https://aliah.ac.in/department/physics\n\nFor further information and research-related enquiries, please write to mhossain.phys@aliah.ac.in.\n\nLog in to the Aliah University Admission Portal https://aums.aliah.ac.in/ and click on the “Online Application for Admission” to apply.\n\nPlease read the Eligibility Criteria carefully before starting the application process.",
+   "description": "The Department of Physics, Aliah University, Kolkata, invites applications from motivated and enthusiastic students interested in pursuing doctoral research in various areas of theoretical and experimental physics.\n\nFor further information about the research areas, please visit the departmental webpage: https://aliah.ac.in/department/physics\n\nFor further information and research-related enquiries, please write to mhossain.phys@aliah.ac.in.\n\nLog in to the Aliah University Admission Portal https://aums.aliah.ac.in/ and click on the “Online Application for Admission” to apply.\n\nPlease read the Eligibility Criteria carefully before starting the application process.",
    "contact": [
     "Dr. Md. Mabud Hossain",
     "Dr. Chowdhury Aminul Islam",
@@ -708,16 +749,16 @@
    "also": [],
    "first_seen": "2026-12-23",
    "scores": {
-    "General interest": 0.276,
-    "Dark Matter": 0.4,
-    "Phase Transitions": 0.906,
-    "GW": 0.233
+    "General interest": 0.282,
+    "Dark Matter": 0.401,
+    "Phase Transitions": 0.92,
+    "GW": 0.243
    },
-   "score": 0.906,
+   "score": 0.92,
    "best_topic": "Phase Transitions",
    "why": {
     "keywords": {},
-    "similarity": 0.935
+    "similarity": 0.937
    }
   },
   {
@@ -803,9 +844,9 @@
    "first_seen": "2026-12-23",
    "scores": {
     "General interest": 0.933,
-    "Dark Matter": 0.876,
-    "Phase Transitions": 0.92,
-    "GW": 0.841
+    "Dark Matter": 0.875,
+    "Phase Transitions": 0.918,
+    "GW": 0.84
    },
    "score": 0.933,
    "best_topic": "General interest",
@@ -847,12 +888,12 @@
    "also": [],
    "first_seen": "2026-12-23",
    "scores": {
-    "General interest": 0.227,
-    "Dark Matter": 0.184,
-    "Phase Transitions": 0.316,
-    "GW": 0.284
+    "General interest": 0.229,
+    "Dark Matter": 0.186,
+    "Phase Transitions": 0.317,
+    "GW": 0.286
    },
-   "score": 0.316,
+   "score": 0.317,
    "best_topic": "Phase Transitions",
    "why": {
     "keywords": {},
@@ -890,12 +931,12 @@
    "also": [],
    "first_seen": "2026-12-23",
    "scores": {
-    "General interest": 0.204,
-    "Dark Matter": 0.398,
+    "General interest": 0.207,
+    "Dark Matter": 0.397,
     "Phase Transitions": 0.139,
-    "GW": 0.282
+    "GW": 0.284
    },
-   "score": 0.398,
+   "score": 0.397,
    "best_topic": "Dark Matter",
    "why": {
     "keywords": {},
@@ -935,11 +976,11 @@
    "first_seen": "2026-12-23",
    "scores": {
     "General interest": 0.067,
-    "Dark Matter": 0.253,
+    "Dark Matter": 0.254,
     "Phase Transitions": 0.137,
     "GW": 0.02
    },
-   "score": 0.253,
+   "score": 0.254,
    "best_topic": "Dark Matter",
    "why": {
     "keywords": {},
@@ -979,12 +1020,12 @@
    "also": [],
    "first_seen": "2026-12-23",
    "scores": {
-    "General interest": 0.2,
-    "Dark Matter": 0.024,
+    "General interest": 0.202,
+    "Dark Matter": 0.025,
     "Phase Transitions": 0.006,
-    "GW": 0.465
+    "GW": 0.464
    },
-   "score": 0.465,
+   "score": 0.464,
    "best_topic": "GW",
    "why": {
     "keywords": {},
@@ -1021,9 +1062,9 @@
    "first_seen": "2026-12-23",
    "scores": {
     "General interest": 0.82,
-    "Dark Matter": 0.539,
-    "Phase Transitions": 0.531,
-    "GW": 0.543
+    "Dark Matter": 0.538,
+    "Phase Transitions": 0.53,
+    "GW": 0.542
    },
    "score": 0.82,
    "best_topic": "General interest",
@@ -1076,7 +1117,7 @@
     "General interest": 0.888,
     "Dark Matter": 0.798,
     "Phase Transitions": 0.761,
-    "GW": 0.394
+    "GW": 0.393
    },
    "score": 0.888,
    "best_topic": "General interest",
@@ -1103,9 +1144,9 @@
     "hep-ph",
     "nucl-th"
    ],
-   "deadline_date": "2026-12-24",
+   "deadline_date": "2027-01-06",
    "status": "open",
-   "description": "Applications are invited (the deadline may be extended by one week) from motivated and enthusiastic students interested in pursuing PhD research in Theoretical High-Energy Nuclear Physics at the Department of Physics, Aliah University, Kolkata, under the supervision of Dr. Chowdhury Aminul Islam (Assistant Professor).\n\nBroad Research Areas:\n• QCD phase structure and the phase diagram of strongly interacting matter.\n• Hot and dense nuclear matter under extreme conditions.\n• Effects of strong magnetic fields, rotation and isospin asymmetry on QCD matter.\n• Effective QCD models, including NJL, PNJL and quark-meson models.\nCollective excitations and dilepton production in hot and dense matter.\nFor further information and research-related enquiries, please write to caislam.phys@aliah.ac.in.\n\nLog in to the Aliah University Admission Portal https://aums.aliah.ac.in/ and click on the “Online Application for Admission” to apply.\n\nPlease read the Eligibility Criteria carefully before starting the application process.",
+   "description": "Applications are invited from motivated and enthusiastic students interested in pursuing PhD research in Theoretical High-Energy Nuclear Physics at the Department of Physics, Aliah University, Kolkata, under the supervision of Dr. Chowdhury Aminul Islam (Assistant Professor).\n\nBroad Research Areas:\n• QCD phase structure and the phase diagram of strongly interacting matter.\n• Hot and dense nuclear matter under extreme conditions.\n• Effects of strong magnetic fields, rotation and isospin asymmetry on QCD matter.\n• Effective QCD models, including NJL, PNJL and quark-meson models.\nCollective excitations and dilepton production in hot and dense matter.\nFor further information and research-related enquiries, please write to caislam.phys@aliah.ac.in.\n\nLog in to the Aliah University Admission Portal https://aums.aliah.ac.in/ and click on the “Online Application for Admission” to apply.\n\nPlease read the Eligibility Criteria carefully before starting the application process.",
    "contact": [
     "Chowdhury, Aminul Islam",
     "PhD Admission"
@@ -1118,16 +1159,16 @@
    "also": [],
    "first_seen": "2026-12-22",
    "scores": {
-    "General interest": 0.673,
-    "Dark Matter": 0.6,
-    "Phase Transitions": 0.955,
-    "GW": 0.357
+    "General interest": 0.738,
+    "Dark Matter": 0.65,
+    "Phase Transitions": 0.947,
+    "GW": 0.415
    },
-   "score": 0.955,
+   "score": 0.947,
    "best_topic": "Phase Transitions",
    "why": {
     "keywords": {},
-    "similarity": 0.94
+    "similarity": 0.939
    }
   },
   {
@@ -1222,11 +1263,11 @@
    "first_seen": "2026-12-22",
    "scores": {
     "General interest": 0.339,
-    "Dark Matter": 0.465,
+    "Dark Matter": 0.464,
     "Phase Transitions": 0.28,
-    "GW": 0.312
+    "GW": 0.315
    },
-   "score": 0.465,
+   "score": 0.464,
    "best_topic": "Dark Matter",
    "why": {
     "keywords": {},
@@ -1309,12 +1350,12 @@
    "also": [],
    "first_seen": "2026-12-22",
    "scores": {
-    "General interest": 0.255,
-    "Dark Matter": 0.431,
-    "Phase Transitions": 0.653,
-    "GW": 0.59
+    "General interest": 0.258,
+    "Dark Matter": 0.429,
+    "Phase Transitions": 0.652,
+    "GW": 0.589
    },
-   "score": 0.653,
+   "score": 0.652,
    "best_topic": "Phase Transitions",
    "why": {
     "keywords": {},
@@ -1356,8 +1397,8 @@
    "scores": {
     "General interest": 0.949,
     "Dark Matter": 0.945,
-    "Phase Transitions": 0.914,
-    "GW": 0.927
+    "Phase Transitions": 0.912,
+    "GW": 0.926
    },
    "score": 0.949,
    "best_topic": "General interest",
@@ -1397,10 +1438,10 @@
    "also": [],
    "first_seen": "2026-12-22",
    "scores": {
-    "General interest": 0.702,
-    "Dark Matter": 0.647,
+    "General interest": 0.699,
+    "Dark Matter": 0.644,
     "Phase Transitions": 0.72,
-    "GW": 0.355
+    "GW": 0.358
    },
    "score": 0.72,
    "best_topic": "Phase Transitions",
@@ -1444,12 +1485,12 @@
    "also": [],
    "first_seen": "2026-12-22",
    "scores": {
-    "General interest": 0.292,
-    "Dark Matter": 0.506,
-    "Phase Transitions": 0.42,
-    "GW": 0.163
+    "General interest": 0.294,
+    "Dark Matter": 0.505,
+    "Phase Transitions": 0.421,
+    "GW": 0.164
    },
-   "score": 0.506,
+   "score": 0.505,
    "best_topic": "Dark Matter",
    "why": {
     "keywords": {},
@@ -1490,9 +1531,9 @@
    "first_seen": "2026-12-22",
    "scores": {
     "General interest": 0.761,
-    "Dark Matter": 0.747,
+    "Dark Matter": 0.746,
     "Phase Transitions": 0.904,
-    "GW": 0.839
+    "GW": 0.838
    },
    "score": 0.904,
    "best_topic": "Phase Transitions",
@@ -1532,12 +1573,12 @@
    "also": [],
    "first_seen": "2026-12-22",
    "scores": {
-    "General interest": 0.369,
-    "Dark Matter": 0.447,
-    "Phase Transitions": 0.506,
-    "GW": 0.437
+    "General interest": 0.37,
+    "Dark Matter": 0.446,
+    "Phase Transitions": 0.505,
+    "GW": 0.436
    },
-   "score": 0.506,
+   "score": 0.505,
    "best_topic": "Phase Transitions",
    "why": {
     "keywords": {},
@@ -1578,12 +1619,12 @@
    "also": [],
    "first_seen": "2026-12-22",
    "scores": {
-    "General interest": 0.261,
+    "General interest": 0.264,
     "Dark Matter": 0.327,
-    "Phase Transitions": 0.373,
+    "Phase Transitions": 0.374,
     "GW": 0.051
    },
-   "score": 0.373,
+   "score": 0.374,
    "best_topic": "Phase Transitions",
    "why": {
     "keywords": {},
@@ -1623,12 +1664,12 @@
    "also": [],
    "first_seen": "2026-12-22",
    "scores": {
-    "General interest": 0.367,
-    "Dark Matter": 0.606,
-    "Phase Transitions": 0.731,
+    "General interest": 0.368,
+    "Dark Matter": 0.603,
+    "Phase Transitions": 0.73,
     "GW": 0.194
    },
-   "score": 0.731,
+   "score": 0.73,
    "best_topic": "Phase Transitions",
    "why": {
     "keywords": {},
@@ -1670,7 +1711,7 @@
     "General interest": 0.961,
     "Dark Matter": 0.973,
     "Phase Transitions": 0.957,
-    "GW": 0.931
+    "GW": 0.93
    },
    "score": 0.973,
    "best_topic": "Dark Matter",
@@ -1708,12 +1749,12 @@
    "also": [],
    "first_seen": "2026-12-22",
    "scores": {
-    "General interest": 0.686,
-    "Dark Matter": 0.927,
+    "General interest": 0.683,
+    "Dark Matter": 0.926,
     "Phase Transitions": 0.757,
-    "GW": 0.645
+    "GW": 0.644
    },
-   "score": 0.927,
+   "score": 0.926,
    "best_topic": "Dark Matter",
    "why": {
     "keywords": {},
@@ -1756,8 +1797,8 @@
    "also": [],
    "first_seen": "2026-12-22",
    "scores": {
-    "General interest": 0.457,
-    "Dark Matter": 0.402,
+    "General interest": 0.458,
+    "Dark Matter": 0.399,
     "Phase Transitions": 0.233,
     "GW": 0.524
    },
@@ -1803,9 +1844,9 @@
    "also": [],
    "first_seen": "2026-12-22",
    "scores": {
-    "General interest": 0.488,
+    "General interest": 0.487,
     "Dark Matter": 0.667,
-    "Phase Transitions": 0.596,
+    "Phase Transitions": 0.595,
     "GW": 0.427
    },
    "score": 0.667,
@@ -1899,7 +1940,7 @@
     "General interest": 0.573,
     "Dark Matter": 0.759,
     "Phase Transitions": 0.773,
-    "GW": 0.557
+    "GW": 0.556
    },
    "score": 0.773,
    "best_topic": "Phase Transitions",
@@ -1944,10 +1985,10 @@
    "also": [],
    "first_seen": "2026-12-22",
    "scores": {
-    "General interest": 0.559,
+    "General interest": 0.558,
     "Dark Matter": 0.712,
     "Phase Transitions": 0.716,
-    "GW": 0.518
+    "GW": 0.517
    },
    "score": 0.716,
    "best_topic": "Phase Transitions",
@@ -1993,8 +2034,8 @@
    "also": [],
    "first_seen": "2026-12-22",
    "scores": {
-    "General interest": 0.743,
-    "Dark Matter": 0.604,
+    "General interest": 0.742,
+    "Dark Matter": 0.601,
     "Phase Transitions": 0.892,
     "GW": 0.802
    },
@@ -2039,7 +2080,7 @@
    "scores": {
     "General interest": 0.986,
     "Dark Matter": 0.761,
-    "Phase Transitions": 0.833,
+    "Phase Transitions": 0.832,
     "GW": 0.759
    },
    "score": 0.986,
@@ -2081,12 +2122,12 @@
    "also": [],
    "first_seen": "2026-12-21",
    "scores": {
-    "General interest": 0.392,
+    "General interest": 0.393,
     "Dark Matter": 0.237,
     "Phase Transitions": 0.339,
-    "GW": 0.278
+    "GW": 0.28
    },
-   "score": 0.392,
+   "score": 0.393,
    "best_topic": "General interest",
    "why": {
     "keywords": {},
@@ -2133,9 +2174,9 @@
     "General interest": 0.012,
     "Dark Matter": 0.002,
     "Phase Transitions": 0.01,
-    "GW": 0.222
+    "GW": 0.223
    },
-   "score": 0.222,
+   "score": 0.223,
    "best_topic": "GW",
    "why": {
     "keywords": {},
@@ -2176,9 +2217,9 @@
    "first_seen": "2026-12-21",
    "scores": {
     "General interest": 0.91,
-    "Dark Matter": 0.451,
-    "Phase Transitions": 0.488,
-    "GW": 0.396
+    "Dark Matter": 0.45,
+    "Phase Transitions": 0.487,
+    "GW": 0.395
    },
    "score": 0.91,
    "best_topic": "General interest",
@@ -2220,7 +2261,7 @@
    "also": [],
    "first_seen": "2026-12-21",
    "scores": {
-    "General interest": 0.1,
+    "General interest": 0.102,
     "Dark Matter": 0.157,
     "Phase Transitions": 0.049,
     "GW": 0.102
@@ -2266,8 +2307,8 @@
    "also": [],
    "first_seen": "2026-12-21",
    "scores": {
-    "General interest": 0.535,
-    "Dark Matter": 0.357,
+    "General interest": 0.534,
+    "Dark Matter": 0.356,
     "Phase Transitions": 0.706,
     "GW": 0.622
    },
@@ -2322,12 +2363,12 @@
    ],
    "first_seen": "2026-12-21",
    "scores": {
-    "General interest": 0.837,
+    "General interest": 0.836,
     "Dark Matter": 0.804,
-    "Phase Transitions": 0.737,
-    "GW": 0.553
+    "Phase Transitions": 0.736,
+    "GW": 0.552
    },
-   "score": 0.837,
+   "score": 0.836,
    "best_topic": "General interest",
    "why": {
     "keywords": {},
@@ -2375,12 +2416,12 @@
    "also": [],
    "first_seen": "2026-12-21",
    "scores": {
-    "General interest": 0.271,
-    "Dark Matter": 0.502,
-    "Phase Transitions": 0.733,
-    "GW": 0.276
+    "General interest": 0.274,
+    "Dark Matter": 0.501,
+    "Phase Transitions": 0.732,
+    "GW": 0.278
    },
-   "score": 0.733,
+   "score": 0.732,
    "best_topic": "Phase Transitions",
    "why": {
     "keywords": {},
@@ -2481,9 +2522,9 @@
    ],
    "first_seen": "2026-12-21",
    "scores": {
-    "General interest": 0.886,
+    "General interest": 0.885,
     "Dark Matter": 0.896,
-    "Phase Transitions": 0.965,
+    "Phase Transitions": 0.963,
     "GW": 0.99
    },
    "score": 0.99,
@@ -2535,12 +2576,12 @@
    ],
    "first_seen": "2026-12-21",
    "scores": {
-    "General interest": 0.412,
-    "Dark Matter": 0.78,
+    "General interest": 0.413,
+    "Dark Matter": 0.779,
     "Phase Transitions": 0.155,
     "GW": 0.765
    },
-   "score": 0.78,
+   "score": 0.779,
    "best_topic": "Dark Matter",
    "why": {
     "keywords": {},
@@ -2587,10 +2628,10 @@
    ],
    "first_seen": "2026-12-17",
    "scores": {
-    "General interest": 0.135,
-    "Dark Matter": 0.186,
+    "General interest": 0.137,
+    "Dark Matter": 0.188,
     "Phase Transitions": 0.276,
-    "GW": 0.122
+    "GW": 0.123
    },
    "score": 0.276,
    "best_topic": "Phase Transitions",
@@ -2633,12 +2674,12 @@
    "also": [],
    "first_seen": "2026-12-17",
    "scores": {
-    "General interest": 0.586,
-    "Dark Matter": 0.433,
-    "Phase Transitions": 0.78,
-    "GW": 0.286
+    "General interest": 0.585,
+    "Dark Matter": 0.431,
+    "Phase Transitions": 0.779,
+    "GW": 0.288
    },
-   "score": 0.78,
+   "score": 0.779,
    "best_topic": "Phase Transitions",
    "why": {
     "keywords": {},
@@ -2683,7 +2724,7 @@
    "also": [],
    "first_seen": "2026-12-17",
    "scores": {
-    "General interest": 0.118,
+    "General interest": 0.121,
     "Dark Matter": 0.149,
     "Phase Transitions": 0.057,
     "GW": 0.076
@@ -2724,12 +2765,12 @@
    "also": [],
    "first_seen": "2026-12-17",
    "scores": {
-    "General interest": 0.688,
-    "Dark Matter": 0.749,
-    "Phase Transitions": 0.827,
+    "General interest": 0.685,
+    "Dark Matter": 0.748,
+    "Phase Transitions": 0.826,
     "GW": 0.624
    },
-   "score": 0.827,
+   "score": 0.826,
    "best_topic": "Phase Transitions",
    "why": {
     "keywords": {},
@@ -2810,10 +2851,10 @@
    "also": [],
    "first_seen": "2026-12-17",
    "scores": {
-    "General interest": 0.461,
-    "Dark Matter": 0.735,
+    "General interest": 0.462,
+    "Dark Matter": 0.734,
     "Phase Transitions": 0.765,
-    "GW": 0.308
+    "GW": 0.311
    },
    "score": 0.765,
    "best_topic": "Phase Transitions",
@@ -2852,12 +2893,12 @@
    "also": [],
    "first_seen": "2026-12-17",
    "scores": {
-    "General interest": 0.78,
-    "Dark Matter": 0.537,
-    "Phase Transitions": 0.682,
-    "GW": 0.514
+    "General interest": 0.779,
+    "Dark Matter": 0.536,
+    "Phase Transitions": 0.681,
+    "GW": 0.513
    },
-   "score": 0.78,
+   "score": 0.779,
    "best_topic": "General interest",
    "why": {
     "keywords": {},
@@ -2893,12 +2934,12 @@
    "also": [],
    "first_seen": "2026-12-17",
    "scores": {
-    "General interest": 0.394,
-    "Dark Matter": 0.259,
-    "Phase Transitions": 0.576,
-    "GW": 0.476
+    "General interest": 0.395,
+    "Dark Matter": 0.26,
+    "Phase Transitions": 0.575,
+    "GW": 0.474
    },
-   "score": 0.576,
+   "score": 0.575,
    "best_topic": "Phase Transitions",
    "why": {
     "keywords": {},
@@ -2937,7 +2978,7 @@
    "first_seen": "2026-12-16",
    "scores": {
     "General interest": 0.996,
-    "Dark Matter": 0.776,
+    "Dark Matter": 0.775,
     "Phase Transitions": 0.82,
     "GW": 0.763
    },
@@ -2987,7 +3028,7 @@
    ],
    "first_seen": "2026-12-16",
    "scores": {
-    "General interest": 0.565,
+    "General interest": 0.564,
     "Dark Matter": 0.888,
     "Phase Transitions": 0.524,
     "GW": 0.616
@@ -3034,12 +3075,12 @@
    "also": [],
    "first_seen": "2026-12-15",
    "scores": {
-    "General interest": 0.498,
-    "Dark Matter": 0.557,
-    "Phase Transitions": 0.261,
-    "GW": 0.412
+    "General interest": 0.497,
+    "Dark Matter": 0.556,
+    "Phase Transitions": 0.262,
+    "GW": 0.411
    },
-   "score": 0.557,
+   "score": 0.556,
    "best_topic": "Dark Matter",
    "why": {
     "keywords": {},
@@ -3081,7 +3122,7 @@
    "also": [],
    "first_seen": "2026-12-15",
    "scores": {
-    "General interest": 0.851,
+    "General interest": 0.849,
     "Dark Matter": 0.822,
     "Phase Transitions": 0.973,
     "GW": 0.947
@@ -3128,7 +3169,7 @@
     "General interest": 0.947,
     "Dark Matter": 0.763,
     "Phase Transitions": 0.667,
-    "GW": 0.363
+    "GW": 0.364
    },
    "score": 0.947,
    "best_topic": "General interest",
@@ -3179,12 +3220,12 @@
    ],
    "first_seen": "2026-12-15",
    "scores": {
-    "General interest": 0.602,
-    "Dark Matter": 0.545,
-    "Phase Transitions": 0.361,
-    "GW": 0.5
+    "General interest": 0.601,
+    "Dark Matter": 0.544,
+    "Phase Transitions": 0.362,
+    "GW": 0.499
    },
-   "score": 0.602,
+   "score": 0.601,
    "best_topic": "General interest",
    "why": {
     "keywords": {},
@@ -3224,12 +3265,12 @@
    "also": [],
    "first_seen": "2026-12-14",
    "scores": {
-    "General interest": 0.363,
-    "Dark Matter": 0.637,
-    "Phase Transitions": 0.529,
+    "General interest": 0.364,
+    "Dark Matter": 0.634,
+    "Phase Transitions": 0.528,
     "GW": 0.204
    },
-   "score": 0.637,
+   "score": 0.634,
    "best_topic": "Dark Matter",
    "why": {
     "keywords": {},
@@ -3267,12 +3308,12 @@
    "also": [],
    "first_seen": "2026-12-14",
    "scores": {
-    "General interest": 0.506,
-    "Dark Matter": 0.196,
+    "General interest": 0.505,
+    "Dark Matter": 0.198,
     "Phase Transitions": 0.249,
     "GW": 0.139
    },
-   "score": 0.506,
+   "score": 0.505,
    "best_topic": "General interest",
    "why": {
     "keywords": {},
@@ -3316,7 +3357,7 @@
     "General interest": 0.62,
     "Dark Matter": 0.861,
     "Phase Transitions": 0.873,
-    "GW": 0.655
+    "GW": 0.654
    },
    "score": 0.873,
    "best_topic": "Phase Transitions",
@@ -3365,16 +3406,16 @@
    ],
    "first_seen": "2026-12-14",
    "scores": {
-    "General interest": 0.722,
+    "General interest": 0.72,
     "Dark Matter": 0.914,
-    "Phase Transitions": 0.916,
+    "Phase Transitions": 0.914,
     "GW": 0.671
    },
-   "score": 0.916,
-   "best_topic": "Phase Transitions",
+   "score": 0.914,
+   "best_topic": "Dark Matter",
    "why": {
     "keywords": {},
-    "similarity": 0.936
+    "similarity": 0.938
    }
   },
   {
@@ -3413,12 +3454,12 @@
    "also": [],
    "first_seen": "2026-12-13",
    "scores": {
-    "General interest": 0.147,
-    "Dark Matter": 0.208,
-    "Phase Transitions": 0.555,
+    "General interest": 0.149,
+    "Dark Matter": 0.211,
+    "Phase Transitions": 0.554,
     "GW": 0.184
    },
-   "score": 0.555,
+   "score": 0.554,
    "best_topic": "Phase Transitions",
    "why": {
     "keywords": {},
@@ -3468,12 +3509,12 @@
    ],
    "first_seen": "2026-12-13",
    "scores": {
-    "General interest": 0.831,
+    "General interest": 0.83,
     "Dark Matter": 0.82,
-    "Phase Transitions": 0.535,
-    "GW": 0.692
+    "Phase Transitions": 0.534,
+    "GW": 0.691
    },
-   "score": 0.831,
+   "score": 0.83,
    "best_topic": "General interest",
    "why": {
     "keywords": {},
@@ -3520,12 +3561,12 @@
    ],
    "first_seen": "2026-12-13",
    "scores": {
-    "General interest": 0.578,
-    "Dark Matter": 0.561,
-    "Phase Transitions": 0.639,
-    "GW": 0.551
+    "General interest": 0.577,
+    "Dark Matter": 0.56,
+    "Phase Transitions": 0.638,
+    "GW": 0.55
    },
-   "score": 0.639,
+   "score": 0.638,
    "best_topic": "Phase Transitions",
    "why": {
     "keywords": {},
@@ -3563,11 +3604,11 @@
    "first_seen": "2026-12-13",
    "scores": {
     "General interest": 0.429,
-    "Dark Matter": 0.786,
-    "Phase Transitions": 0.694,
-    "GW": 0.367
+    "Dark Matter": 0.785,
+    "Phase Transitions": 0.693,
+    "GW": 0.368
    },
-   "score": 0.786,
+   "score": 0.785,
    "best_topic": "Dark Matter",
    "why": {
     "keywords": {},
@@ -3653,12 +3694,12 @@
    "also": [],
    "first_seen": "2026-12-13",
    "scores": {
-    "General interest": 0.537,
+    "General interest": 0.536,
     "Dark Matter": 0.857,
-    "Phase Transitions": 0.886,
+    "Phase Transitions": 0.885,
     "GW": 0.847
    },
-   "score": 0.886,
+   "score": 0.885,
    "best_topic": "Phase Transitions",
    "why": {
     "keywords": {},
@@ -3704,10 +3745,10 @@
    "also": [],
    "first_seen": "2026-12-13",
    "scores": {
-    "General interest": 0.708,
+    "General interest": 0.706,
     "Dark Matter": 0.751,
     "Phase Transitions": 0.814,
-    "GW": 0.727
+    "GW": 0.726
    },
    "score": 0.814,
    "best_topic": "Phase Transitions",
@@ -3746,12 +3787,12 @@
    "also": [],
    "first_seen": "2026-12-13",
    "scores": {
-    "General interest": 0.408,
-    "Dark Matter": 0.32,
-    "Phase Transitions": 0.586,
-    "GW": 0.494
+    "General interest": 0.409,
+    "Dark Matter": 0.321,
+    "Phase Transitions": 0.585,
+    "GW": 0.493
    },
-   "score": 0.586,
+   "score": 0.585,
    "best_topic": "Phase Transitions",
    "why": {
     "keywords": {},
@@ -3793,10 +3834,10 @@
    "scores": {
     "General interest": 0.057,
     "Dark Matter": 0.039,
-    "Phase Transitions": 0.098,
+    "Phase Transitions": 0.1,
     "GW": 0.055
    },
-   "score": 0.098,
+   "score": 0.1,
    "best_topic": "Phase Transitions",
    "why": {
     "keywords": {},
@@ -3832,12 +3873,12 @@
    "also": [],
    "first_seen": "2026-12-13",
    "scores": {
-    "General interest": 0.637,
-    "Dark Matter": 0.686,
-    "Phase Transitions": 0.386,
-    "GW": 0.298
+    "General interest": 0.636,
+    "Dark Matter": 0.685,
+    "Phase Transitions": 0.387,
+    "GW": 0.301
    },
-   "score": 0.686,
+   "score": 0.685,
    "best_topic": "Dark Matter",
    "why": {
     "keywords": {},
@@ -3885,8 +3926,8 @@
    ],
    "first_seen": "2026-12-13",
    "scores": {
-    "General interest": 0.504,
-    "Dark Matter": 0.3,
+    "General interest": 0.503,
+    "Dark Matter": 0.301,
     "Phase Transitions": 0.661,
     "GW": 0.941
    },
@@ -3926,12 +3967,12 @@
    "also": [],
    "first_seen": "2026-12-13",
    "scores": {
-    "General interest": 0.141,
+    "General interest": 0.143,
     "Dark Matter": 0.102,
     "Phase Transitions": 0.08,
     "GW": 0.09
    },
-   "score": 0.141,
+   "score": 0.143,
    "best_topic": "General interest",
    "why": {
     "keywords": {},
@@ -3976,12 +4017,12 @@
    "also": [],
    "first_seen": "2026-12-11",
    "scores": {
-    "General interest": 0.4,
-    "Dark Matter": 0.212,
-    "Phase Transitions": 0.096,
-    "GW": 0.159
+    "General interest": 0.401,
+    "Dark Matter": 0.215,
+    "Phase Transitions": 0.098,
+    "GW": 0.16
    },
-   "score": 0.4,
+   "score": 0.401,
    "best_topic": "General interest",
    "why": {
     "keywords": {},
@@ -4028,7 +4069,7 @@
    "first_seen": "2026-12-11",
    "scores": {
     "General interest": 0.622,
-    "Dark Matter": 0.416,
+    "Dark Matter": 0.415,
     "Phase Transitions": 0.378,
     "GW": 0.973
    },
@@ -4071,12 +4112,12 @@
    "also": [],
    "first_seen": "2026-12-10",
    "scores": {
-    "General interest": 0.165,
-    "Dark Matter": 0.302,
-    "Phase Transitions": 0.594,
+    "General interest": 0.168,
+    "Dark Matter": 0.303,
+    "Phase Transitions": 0.593,
     "GW": 0.147
    },
-   "score": 0.594,
+   "score": 0.593,
    "best_topic": "Phase Transitions",
    "why": {
     "keywords": {},
@@ -4115,12 +4156,12 @@
    "also": [],
    "first_seen": "2026-12-10",
    "scores": {
-    "General interest": 0.153,
+    "General interest": 0.155,
     "Dark Matter": 0.047,
-    "Phase Transitions": 0.11,
-    "GW": 0.069
+    "Phase Transitions": 0.112,
+    "GW": 0.07
    },
-   "score": 0.153,
+   "score": 0.155,
    "best_topic": "General interest",
    "why": {
     "keywords": {},
@@ -4160,10 +4201,10 @@
    "also": [],
    "first_seen": "2026-12-10",
    "scores": {
-    "General interest": 0.692,
+    "General interest": 0.689,
     "Dark Matter": 0.824,
     "Phase Transitions": 0.618,
-    "GW": 0.531
+    "GW": 0.53
    },
    "score": 0.824,
    "best_topic": "Dark Matter",
@@ -4211,12 +4252,12 @@
    ],
    "first_seen": "2026-12-10",
    "scores": {
-    "General interest": 0.545,
+    "General interest": 0.544,
     "Dark Matter": 0.708,
-    "Phase Transitions": 0.784,
-    "GW": 0.561
+    "Phase Transitions": 0.783,
+    "GW": 0.56
    },
-   "score": 0.784,
+   "score": 0.783,
    "best_topic": "Phase Transitions",
    "why": {
     "keywords": {},
@@ -4255,10 +4296,10 @@
    "also": [],
    "first_seen": "2026-12-10",
    "scores": {
-    "General interest": 0.353,
+    "General interest": 0.354,
     "Dark Matter": 0.716,
-    "Phase Transitions": 0.4,
-    "GW": 0.682
+    "Phase Transitions": 0.401,
+    "GW": 0.681
    },
    "score": 0.716,
    "best_topic": "Dark Matter",
@@ -4307,12 +4348,12 @@
    ],
    "first_seen": "2026-12-10",
    "scores": {
-    "General interest": 0.441,
-    "Dark Matter": 0.518,
-    "Phase Transitions": 0.484,
+    "General interest": 0.442,
+    "Dark Matter": 0.517,
+    "Phase Transitions": 0.483,
     "GW": 0.151
    },
-   "score": 0.518,
+   "score": 0.517,
    "best_topic": "Dark Matter",
    "why": {
     "keywords": {},
@@ -4351,9 +4392,9 @@
    "first_seen": "2026-12-10",
    "scores": {
     "General interest": 0.751,
-    "Dark Matter": 0.541,
-    "Phase Transitions": 0.359,
-    "GW": 0.633
+    "Dark Matter": 0.54,
+    "Phase Transitions": 0.36,
+    "GW": 0.632
    },
    "score": 0.751,
    "best_topic": "General interest",
@@ -4397,10 +4438,10 @@
    "also": [],
    "first_seen": "2026-12-09",
    "scores": {
-    "General interest": 0.449,
+    "General interest": 0.45,
     "Dark Matter": 0.802,
-    "Phase Transitions": 0.084,
-    "GW": 0.337
+    "Phase Transitions": 0.086,
+    "GW": 0.339
    },
    "score": 0.802,
    "best_topic": "Dark Matter",
@@ -4446,11 +4487,11 @@
    "first_seen": "2026-12-09",
    "scores": {
     "General interest": 0.049,
-    "Dark Matter": 0.192,
+    "Dark Matter": 0.194,
     "Phase Transitions": 0.033,
     "GW": 0.035
    },
-   "score": 0.192,
+   "score": 0.194,
    "best_topic": "Dark Matter",
    "why": {
     "keywords": {},
@@ -4538,12 +4579,12 @@
    "also": [],
    "first_seen": "2026-12-09",
    "scores": {
-    "General interest": 0.31,
-    "Dark Matter": 0.39,
-    "Phase Transitions": 0.259,
-    "GW": 0.614
+    "General interest": 0.311,
+    "Dark Matter": 0.389,
+    "Phase Transitions": 0.26,
+    "GW": 0.613
    },
-   "score": 0.614,
+   "score": 0.613,
    "best_topic": "GW",
    "why": {
     "keywords": {},
@@ -4581,12 +4622,12 @@
    "also": [],
    "first_seen": "2026-12-09",
    "scores": {
-    "General interest": 0.531,
-    "Dark Matter": 0.394,
-    "Phase Transitions": 0.167,
-    "GW": 0.341
+    "General interest": 0.53,
+    "Dark Matter": 0.393,
+    "Phase Transitions": 0.168,
+    "GW": 0.344
    },
-   "score": 0.531,
+   "score": 0.53,
    "best_topic": "General interest",
    "why": {
     "keywords": {},
@@ -4623,8 +4664,8 @@
    "also": [],
    "first_seen": "2026-12-09",
    "scores": {
-    "General interest": 0.747,
-    "Dark Matter": 0.792,
+    "General interest": 0.746,
+    "Dark Matter": 0.791,
     "Phase Transitions": 0.865,
     "GW": 0.569
    },
@@ -4666,9 +4707,9 @@
    "also": [],
    "first_seen": "2026-12-09",
    "scores": {
-    "General interest": 0.5,
+    "General interest": 0.499,
     "Dark Matter": 0.292,
-    "Phase Transitions": 0.561,
+    "Phase Transitions": 0.56,
     "GW": 0.663
    },
    "score": 0.663,
@@ -4707,8 +4748,8 @@
    "also": [],
    "first_seen": "2026-12-09",
    "scores": {
-    "General interest": 0.543,
-    "Dark Matter": 0.471,
+    "General interest": 0.542,
+    "Dark Matter": 0.47,
     "Phase Transitions": 0.724,
     "GW": 0.178
    },
@@ -4759,12 +4800,12 @@
    ],
    "first_seen": "2026-12-09",
    "scores": {
-    "General interest": 0.416,
-    "Dark Matter": 0.484,
-    "Phase Transitions": 0.582,
-    "GW": 0.486
+    "General interest": 0.417,
+    "Dark Matter": 0.483,
+    "Phase Transitions": 0.581,
+    "GW": 0.485
    },
-   "score": 0.582,
+   "score": 0.581,
    "best_topic": "Phase Transitions",
    "why": {
     "keywords": {},
@@ -4802,12 +4843,12 @@
    "also": [],
    "first_seen": "2026-12-09",
    "scores": {
-    "General interest": 0.749,
-    "Dark Matter": 0.655,
-    "Phase Transitions": 0.369,
-    "GW": 0.508
+    "General interest": 0.748,
+    "Dark Matter": 0.654,
+    "Phase Transitions": 0.37,
+    "GW": 0.507
    },
-   "score": 0.749,
+   "score": 0.748,
    "best_topic": "General interest",
    "why": {
     "keywords": {},
@@ -4848,12 +4889,12 @@
    "also": [],
    "first_seen": "2026-12-09",
    "scores": {
-    "General interest": 0.267,
-    "Dark Matter": 0.392,
-    "Phase Transitions": 0.449,
-    "GW": 0.343
+    "General interest": 0.27,
+    "Dark Matter": 0.391,
+    "Phase Transitions": 0.448,
+    "GW": 0.346
    },
-   "score": 0.449,
+   "score": 0.448,
    "best_topic": "Phase Transitions",
    "why": {
     "keywords": {},
@@ -4899,10 +4940,10 @@
    ],
    "first_seen": "2026-12-09",
    "scores": {
-    "General interest": 0.7,
+    "General interest": 0.697,
     "Dark Matter": 0.71,
     "Phase Transitions": 0.767,
-    "GW": 0.565
+    "GW": 0.564
    },
    "score": 0.767,
    "best_topic": "Phase Transitions",
@@ -5010,12 +5051,12 @@
    "also": [],
    "first_seen": "2026-12-08",
    "scores": {
-    "General interest": 0.502,
-    "Dark Matter": 0.839,
-    "Phase Transitions": 0.465,
-    "GW": 0.359
+    "General interest": 0.501,
+    "Dark Matter": 0.838,
+    "Phase Transitions": 0.464,
+    "GW": 0.36
    },
-   "score": 0.839,
+   "score": 0.838,
    "best_topic": "Dark Matter",
    "why": {
     "keywords": {},
@@ -5055,12 +5096,12 @@
    "also": [],
    "first_seen": "2026-12-08",
    "scores": {
-    "General interest": 0.355,
-    "Dark Matter": 0.404,
-    "Phase Transitions": 0.251,
-    "GW": 0.478
+    "General interest": 0.356,
+    "Dark Matter": 0.403,
+    "Phase Transitions": 0.252,
+    "GW": 0.476
    },
-   "score": 0.478,
+   "score": 0.476,
    "best_topic": "GW",
    "why": {
     "keywords": {},
@@ -5099,11 +5140,11 @@
    "first_seen": "2026-12-08",
    "scores": {
     "General interest": 0.329,
-    "Dark Matter": 0.353,
-    "Phase Transitions": 0.216,
-    "GW": 0.398
+    "Dark Matter": 0.352,
+    "Phase Transitions": 0.217,
+    "GW": 0.397
    },
-   "score": 0.398,
+   "score": 0.397,
    "best_topic": "GW",
    "why": {
     "keywords": {},
@@ -5143,12 +5184,12 @@
    "also": [],
    "first_seen": "2026-12-08",
    "scores": {
-    "General interest": 0.345,
-    "Dark Matter": 0.218,
+    "General interest": 0.346,
+    "Dark Matter": 0.221,
     "Phase Transitions": 0.182,
-    "GW": 0.171
+    "GW": 0.172
    },
-   "score": 0.345,
+   "score": 0.346,
    "best_topic": "General interest",
    "why": {
     "keywords": {},
@@ -5187,12 +5228,12 @@
    "also": [],
    "first_seen": "2026-12-08",
    "scores": {
-    "General interest": 0.778,
+    "General interest": 0.777,
     "Dark Matter": 0.796,
-    "Phase Transitions": 0.461,
-    "GW": 0.88
+    "Phase Transitions": 0.46,
+    "GW": 0.879
    },
-   "score": 0.88,
+   "score": 0.879,
    "best_topic": "GW",
    "why": {
     "keywords": {},
@@ -5233,9 +5274,9 @@
    "first_seen": "2026-12-08",
    "scores": {
     "General interest": 0.663,
-    "Dark Matter": 0.376,
-    "Phase Transitions": 0.424,
-    "GW": 0.408
+    "Dark Matter": 0.374,
+    "Phase Transitions": 0.423,
+    "GW": 0.407
    },
    "score": 0.663,
    "best_topic": "General interest",
@@ -5275,12 +5316,12 @@
    "also": [],
    "first_seen": "2026-12-08",
    "scores": {
-    "General interest": 0.69,
-    "Dark Matter": 0.59,
-    "Phase Transitions": 0.727,
-    "GW": 0.318
+    "General interest": 0.687,
+    "Dark Matter": 0.589,
+    "Phase Transitions": 0.726,
+    "GW": 0.321
    },
-   "score": 0.727,
+   "score": 0.726,
    "best_topic": "Phase Transitions",
    "why": {
     "keywords": {},
@@ -5321,12 +5362,12 @@
    "also": [],
    "first_seen": "2026-12-08",
    "scores": {
-    "General interest": 0.192,
-    "Dark Matter": 0.367,
-    "Phase Transitions": 0.322,
-    "GW": 0.324
+    "General interest": 0.194,
+    "Dark Matter": 0.366,
+    "Phase Transitions": 0.323,
+    "GW": 0.327
    },
-   "score": 0.367,
+   "score": 0.366,
    "best_topic": "Dark Matter",
    "why": {
     "keywords": {},
@@ -5364,7 +5405,7 @@
    "first_seen": "2026-12-08",
    "scores": {
     "General interest": 0.804,
-    "Dark Matter": 0.794,
+    "Dark Matter": 0.793,
     "Phase Transitions": 0.867,
     "GW": 0.665
    },
@@ -5409,12 +5450,12 @@
    "also": [],
    "first_seen": "2026-12-08",
    "scores": {
-    "General interest": 0.222,
+    "General interest": 0.225,
     "Dark Matter": 0.155,
-    "Phase Transitions": 0.214,
+    "Phase Transitions": 0.215,
     "GW": 0.176
    },
-   "score": 0.222,
+   "score": 0.225,
    "best_topic": "General interest",
    "why": {
     "keywords": {},
@@ -5454,7 +5495,7 @@
    "also": [],
    "first_seen": "2026-12-08",
    "scores": {
-    "General interest": 0.163,
+    "General interest": 0.166,
     "Dark Matter": 0.104,
     "Phase Transitions": 0.147,
     "GW": 0.186
@@ -5553,9 +5594,9 @@
    "first_seen": "2026-12-07",
    "scores": {
     "General interest": 0.898,
-    "Dark Matter": 0.833,
-    "Phase Transitions": 0.743,
-    "GW": 0.702
+    "Dark Matter": 0.832,
+    "Phase Transitions": 0.742,
+    "GW": 0.703
    },
    "score": 0.898,
    "best_topic": "General interest",
@@ -5595,12 +5636,12 @@
    "also": [],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.716,
+    "General interest": 0.714,
     "Dark Matter": 0.937,
-    "Phase Transitions": 0.963,
+    "Phase Transitions": 0.961,
     "GW": 0.806
    },
-   "score": 0.963,
+   "score": 0.961,
    "best_topic": "Phase Transitions",
    "why": {
     "keywords": {},
@@ -5640,12 +5681,12 @@
    "also": [],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.643,
+    "General interest": 0.642,
     "Dark Matter": 0.573,
-    "Phase Transitions": 0.512,
-    "GW": 0.422
+    "Phase Transitions": 0.511,
+    "GW": 0.423
    },
-   "score": 0.643,
+   "score": 0.642,
    "best_topic": "General interest",
    "why": {
     "keywords": {},
@@ -5687,8 +5728,8 @@
    "also": [],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.131,
-    "Dark Matter": 0.071,
+    "General interest": 0.133,
+    "Dark Matter": 0.072,
     "Phase Transitions": 0.241,
     "GW": 0.053
    },
@@ -5728,12 +5769,12 @@
    "also": [],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.484,
-    "Dark Matter": 0.951,
-    "Phase Transitions": 0.745,
-    "GW": 0.496
+    "General interest": 0.483,
+    "Dark Matter": 0.953,
+    "Phase Transitions": 0.744,
+    "GW": 0.495
    },
-   "score": 0.951,
+   "score": 0.953,
    "best_topic": "Dark Matter",
    "why": {
     "keywords": {},
@@ -5771,12 +5812,12 @@
    "also": [],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.865,
-    "Dark Matter": 0.578,
-    "Phase Transitions": 0.537,
-    "GW": 0.469
+    "General interest": 0.863,
+    "Dark Matter": 0.577,
+    "Phase Transitions": 0.536,
+    "GW": 0.468
    },
-   "score": 0.865,
+   "score": 0.863,
    "best_topic": "General interest",
    "why": {
     "keywords": {},
@@ -5826,11 +5867,11 @@
    "first_seen": "2026-12-07",
    "scores": {
     "General interest": 0.904,
-    "Dark Matter": 0.929,
+    "Dark Matter": 0.928,
     "Phase Transitions": 0.896,
-    "GW": 0.639
+    "GW": 0.638
    },
-   "score": 0.929,
+   "score": 0.928,
    "best_topic": "Dark Matter",
    "why": {
     "keywords": {},
@@ -5869,12 +5910,12 @@
    "also": [],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.094,
-    "Dark Matter": 0.12,
+    "General interest": 0.096,
+    "Dark Matter": 0.121,
     "Phase Transitions": 0.063,
-    "GW": 0.243
+    "GW": 0.241
    },
-   "score": 0.243,
+   "score": 0.241,
    "best_topic": "GW",
    "why": {
     "keywords": {},
@@ -5919,12 +5960,12 @@
    ],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.549,
-    "Dark Matter": 0.624,
-    "Phase Transitions": 0.598,
-    "GW": 0.263
+    "General interest": 0.548,
+    "Dark Matter": 0.622,
+    "Phase Transitions": 0.597,
+    "GW": 0.266
    },
-   "score": 0.624,
+   "score": 0.622,
    "best_topic": "Dark Matter",
    "why": {
     "keywords": {},
@@ -5962,9 +6003,9 @@
    "first_seen": "2026-12-07",
    "scores": {
     "General interest": 0.824,
-    "Dark Matter": 0.504,
-    "Phase Transitions": 0.402,
-    "GW": 0.345
+    "Dark Matter": 0.503,
+    "Phase Transitions": 0.403,
+    "GW": 0.348
    },
    "score": 0.824,
    "best_topic": "General interest",
@@ -6008,12 +6049,12 @@
    "also": [],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.627,
-    "Dark Matter": 0.592,
-    "Phase Transitions": 0.604,
+    "General interest": 0.626,
+    "Dark Matter": 0.591,
+    "Phase Transitions": 0.603,
     "GW": 0.573
    },
-   "score": 0.627,
+   "score": 0.626,
    "best_topic": "General interest",
    "why": {
     "keywords": {},
@@ -6060,11 +6101,11 @@
    "first_seen": "2026-12-07",
    "scores": {
     "General interest": 0.757,
-    "Dark Matter": 0.743,
-    "Phase Transitions": 0.778,
-    "GW": 0.516
+    "Dark Matter": 0.742,
+    "Phase Transitions": 0.777,
+    "GW": 0.515
    },
-   "score": 0.778,
+   "score": 0.777,
    "best_topic": "Phase Transitions",
    "why": {
     "keywords": {},
@@ -6100,12 +6141,12 @@
    "also": [],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.72,
+    "General interest": 0.718,
     "Dark Matter": 0.892,
-    "Phase Transitions": 0.949,
+    "Phase Transitions": 0.951,
     "GW": 0.916
    },
-   "score": 0.949,
+   "score": 0.951,
    "best_topic": "Phase Transitions",
    "why": {
     "keywords": {},
@@ -6148,7 +6189,7 @@
     "General interest": 0.524,
     "Dark Matter": 0.661,
     "Phase Transitions": 0.9,
-    "GW": 0.829
+    "GW": 0.828
    },
    "score": 0.9,
    "best_topic": "Phase Transitions",
@@ -6189,10 +6230,10 @@
    "also": [],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.592,
-    "Dark Matter": 0.565,
+    "General interest": 0.591,
+    "Dark Matter": 0.564,
     "Phase Transitions": 0.616,
-    "GW": 0.52
+    "GW": 0.519
    },
    "score": 0.616,
    "best_topic": "Phase Transitions",
@@ -6234,12 +6275,12 @@
    "also": [],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.167,
+    "General interest": 0.17,
     "Dark Matter": 0.145,
     "Phase Transitions": 0.153,
-    "GW": 0.118
+    "GW": 0.119
    },
-   "score": 0.167,
+   "score": 0.17,
    "best_topic": "General interest",
    "why": {
     "keywords": {},
@@ -6280,9 +6321,9 @@
    "first_seen": "2026-12-07",
    "scores": {
     "General interest": 0.894,
-    "Dark Matter": 0.547,
-    "Phase Transitions": 0.543,
-    "GW": 0.453
+    "Dark Matter": 0.546,
+    "Phase Transitions": 0.542,
+    "GW": 0.452
    },
    "score": 0.894,
    "best_topic": "General interest",
@@ -6321,12 +6362,12 @@
    "also": [],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.729,
-    "Dark Matter": 0.831,
+    "General interest": 0.726,
+    "Dark Matter": 0.83,
     "Phase Transitions": 0.816,
-    "GW": 0.302
+    "GW": 0.305
    },
-   "score": 0.831,
+   "score": 0.83,
    "best_topic": "Dark Matter",
    "why": {
     "keywords": {},
@@ -6365,12 +6406,12 @@
    "also": [],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.243,
+    "General interest": 0.245,
     "Dark Matter": 0.061,
-    "Phase Transitions": 0.071,
+    "Phase Transitions": 0.072,
     "GW": 0.196
    },
-   "score": 0.243,
+   "score": 0.245,
    "best_topic": "General interest",
    "why": {
     "keywords": {},
@@ -6406,12 +6447,12 @@
    "also": [],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.882,
-    "Dark Matter": 0.698,
-    "Phase Transitions": 0.516,
-    "GW": 0.369
+    "General interest": 0.881,
+    "Dark Matter": 0.697,
+    "Phase Transitions": 0.515,
+    "GW": 0.37
    },
-   "score": 0.882,
+   "score": 0.881,
    "best_topic": "General interest",
    "why": {
     "keywords": {},
@@ -6450,10 +6491,10 @@
    "also": [],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.318,
+    "General interest": 0.319,
     "Dark Matter": 0.663,
-    "Phase Transitions": 0.416,
-    "GW": 0.659
+    "Phase Transitions": 0.417,
+    "GW": 0.658
    },
    "score": 0.663,
    "best_topic": "Dark Matter",
@@ -6501,9 +6542,9 @@
    "first_seen": "2026-12-07",
    "scores": {
     "General interest": 0.773,
-    "Dark Matter": 0.535,
-    "Phase Transitions": 0.502,
-    "GW": 0.749
+    "Dark Matter": 0.534,
+    "Phase Transitions": 0.501,
+    "GW": 0.748
    },
    "score": 0.773,
    "best_topic": "General interest",
@@ -6545,8 +6586,8 @@
    "also": [],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.694,
-    "Dark Matter": 0.622,
+    "General interest": 0.691,
+    "Dark Matter": 0.62,
     "Phase Transitions": 0.327,
     "GW": 0.796
    },
@@ -6590,12 +6631,12 @@
    "also": [],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.357,
+    "General interest": 0.358,
     "Dark Matter": 0.284,
-    "Phase Transitions": 0.41,
-    "GW": 0.212
+    "Phase Transitions": 0.411,
+    "GW": 0.213
    },
-   "score": 0.41,
+   "score": 0.411,
    "best_topic": "Phase Transitions",
    "why": {
     "keywords": {},
@@ -6634,9 +6675,9 @@
    "first_seen": "2026-12-07",
    "scores": {
     "General interest": 0.967,
-    "Dark Matter": 0.41,
-    "Phase Transitions": 0.32,
-    "GW": 0.38
+    "Dark Matter": 0.409,
+    "Phase Transitions": 0.321,
+    "GW": 0.378
    },
    "score": 0.967,
    "best_topic": "General interest",
@@ -6677,9 +6718,9 @@
    "first_seen": "2026-12-07",
    "scores": {
     "General interest": 0.965,
-    "Dark Matter": 0.931,
+    "Dark Matter": 0.93,
     "Phase Transitions": 0.853,
-    "GW": 0.743
+    "GW": 0.742
    },
    "score": 0.965,
    "best_topic": "General interest",
@@ -6764,8 +6805,8 @@
    "scores": {
     "General interest": 0.624,
     "Dark Matter": 0.92,
-    "Phase Transitions": 0.829,
-    "GW": 0.651
+    "Phase Transitions": 0.828,
+    "GW": 0.65
    },
    "score": 0.92,
    "best_topic": "Dark Matter",
@@ -6805,10 +6846,10 @@
    "also": [],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.649,
-    "Dark Matter": 0.688,
+    "General interest": 0.648,
+    "Dark Matter": 0.687,
     "Phase Transitions": 0.8,
-    "GW": 0.488
+    "GW": 0.487
    },
    "score": 0.8,
    "best_topic": "Phase Transitions",
@@ -6852,8 +6893,8 @@
    "scores": {
     "General interest": 0.765,
     "Dark Matter": 0.722,
-    "Phase Transitions": 0.602,
-    "GW": 0.48
+    "Phase Transitions": 0.601,
+    "GW": 0.479
    },
    "score": 0.765,
    "best_topic": "General interest",
@@ -6900,7 +6941,7 @@
    "scores": {
     "General interest": 0.808,
     "Dark Matter": 0.757,
-    "Phase Transitions": 0.794,
+    "Phase Transitions": 0.793,
     "GW": 0.771
    },
    "score": 0.808,
@@ -6949,9 +6990,9 @@
    "also": [],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.598,
+    "General interest": 0.597,
     "Dark Matter": 0.753,
-    "Phase Transitions": 0.688,
+    "Phase Transitions": 0.687,
     "GW": 0.618
    },
    "score": 0.753,
@@ -7004,11 +7045,11 @@
    "first_seen": "2026-12-07",
    "scores": {
     "General interest": 0.661,
-    "Dark Matter": 0.7,
-    "Phase Transitions": 0.68,
-    "GW": 0.42
+    "Dark Matter": 0.699,
+    "Phase Transitions": 0.679,
+    "GW": 0.421
    },
-   "score": 0.7,
+   "score": 0.699,
    "best_topic": "Dark Matter",
    "why": {
     "keywords": {},
@@ -7057,12 +7098,12 @@
    ],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.696,
-    "Dark Matter": 0.584,
-    "Phase Transitions": 0.61,
-    "GW": 0.586
+    "General interest": 0.693,
+    "Dark Matter": 0.583,
+    "Phase Transitions": 0.609,
+    "GW": 0.585
    },
-   "score": 0.696,
+   "score": 0.693,
    "best_topic": "General interest",
    "why": {
     "keywords": {},
@@ -7102,12 +7143,12 @@
    "also": [],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.737,
-    "Dark Matter": 0.784,
+    "General interest": 0.734,
+    "Dark Matter": 0.783,
     "Phase Transitions": 0.239,
-    "GW": 0.582
+    "GW": 0.581
    },
-   "score": 0.784,
+   "score": 0.783,
    "best_topic": "Dark Matter",
    "why": {
     "keywords": {},
@@ -7155,7 +7196,7 @@
    "first_seen": "2026-12-07",
    "scores": {
     "General interest": 0.618,
-    "Dark Matter": 0.455,
+    "Dark Matter": 0.454,
     "Phase Transitions": 0.802,
     "GW": 0.718
    },
@@ -7209,7 +7250,7 @@
     "General interest": 0.924,
     "Dark Matter": 0.812,
     "Phase Transitions": 0.863,
-    "GW": 0.6
+    "GW": 0.599
    },
    "score": 0.924,
    "best_topic": "General interest",
@@ -7251,12 +7292,12 @@
    "also": [],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.731,
-    "Dark Matter": 0.949,
-    "Phase Transitions": 0.533,
-    "GW": 0.657
+    "General interest": 0.728,
+    "Dark Matter": 0.951,
+    "Phase Transitions": 0.532,
+    "GW": 0.656
    },
-   "score": 0.949,
+   "score": 0.951,
    "best_topic": "Dark Matter",
    "why": {
     "keywords": {},
@@ -7292,12 +7333,12 @@
    "also": [],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.29,
-    "Dark Matter": 0.733,
-    "Phase Transitions": 0.541,
-    "GW": 0.563
+    "General interest": 0.292,
+    "Dark Matter": 0.732,
+    "Phase Transitions": 0.54,
+    "GW": 0.562
    },
-   "score": 0.733,
+   "score": 0.732,
    "best_topic": "Dark Matter",
    "why": {
     "keywords": {},
@@ -7337,12 +7378,12 @@
    "also": [],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.302,
-    "Dark Matter": 0.522,
+    "General interest": 0.305,
+    "Dark Matter": 0.521,
     "Phase Transitions": 0.202,
-    "GW": 0.631
+    "GW": 0.63
    },
-   "score": 0.631,
+   "score": 0.63,
    "best_topic": "GW",
    "why": {
     "keywords": {},
@@ -7378,12 +7419,12 @@
    "also": [],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.241,
-    "Dark Matter": 0.582,
-    "Phase Transitions": 0.271,
-    "GW": 0.388
+    "General interest": 0.243,
+    "Dark Matter": 0.581,
+    "Phase Transitions": 0.272,
+    "GW": 0.387
    },
-   "score": 0.582,
+   "score": 0.581,
    "best_topic": "Dark Matter",
    "why": {
     "keywords": {},
@@ -7425,12 +7466,12 @@
    "also": [],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.21,
-    "Dark Matter": 0.2,
+    "General interest": 0.213,
+    "Dark Matter": 0.202,
     "Phase Transitions": 0.145,
-    "GW": 0.482
+    "GW": 0.481
    },
-   "score": 0.482,
+   "score": 0.481,
    "best_topic": "GW",
    "why": {
     "keywords": {},
@@ -7478,12 +7519,12 @@
    ],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.259,
-    "Dark Matter": 0.216,
-    "Phase Transitions": 0.263,
-    "GW": 0.224
+    "General interest": 0.262,
+    "Dark Matter": 0.219,
+    "Phase Transitions": 0.264,
+    "GW": 0.225
    },
-   "score": 0.263,
+   "score": 0.264,
    "best_topic": "Phase Transitions",
    "why": {
     "keywords": {},
@@ -7521,12 +7562,12 @@
    "also": [],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.108,
-    "Dark Matter": 0.351,
+    "General interest": 0.11,
+    "Dark Matter": 0.35,
     "Phase Transitions": 0.198,
-    "GW": 0.322
+    "GW": 0.325
    },
-   "score": 0.351,
+   "score": 0.35,
    "best_topic": "Dark Matter",
    "why": {
     "keywords": {},
@@ -7565,9 +7606,9 @@
    "also": [],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.508,
-    "Dark Matter": 0.437,
-    "Phase Transitions": 0.553,
+    "General interest": 0.507,
+    "Dark Matter": 0.436,
+    "Phase Transitions": 0.552,
     "GW": 0.753
    },
    "score": 0.753,
@@ -7654,11 +7695,11 @@
    "first_seen": "2026-12-07",
    "scores": {
     "General interest": 0.28,
-    "Dark Matter": 0.58,
-    "Phase Transitions": 0.165,
-    "GW": 0.471
+    "Dark Matter": 0.579,
+    "Phase Transitions": 0.166,
+    "GW": 0.47
    },
-   "score": 0.58,
+   "score": 0.579,
    "best_topic": "Dark Matter",
    "why": {
     "keywords": {},
@@ -7704,7 +7745,7 @@
    ],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.927,
+    "General interest": 0.926,
     "Dark Matter": 0.922,
     "Phase Transitions": 0.996,
     "GW": 0.996
@@ -7747,10 +7788,10 @@
    "also": [],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.718,
+    "General interest": 0.716,
     "Dark Matter": 0.769,
     "Phase Transitions": 0.771,
-    "GW": 0.68
+    "GW": 0.679
    },
    "score": 0.771,
    "best_topic": "Phase Transitions",
@@ -7792,11 +7833,11 @@
    "first_seen": "2026-12-07",
    "scores": {
     "General interest": 0.327,
-    "Dark Matter": 0.159,
-    "Phase Transitions": 0.388,
-    "GW": 0.327
+    "Dark Matter": 0.16,
+    "Phase Transitions": 0.389,
+    "GW": 0.329
    },
-   "score": 0.388,
+   "score": 0.389,
    "best_topic": "Phase Transitions",
    "why": {
     "keywords": {},
@@ -7928,12 +7969,12 @@
    "also": [],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.469,
-    "Dark Matter": 0.314,
-    "Phase Transitions": 0.163,
+    "General interest": 0.468,
+    "Dark Matter": 0.315,
+    "Phase Transitions": 0.164,
     "GW": 0.1
    },
-   "score": 0.469,
+   "score": 0.468,
    "best_topic": "General interest",
    "why": {
     "keywords": {},
@@ -7982,12 +8023,12 @@
    ],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.437,
-    "Dark Matter": 0.645,
-    "Phase Transitions": 0.494,
-    "GW": 0.641
+    "General interest": 0.438,
+    "Dark Matter": 0.642,
+    "Phase Transitions": 0.493,
+    "GW": 0.64
    },
-   "score": 0.645,
+   "score": 0.642,
    "best_topic": "Dark Matter",
    "why": {
     "keywords": {},
@@ -8027,9 +8068,9 @@
    "also": [],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.582,
+    "General interest": 0.581,
     "Dark Matter": 0.331,
-    "Phase Transitions": 0.539,
+    "Phase Transitions": 0.538,
     "GW": 0.888
    },
    "score": 0.888,
@@ -8069,9 +8110,9 @@
    "also": [],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.533,
-    "Dark Matter": 0.178,
-    "Phase Transitions": 0.786,
+    "General interest": 0.532,
+    "Dark Matter": 0.18,
+    "Phase Transitions": 0.785,
     "GW": 0.933
    },
    "score": 0.933,
@@ -8120,12 +8161,12 @@
    ],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.245,
+    "General interest": 0.247,
     "Dark Matter": 0.241,
-    "Phase Transitions": 0.647,
+    "Phase Transitions": 0.646,
     "GW": 0.135
    },
-   "score": 0.647,
+   "score": 0.646,
    "best_topic": "Phase Transitions",
    "why": {
     "keywords": {},
@@ -8164,12 +8205,12 @@
    "also": [],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.314,
-    "Dark Matter": 0.257,
-    "Phase Transitions": 0.088,
-    "GW": 0.21
+    "General interest": 0.315,
+    "Dark Matter": 0.258,
+    "Phase Transitions": 0.09,
+    "GW": 0.211
    },
-   "score": 0.314,
+   "score": 0.315,
    "best_topic": "General interest",
    "why": {
     "keywords": {},
@@ -8208,12 +8249,12 @@
    "also": [],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.418,
-    "Dark Matter": 0.224,
-    "Phase Transitions": 0.455,
-    "GW": 0.273
+    "General interest": 0.419,
+    "Dark Matter": 0.227,
+    "Phase Transitions": 0.454,
+    "GW": 0.276
    },
-   "score": 0.455,
+   "score": 0.454,
    "best_topic": "Phase Transitions",
    "why": {
     "keywords": {},
@@ -8257,12 +8298,12 @@
    ],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.114,
+    "General interest": 0.117,
     "Dark Matter": 0.037,
     "Phase Transitions": 0.053,
     "GW": 0.043
    },
-   "score": 0.114,
+   "score": 0.117,
    "best_topic": "General interest",
    "why": {
     "keywords": {},
@@ -8300,12 +8341,12 @@
    "also": [],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.371,
+    "General interest": 0.372,
     "Dark Matter": 0.335,
     "Phase Transitions": 0.229,
     "GW": 0.106
    },
-   "score": 0.371,
+   "score": 0.372,
    "best_topic": "General interest",
    "why": {
     "keywords": {},
@@ -8348,7 +8389,7 @@
     "General interest": 0.99,
     "Dark Matter": 0.961,
     "Phase Transitions": 0.941,
-    "GW": 0.929
+    "GW": 0.928
    },
    "score": 0.99,
    "best_topic": "General interest",
@@ -8392,12 +8433,12 @@
    ],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.596,
-    "Dark Matter": 0.641,
-    "Phase Transitions": 0.7,
-    "GW": 0.637
+    "General interest": 0.595,
+    "Dark Matter": 0.638,
+    "Phase Transitions": 0.699,
+    "GW": 0.636
    },
-   "score": 0.7,
+   "score": 0.699,
    "best_topic": "Phase Transitions",
    "why": {
     "keywords": {},
@@ -8435,12 +8476,12 @@
    "also": [],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.122,
+    "General interest": 0.125,
     "Dark Matter": 0.045,
     "Phase Transitions": 0.022,
     "GW": 0.094
    },
-   "score": 0.122,
+   "score": 0.125,
    "best_topic": "General interest",
    "why": {
     "keywords": {},
@@ -8482,10 +8523,10 @@
    "scores": {
     "General interest": 0.798,
     "Dark Matter": 0.863,
-    "Phase Transitions": 0.908,
+    "Phase Transitions": 0.906,
     "GW": 0.722
    },
-   "score": 0.908,
+   "score": 0.906,
    "best_topic": "Phase Transitions",
    "why": {
     "keywords": {},
@@ -8523,12 +8564,12 @@
    "also": [],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.698,
-    "Dark Matter": 0.516,
-    "Phase Transitions": 0.304,
-    "GW": 0.504
+    "General interest": 0.695,
+    "Dark Matter": 0.515,
+    "Phase Transitions": 0.305,
+    "GW": 0.503
    },
-   "score": 0.698,
+   "score": 0.695,
    "best_topic": "General interest",
    "why": {
     "keywords": {},
@@ -8569,11 +8610,11 @@
    "first_seen": "2026-12-07",
    "scores": {
     "General interest": 0.09,
-    "Dark Matter": 0.306,
-    "Phase Transitions": 0.086,
+    "Dark Matter": 0.307,
+    "Phase Transitions": 0.088,
     "GW": 0.039
    },
-   "score": 0.306,
+   "score": 0.307,
    "best_topic": "Dark Matter",
    "why": {
     "keywords": {},
@@ -8614,11 +8655,11 @@
    "first_seen": "2026-12-07",
    "scores": {
     "General interest": 0.047,
-    "Dark Matter": 0.19,
+    "Dark Matter": 0.192,
     "Phase Transitions": 0.051,
     "GW": 0.063
    },
-   "score": 0.19,
+   "score": 0.192,
    "best_topic": "Dark Matter",
    "why": {
     "keywords": {},
@@ -8656,12 +8697,12 @@
    "also": [],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.859,
-    "Dark Matter": 0.441,
+    "General interest": 0.857,
+    "Dark Matter": 0.44,
     "Phase Transitions": 0.288,
-    "GW": 0.288
+    "GW": 0.29
    },
-   "score": 0.859,
+   "score": 0.857,
    "best_topic": "General interest",
    "why": {
     "keywords": {},
@@ -8700,12 +8741,12 @@
    "also": [],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.639,
-    "Dark Matter": 0.676,
-    "Phase Transitions": 0.508,
-    "GW": 0.294
+    "General interest": 0.638,
+    "Dark Matter": 0.675,
+    "Phase Transitions": 0.507,
+    "GW": 0.297
    },
-   "score": 0.676,
+   "score": 0.675,
    "best_topic": "Dark Matter",
    "why": {
     "keywords": {},
@@ -8747,8 +8788,8 @@
    "scores": {
     "General interest": 0.822,
     "Dark Matter": 0.247,
-    "Phase Transitions": 0.161,
-    "GW": 0.527
+    "Phase Transitions": 0.162,
+    "GW": 0.526
    },
    "score": 0.822,
    "best_topic": "General interest",
@@ -8792,12 +8833,12 @@
    "also": [],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.878,
-    "Dark Matter": 0.616,
-    "Phase Transitions": 0.608,
-    "GW": 0.167
+    "General interest": 0.877,
+    "Dark Matter": 0.613,
+    "Phase Transitions": 0.607,
+    "GW": 0.168
    },
-   "score": 0.878,
+   "score": 0.877,
    "best_topic": "General interest",
    "why": {
     "keywords": {},
@@ -8837,10 +8878,10 @@
    "also": [],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.516,
-    "Dark Matter": 0.694,
+    "General interest": 0.515,
+    "Dark Matter": 0.693,
     "Phase Transitions": 0.759,
-    "GW": 0.678
+    "GW": 0.677
    },
    "score": 0.759,
    "best_topic": "Phase Transitions",
@@ -8883,9 +8924,9 @@
    "first_seen": "2026-12-07",
    "scores": {
     "General interest": 0.337,
-    "Dark Matter": 0.31,
+    "Dark Matter": 0.311,
     "Phase Transitions": 0.818,
-    "GW": 0.457
+    "GW": 0.456
    },
    "score": 0.818,
    "best_topic": "Phase Transitions",
@@ -8924,12 +8965,12 @@
    "also": [],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.159,
+    "General interest": 0.162,
     "Dark Matter": 0.151,
-    "Phase Transitions": 0.269,
-    "GW": 0.237
+    "Phase Transitions": 0.27,
+    "GW": 0.235
    },
-   "score": 0.269,
+   "score": 0.27,
    "best_topic": "Phase Transitions",
    "why": {
     "keywords": {},
@@ -8976,12 +9017,12 @@
    ],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.788,
-    "Dark Matter": 0.602,
-    "Phase Transitions": 0.953,
+    "General interest": 0.787,
+    "Dark Matter": 0.599,
+    "Phase Transitions": 0.955,
     "GW": 0.922
    },
-   "score": 0.953,
+   "score": 0.955,
    "best_topic": "Phase Transitions",
    "why": {
     "keywords": {},
@@ -9025,9 +9066,9 @@
    "first_seen": "2026-12-07",
    "scores": {
     "General interest": 0.922,
-    "Dark Matter": 0.396,
-    "Phase Transitions": 0.108,
-    "GW": 0.349
+    "Dark Matter": 0.395,
+    "Phase Transitions": 0.11,
+    "GW": 0.352
    },
    "score": 0.922,
    "best_topic": "General interest",
@@ -9067,12 +9108,12 @@
    "also": [],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.655,
-    "Dark Matter": 0.488,
-    "Phase Transitions": 0.478,
-    "GW": 0.502
+    "General interest": 0.654,
+    "Dark Matter": 0.487,
+    "Phase Transitions": 0.476,
+    "GW": 0.501
    },
-   "score": 0.655,
+   "score": 0.654,
    "best_topic": "General interest",
    "why": {
     "keywords": {},
@@ -9113,7 +9154,7 @@
     "General interest": 0.753,
     "Dark Matter": 0.765,
     "Phase Transitions": 0.796,
-    "GW": 0.435
+    "GW": 0.434
    },
    "score": 0.796,
    "best_topic": "Phase Transitions",
@@ -9155,12 +9196,12 @@
    "also": [],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.633,
-    "Dark Matter": 0.316,
-    "Phase Transitions": 0.431,
+    "General interest": 0.632,
+    "Dark Matter": 0.317,
+    "Phase Transitions": 0.429,
     "GW": 0.157
    },
-   "score": 0.633,
+   "score": 0.632,
    "best_topic": "General interest",
    "why": {
     "keywords": {},
@@ -9199,12 +9240,12 @@
    "also": [],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.102,
-    "Dark Matter": 0.271,
+    "General interest": 0.104,
+    "Dark Matter": 0.272,
     "Phase Transitions": 0.059,
-    "GW": 0.29
+    "GW": 0.292
    },
-   "score": 0.29,
+   "score": 0.292,
    "best_topic": "GW",
    "why": {
     "keywords": {},
@@ -9253,7 +9294,7 @@
    ],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.855,
+    "General interest": 0.853,
     "Dark Matter": 0.971,
     "Phase Transitions": 0.986,
     "GW": 0.871
@@ -9299,12 +9340,12 @@
    "also": [],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.827,
-    "Dark Matter": 0.731,
-    "Phase Transitions": 0.91,
+    "General interest": 0.826,
+    "Dark Matter": 0.73,
+    "Phase Transitions": 0.908,
     "GW": 0.849
    },
-   "score": 0.91,
+   "score": 0.908,
    "best_topic": "Phase Transitions",
    "why": {
     "keywords": {},
@@ -9341,12 +9382,12 @@
    "also": [],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.296,
-    "Dark Matter": 0.214,
-    "Phase Transitions": 0.12,
-    "GW": 0.414
+    "General interest": 0.299,
+    "Dark Matter": 0.217,
+    "Phase Transitions": 0.123,
+    "GW": 0.413
    },
-   "score": 0.414,
+   "score": 0.413,
    "best_topic": "GW",
    "why": {
     "keywords": {},
@@ -9386,12 +9427,12 @@
    "also": [],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.539,
+    "General interest": 0.538,
     "Dark Matter": 0.233,
-    "Phase Transitions": 0.451,
-    "GW": 0.292
+    "Phase Transitions": 0.45,
+    "GW": 0.294
    },
-   "score": 0.539,
+   "score": 0.538,
    "best_topic": "General interest",
    "why": {
     "keywords": {},
@@ -9432,12 +9473,12 @@
    "also": [],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.069,
-    "Dark Matter": 0.073,
+    "General interest": 0.07,
+    "Dark Matter": 0.074,
     "Phase Transitions": 0.045,
     "GW": 0.022
    },
-   "score": 0.073,
+   "score": 0.074,
    "best_topic": "Dark Matter",
    "why": {
     "keywords": {},
@@ -9474,12 +9515,12 @@
    "also": [],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.849,
-    "Dark Matter": 0.533,
-    "Phase Transitions": 0.496,
-    "GW": 0.627
+    "General interest": 0.847,
+    "Dark Matter": 0.532,
+    "Phase Transitions": 0.495,
+    "GW": 0.626
    },
-   "score": 0.849,
+   "score": 0.847,
    "best_topic": "General interest",
    "why": {
     "keywords": {},
@@ -9516,7 +9557,7 @@
    "also": [],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.137,
+    "General interest": 0.139,
     "Dark Matter": 0.339,
     "Phase Transitions": 0.235,
     "GW": 0.145
@@ -9572,12 +9613,12 @@
    "also": [],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.494,
-    "Dark Matter": 0.608,
-    "Phase Transitions": 0.565,
+    "General interest": 0.493,
+    "Dark Matter": 0.605,
+    "Phase Transitions": 0.564,
     "GW": 0.571
    },
-   "score": 0.608,
+   "score": 0.605,
    "best_topic": "Dark Matter",
    "why": {
     "keywords": {},
@@ -9617,9 +9658,9 @@
    "first_seen": "2026-12-07",
    "scores": {
     "General interest": 0.771,
-    "Dark Matter": 0.682,
+    "Dark Matter": 0.681,
     "Phase Transitions": 0.902,
-    "GW": 0.835
+    "GW": 0.834
    },
    "score": 0.902,
    "best_topic": "Phase Transitions",
@@ -9663,12 +9704,12 @@
    "also": [],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.555,
-    "Dark Matter": 0.882,
-    "Phase Transitions": 0.445,
-    "GW": 0.251
+    "General interest": 0.554,
+    "Dark Matter": 0.881,
+    "Phase Transitions": 0.444,
+    "GW": 0.252
    },
-   "score": 0.882,
+   "score": 0.881,
    "best_topic": "Dark Matter",
    "why": {
     "keywords": {},
@@ -9721,7 +9762,7 @@
    "scores": {
     "General interest": 0.912,
     "Dark Matter": 0.873,
-    "Phase Transitions": 0.408,
+    "Phase Transitions": 0.409,
     "GW": 0.865
    },
    "score": 0.912,
@@ -9772,7 +9813,7 @@
    "also": [],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.847,
+    "General interest": 0.845,
     "Dark Matter": 0.867,
     "Phase Transitions": 0.845,
     "GW": 0.943
@@ -9818,12 +9859,12 @@
    "also": [],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.576,
-    "Dark Matter": 0.459,
-    "Phase Transitions": 0.341,
-    "GW": 0.878
+    "General interest": 0.575,
+    "Dark Matter": 0.458,
+    "Phase Transitions": 0.342,
+    "GW": 0.877
    },
-   "score": 0.878,
+   "score": 0.877,
    "best_topic": "GW",
    "why": {
     "keywords": {},
@@ -9864,59 +9905,16 @@
    "also": [],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.324,
+    "General interest": 0.325,
     "Dark Matter": 0.329,
-    "Phase Transitions": 0.545,
-    "GW": 0.463
+    "Phase Transitions": 0.544,
+    "GW": 0.462
    },
-   "score": 0.545,
+   "score": 0.544,
    "best_topic": "Phase Transitions",
    "why": {
     "keywords": {},
     "similarity": 0.918
-   }
-  },
-  {
-   "id": "3225439",
-   "source": "inspire",
-   "url": "https://inspirehep.net/jobs/3225439",
-   "position": "Postdoctoral research associate in hep-ph",
-   "institutions": [
-    "U. Tennessee, Knoxville"
-   ],
-   "ranks": [
-    "POSTDOC"
-   ],
-   "regions": [
-    "North America"
-   ],
-   "arxiv_categories": [
-    "hep-ph"
-   ],
-   "deadline_date": "2026-12-24",
-   "status": "open",
-   "description": "The Department of Physics and Astronomy at the University of Tennessee, Knoxville invites applications for a postdoctoral research position in theoretical particle physics and phenomenology to work with Assistant Professor Innes Bigaran.\n\nThe successful candidate will pursue research in areas including neutrino and charged-lepton phenomenology, physics beyond the Standard Model, effective field theory, and future collider physics. Particular topics of interest include the physics potential of high-energy muon colliders, neutrino interactions at current and future experiments, lepton flavor and lepton number violation, neutrino mass models, and connections between low-energy precision measurements and high-energy searches. Experience with (or interest in developing experience in) neutrino–nucleus scattering across a wide range of energies is not required, but would be an advantage.\n\nThe position is intended to provide substantial flexibility for the successful candidate to develop and lead independent research projects while collaborating with Bigaran, students, and other researchers at UT Knoxville and beyond. The candidate will have opportunities to interact with the broader particle and nuclear physics communities at UT Knoxville and with researchers at collaborating national laboratories.\n\nThe position is initially funded for two years, with an anticipated renewal for a third year subject to satisfactory performance and university policies. Support for research travel and participation in conferences and workshops will be available.\n\nAll application material must be submitted at the link provided, in accordance with university policy. Recommendation letters should be emailed directly from the writers to ibigaran@utk.edu.",
-   "contact": [
-    "Bigaran, Innes Elizabeth"
-   ],
-   "apply_urls": [
-    "https://fa-ewlq-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10659"
-   ],
-   "letter_urls": [],
-   "created": "2026-11-06",
-   "also": [],
-   "first_seen": "2026-12-07",
-   "scores": {
-    "General interest": 0.463,
-    "Dark Matter": 0.231,
-    "Phase Transitions": 0.122,
-    "GW": 0.429
-   },
-   "score": 0.463,
-   "best_topic": "General interest",
-   "why": {
-    "keywords": {},
-    "similarity": 0.932
    }
   },
   {
@@ -9958,7 +9956,7 @@
    "first_seen": "2026-12-07",
    "scores": {
     "General interest": 0.918,
-    "Dark Matter": 0.88,
+    "Dark Matter": 0.879,
     "Phase Transitions": 0.859,
     "GW": 0.892
    },
@@ -10014,10 +10012,10 @@
    ],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.604,
+    "General interest": 0.603,
     "Dark Matter": 0.714,
     "Phase Transitions": 0.624,
-    "GW": 0.537
+    "GW": 0.536
    },
    "score": 0.714,
    "best_topic": "Dark Matter",
@@ -10058,9 +10056,9 @@
    "first_seen": "2026-12-07",
    "scores": {
     "General interest": 0.769,
-    "Dark Matter": 0.704,
-    "Phase Transitions": 0.584,
-    "GW": 0.706
+    "Dark Matter": 0.703,
+    "Phase Transitions": 0.583,
+    "GW": 0.708
    },
    "score": 0.769,
    "best_topic": "General interest",
@@ -10108,12 +10106,12 @@
    ],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.361,
-    "Dark Matter": 0.48,
-    "Phase Transitions": 0.298,
-    "GW": 0.267
+    "General interest": 0.362,
+    "Dark Matter": 0.479,
+    "Phase Transitions": 0.299,
+    "GW": 0.27
    },
-   "score": 0.48,
+   "score": 0.479,
    "best_topic": "Dark Matter",
    "why": {
     "keywords": {},
@@ -10160,12 +10158,12 @@
    ],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.459,
-    "Dark Matter": 0.527,
-    "Phase Transitions": 0.482,
+    "General interest": 0.46,
+    "Dark Matter": 0.526,
+    "Phase Transitions": 0.481,
     "GW": 0.149
    },
-   "score": 0.527,
+   "score": 0.526,
    "best_topic": "Dark Matter",
    "why": {
     "keywords": {},
@@ -10203,8 +10201,8 @@
    "scores": {
     "General interest": 0.38,
     "Dark Matter": 0.706,
-    "Phase Transitions": 0.492,
-    "GW": 0.704
+    "Phase Transitions": 0.491,
+    "GW": 0.706
    },
    "score": 0.706,
    "best_topic": "Dark Matter",
@@ -10244,11 +10242,11 @@
    "first_seen": "2026-12-07",
    "scores": {
     "General interest": 0.906,
-    "Dark Matter": 0.947,
+    "Dark Matter": 0.949,
     "Phase Transitions": 0.924,
     "GW": 0.822
    },
-   "score": 0.947,
+   "score": 0.949,
    "best_topic": "Dark Matter",
    "why": {
     "keywords": {},
@@ -10289,12 +10287,12 @@
    "also": [],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.61,
-    "Dark Matter": 0.445,
-    "Phase Transitions": 0.592,
-    "GW": 0.886
+    "General interest": 0.609,
+    "Dark Matter": 0.444,
+    "Phase Transitions": 0.591,
+    "GW": 0.885
    },
-   "score": 0.886,
+   "score": 0.885,
    "best_topic": "GW",
    "why": {
     "keywords": {},
@@ -10381,7 +10379,7 @@
    "scores": {
     "General interest": 0.955,
     "Dark Matter": 0.963,
-    "Phase Transitions": 0.961,
+    "Phase Transitions": 0.959,
     "GW": 0.908
    },
    "score": 0.963,
@@ -10434,10 +10432,10 @@
    ],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.629,
+    "General interest": 0.628,
     "Dark Matter": 0.773,
     "Phase Transitions": 0.769,
-    "GW": 0.696
+    "GW": 0.697
    },
    "score": 0.773,
    "best_topic": "Dark Matter",
@@ -10479,10 +10477,10 @@
    "also": [],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.404,
+    "General interest": 0.405,
     "Dark Matter": 0.767,
-    "Phase Transitions": 0.398,
-    "GW": 0.653
+    "Phase Transitions": 0.399,
+    "GW": 0.652
    },
    "score": 0.767,
    "best_topic": "Dark Matter",
@@ -10572,11 +10570,11 @@
    "first_seen": "2026-12-07",
    "scores": {
     "General interest": 0.667,
-    "Dark Matter": 0.586,
-    "Phase Transitions": 0.739,
-    "GW": 0.567
+    "Dark Matter": 0.585,
+    "Phase Transitions": 0.738,
+    "GW": 0.566
    },
-   "score": 0.739,
+   "score": 0.738,
    "best_topic": "Phase Transitions",
    "why": {
     "keywords": {},
@@ -10612,12 +10610,12 @@
    "also": [],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.422,
-    "Dark Matter": 0.684,
-    "Phase Transitions": 0.567,
-    "GW": 0.4
+    "General interest": 0.423,
+    "Dark Matter": 0.683,
+    "Phase Transitions": 0.566,
+    "GW": 0.399
    },
-   "score": 0.684,
+   "score": 0.683,
    "best_topic": "Dark Matter",
    "why": {
     "keywords": {},
@@ -10654,12 +10652,12 @@
    "also": [],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.365,
-    "Dark Matter": 0.563,
-    "Phase Transitions": 0.396,
-    "GW": 0.304
+    "General interest": 0.366,
+    "Dark Matter": 0.562,
+    "Phase Transitions": 0.397,
+    "GW": 0.307
    },
-   "score": 0.563,
+   "score": 0.562,
    "best_topic": "Dark Matter",
    "why": {
     "keywords": {},
@@ -10708,10 +10706,10 @@
    ],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.704,
+    "General interest": 0.701,
     "Dark Matter": 0.939,
     "Phase Transitions": 0.71,
-    "GW": 0.688
+    "GW": 0.687
    },
    "score": 0.939,
    "best_topic": "Dark Matter",
@@ -10761,8 +10759,8 @@
    "scores": {
     "General interest": 0.802,
     "Dark Matter": 0.855,
-    "Phase Transitions": 0.749,
-    "GW": 0.445
+    "Phase Transitions": 0.748,
+    "GW": 0.444
    },
    "score": 0.855,
    "best_topic": "Dark Matter",
@@ -10808,12 +10806,12 @@
    ],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.512,
-    "Dark Matter": 0.5,
-    "Phase Transitions": 0.606,
-    "GW": 0.431
+    "General interest": 0.511,
+    "Dark Matter": 0.499,
+    "Phase Transitions": 0.605,
+    "GW": 0.429
    },
-   "score": 0.606,
+   "score": 0.605,
    "best_topic": "Phase Transitions",
    "why": {
     "keywords": {},
@@ -10861,12 +10859,12 @@
    ],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.527,
-    "Dark Matter": 0.627,
-    "Phase Transitions": 0.439,
-    "GW": 0.31
+    "General interest": 0.526,
+    "Dark Matter": 0.624,
+    "Phase Transitions": 0.438,
+    "GW": 0.313
    },
-   "score": 0.627,
+   "score": 0.624,
    "best_topic": "Dark Matter",
    "why": {
     "keywords": {},
@@ -10905,12 +10903,12 @@
    "also": [],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.841,
-    "Dark Matter": 0.653,
-    "Phase Transitions": 0.635,
-    "GW": 0.541
+    "General interest": 0.84,
+    "Dark Matter": 0.652,
+    "Phase Transitions": 0.634,
+    "GW": 0.54
    },
-   "score": 0.841,
+   "score": 0.84,
    "best_topic": "General interest",
    "why": {
     "keywords": {},
@@ -10960,12 +10958,12 @@
    ],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.71,
-    "Dark Matter": 0.788,
-    "Phase Transitions": 0.6,
-    "GW": 0.439
+    "General interest": 0.708,
+    "Dark Matter": 0.787,
+    "Phase Transitions": 0.599,
+    "GW": 0.438
    },
-   "score": 0.788,
+   "score": 0.787,
    "best_topic": "Dark Matter",
    "why": {
     "keywords": {},
@@ -11014,9 +11012,9 @@
    ],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.931,
+    "General interest": 0.93,
     "Dark Matter": 0.98,
-    "Phase Transitions": 0.947,
+    "Phase Transitions": 0.949,
     "GW": 0.912
    },
    "score": 0.98,
@@ -11059,10 +11057,10 @@
    "also": [],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.104,
-    "Dark Matter": 0.206,
+    "General interest": 0.106,
+    "Dark Matter": 0.209,
     "Phase Transitions": 0.247,
-    "GW": 0.114
+    "GW": 0.115
    },
    "score": 0.247,
    "best_topic": "Phase Transitions",
@@ -11103,12 +11101,12 @@
    "also": [],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.561,
-    "Dark Matter": 0.884,
+    "General interest": 0.56,
+    "Dark Matter": 0.883,
     "Phase Transitions": 0.755,
     "GW": 0.673
    },
-   "score": 0.884,
+   "score": 0.883,
    "best_topic": "Dark Matter",
    "why": {
     "keywords": {},
@@ -11150,12 +11148,12 @@
    "also": [],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.471,
+    "General interest": 0.47,
     "Dark Matter": 0.249,
-    "Phase Transitions": 0.118,
+    "Phase Transitions": 0.121,
     "GW": 0.202
    },
-   "score": 0.471,
+   "score": 0.47,
    "best_topic": "General interest",
    "why": {
     "keywords": {},
@@ -11194,7 +11192,7 @@
    "scores": {
     "General interest": 0.937,
     "Dark Matter": 0.969,
-    "Phase Transitions": 0.931,
+    "Phase Transitions": 0.93,
     "GW": 0.945
    },
    "score": 0.969,
@@ -11276,8 +11274,8 @@
    "also": [],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.388,
-    "Dark Matter": 0.384,
+    "General interest": 0.389,
+    "Dark Matter": 0.382,
     "Phase Transitions": 0.806,
     "GW": 0.724
    },
@@ -11329,7 +11327,7 @@
    "scores": {
     "General interest": 0.969,
     "Dark Matter": 0.902,
-    "Phase Transitions": 0.918,
+    "Phase Transitions": 0.916,
     "GW": 0.867
    },
    "score": 0.969,
@@ -11372,12 +11370,12 @@
    "also": [],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.443,
-    "Dark Matter": 0.312,
-    "Phase Transitions": 0.427,
+    "General interest": 0.444,
+    "Dark Matter": 0.313,
+    "Phase Transitions": 0.425,
     "GW": 0.376
    },
-   "score": 0.443,
+   "score": 0.444,
    "best_topic": "General interest",
    "why": {
     "keywords": {},
@@ -11423,12 +11421,12 @@
    ],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.741,
+    "General interest": 0.74,
     "Dark Matter": 0.859,
-    "Phase Transitions": 0.951,
+    "Phase Transitions": 0.953,
     "GW": 0.914
    },
-   "score": 0.951,
+   "score": 0.953,
    "best_topic": "Phase Transitions",
    "why": {
     "keywords": {},
@@ -11453,9 +11451,9 @@
     "hep-ex",
     "nucl-ex"
    ],
-   "deadline_date": "2027-02-28",
+   "deadline_date": "2027-03-31",
    "status": "open",
-   "description": "One postdoctoral position is available at IHEP (Chinese Academy of Sciences) to work on atmospheric neutrinos at the Jiangmen Underground Neutrino Observatory (JUNO), from first-principles flux predictions to neutrino interactions in the detector and the neutrino mass ordering.\n\nInternational candidates are warmly welcomed. The initial appointment is for two years, renewable for a further 1-2 years subject to performance. Successful postdocs are encouraged to apply for competitive fellowships through the Chinese Academy of Sciences, the China Postdoctoral Science Foundation, or the National Natural Science Foundation of China (NSFC), and can advance towards tenure-track faculty positions at IHEP.\n\nThe successful candidate will produce physics results with JUNO, working in the neutrino group of the Experimental Physics Division (EPD) on one or more of the following topics:\n\n- Atmospheric neutrino interactions in the JUNO liquid scintillator with neutrino event generators (GENIE / NuWro), including event rates, spectra and flavour composition;\n- Neutral-current atmospheric-neutrino backgrounds for the DSNB, nucleon-decay and other low-energy analyses;\n- Propagation of flux and cross-section uncertainties to the neutrino mass ordering sensitivity with atmospheric neutrinos;\n- Comparison of atmospheric flux predictions with JUNO data (atmospheric neutrino and cosmic muon measurements).\n\nRequirements:\n- PhD (completed or near completion) in particle, astroparticle or nuclear physics, or a related field;\n- Programming skills in C++ and ROOT;\n- Experience in Monte Carlo simulation and/or data analysis.\n\nThe following would be an asset:\n- Experience with neutrino interaction generators (GENIE, NuWro, NEUT) and/or Geant4, or with cross-section systematics;\n- Atmospheric-neutrino or oscillation analyses (e.g. Super-K/Hyper-K, IceCube-DeepCore, KM3NeT-ORCA, NOvA, T2K, DUNE).\n\nApplicants should submit:\n- a curriculum vitae with a full publication list;\n- a brief (1-2 page) statement of research interests; and\n- three recommendation letters to be sent to ralejandro@ihep.ac.cn\n\nApplications received before 15 December 2026 will be given priority.\nContact: Alejandro Reina Conde (ralejandro@ihep.ac.cn)",
+   "description": "One postdoctoral position is available at IHEP (Chinese Academy of Sciences) to work on atmospheric neutrinos at the Jiangmen Underground Neutrino Observatory (JUNO), from first-principles flux predictions to neutrino interactions in the detector and the neutrino mass ordering.\n\nInternational candidates are warmly welcomed. The initial appointment is for two years, renewable for a further 1-2 years subject to performance. Successful postdocs are encouraged to apply for competitive fellowships through the Chinese Academy of Sciences, the China Postdoctoral Science Foundation, or the National Natural Science Foundation of China (NSFC), and can advance towards tenure-track faculty positions at IHEP.\n\nThe successful candidate will produce physics results with JUNO, working in the neutrino group of the Experimental Physics Division (EPD) on one or more of the following topics:\n\n- Atmospheric neutrino interactions in the JUNO liquid scintillator with neutrino event generators (GENIE / NuWro), including event rates, spectra and flavour composition;\n- Neutral-current atmospheric-neutrino backgrounds for the DSNB, nucleon-decay and other low-energy analyses;\n- Propagation of flux and cross-section uncertainties to the neutrino mass ordering sensitivity with atmospheric neutrinos;\n- Comparison of atmospheric flux predictions with JUNO data (atmospheric neutrino and cosmic muon measurements).\n\nRequirements:\n- PhD (completed or near completion) in particle, astroparticle or nuclear physics, or a related field;\n- Programming skills in C++ and ROOT;\n- Experience in Monte Carlo simulation and/or data analysis.\n\nThe following would be an asset:\n- Experience with neutrino interaction generators (GENIE, NuWro, NEUT) and/or Geant4, or with cross-section systematics;\n- Atmospheric-neutrino or oscillation analyses (e.g. Super-K/Hyper-K, IceCube-DeepCore, KM3NeT-ORCA, NOvA, T2K, DUNE).\n\nApplicants should submit:\n- a curriculum vitae with a full publication list;\n- a brief (1-2 page) statement of research interests; and\n- three recommendation letters to be sent to ralejandro@ihep.ac.cn\n\nApplications received before 31 January 2027 will be given priority.\nContact: Alejandro Reina Conde (ralejandro@ihep.ac.cn)",
    "contact": [
     "Alejandro Reina Conde"
    ],
@@ -11465,12 +11463,12 @@
    "also": [],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.976,
-    "Dark Matter": 0.559,
-    "Phase Transitions": 0.631,
-    "GW": 0.265
+    "General interest": 0.975,
+    "Dark Matter": 0.558,
+    "Phase Transitions": 0.63,
+    "GW": 0.268
    },
-   "score": 0.976,
+   "score": 0.975,
    "best_topic": "General interest",
    "why": {
     "keywords": {},
@@ -11518,11 +11516,11 @@
    "first_seen": "2026-12-07",
    "scores": {
     "General interest": 0.427,
-    "Dark Matter": 0.639,
-    "Phase Transitions": 0.476,
-    "GW": 0.371
+    "Dark Matter": 0.636,
+    "Phase Transitions": 0.474,
+    "GW": 0.372
    },
-   "score": 0.639,
+   "score": 0.636,
    "best_topic": "Dark Matter",
    "why": {
     "keywords": {},
@@ -11560,12 +11558,12 @@
    "also": [],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.645,
-    "Dark Matter": 0.61,
-    "Phase Transitions": 0.735,
-    "GW": 0.647
+    "General interest": 0.644,
+    "Dark Matter": 0.607,
+    "Phase Transitions": 0.734,
+    "GW": 0.646
    },
-   "score": 0.735,
+   "score": 0.734,
    "best_topic": "Phase Transitions",
    "why": {
     "keywords": {},
@@ -11612,12 +11610,12 @@
    ],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.294,
+    "General interest": 0.297,
     "Dark Matter": 0.245,
-    "Phase Transitions": 0.171,
-    "GW": 0.116
+    "Phase Transitions": 0.172,
+    "GW": 0.117
    },
-   "score": 0.294,
+   "score": 0.297,
    "best_topic": "General interest",
    "why": {
     "keywords": {},
@@ -11727,7 +11725,7 @@
     "General interest": 0.671,
     "Dark Matter": 0.851,
     "Phase Transitions": 0.849,
-    "GW": 0.837
+    "GW": 0.836
    },
    "score": 0.851,
    "best_topic": "Dark Matter",
@@ -11768,12 +11766,12 @@
    "also": [],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.178,
+    "General interest": 0.18,
     "Dark Matter": 0.088,
     "Phase Transitions": 0.151,
     "GW": 0.153
    },
-   "score": 0.178,
+   "score": 0.18,
    "best_topic": "General interest",
    "why": {
     "keywords": {},
@@ -11811,12 +11809,12 @@
    "also": [],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.11,
+    "General interest": 0.112,
     "Dark Matter": 0.092,
-    "Phase Transitions": 0.1,
+    "Phase Transitions": 0.102,
     "GW": 0.049
    },
-   "score": 0.11,
+   "score": 0.112,
    "best_topic": "General interest",
    "why": {
     "keywords": {},
@@ -11852,12 +11850,12 @@
    "also": [],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.216,
-    "Dark Matter": 0.198,
-    "Phase Transitions": 0.273,
-    "GW": 0.255
+    "General interest": 0.219,
+    "Dark Matter": 0.2,
+    "Phase Transitions": 0.274,
+    "GW": 0.256
    },
-   "score": 0.273,
+   "score": 0.274,
    "best_topic": "Phase Transitions",
    "why": {
     "keywords": {},
@@ -11895,8 +11893,8 @@
    "also": [],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.584,
-    "Dark Matter": 0.588,
+    "General interest": 0.583,
+    "Dark Matter": 0.587,
     "Phase Transitions": 0.665,
     "GW": 0.967
    },
@@ -11949,12 +11947,12 @@
    ],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.406,
-    "Dark Matter": 0.727,
-    "Phase Transitions": 0.52,
-    "GW": 0.392
+    "General interest": 0.407,
+    "Dark Matter": 0.726,
+    "Phase Transitions": 0.519,
+    "GW": 0.391
    },
-   "score": 0.727,
+   "score": 0.726,
    "best_topic": "Dark Matter",
    "why": {
     "keywords": {},
@@ -12043,7 +12041,7 @@
     "General interest": 0.89,
     "Dark Matter": 0.904,
     "Phase Transitions": 0.933,
-    "GW": 0.747
+    "GW": 0.746
    },
    "score": 0.933,
    "best_topic": "Phase Transitions",
@@ -12082,12 +12080,12 @@
    "also": [],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.288,
+    "General interest": 0.29,
     "Dark Matter": 0.243,
-    "Phase Transitions": 0.206,
+    "Phase Transitions": 0.207,
     "GW": 0.11
    },
-   "score": 0.288,
+   "score": 0.29,
    "best_topic": "General interest",
    "why": {
     "keywords": {},
@@ -12139,12 +12137,12 @@
    ],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.68,
-    "Dark Matter": 0.657,
-    "Phase Transitions": 0.776,
-    "GW": 0.7
+    "General interest": 0.677,
+    "Dark Matter": 0.656,
+    "Phase Transitions": 0.775,
+    "GW": 0.701
    },
-   "score": 0.776,
+   "score": 0.775,
    "best_topic": "Phase Transitions",
    "why": {
     "keywords": {},
@@ -12243,7 +12241,7 @@
    "scores": {
     "General interest": 0.939,
     "Dark Matter": 0.665,
-    "Phase Transitions": 0.69,
+    "Phase Transitions": 0.689,
     "GW": 0.62
    },
    "score": 0.939,
@@ -12295,11 +12293,11 @@
    "first_seen": "2026-12-07",
    "scores": {
     "General interest": 0.055,
-    "Dark Matter": 0.161,
+    "Dark Matter": 0.162,
     "Phase Transitions": 0.133,
     "GW": 0.084
    },
-   "score": 0.161,
+   "score": 0.162,
    "best_topic": "Dark Matter",
    "why": {
     "keywords": {},
@@ -12339,12 +12337,12 @@
    "also": [],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.237,
-    "Dark Matter": 0.473,
-    "Phase Transitions": 0.504,
-    "GW": 0.449
+    "General interest": 0.239,
+    "Dark Matter": 0.472,
+    "Phase Transitions": 0.503,
+    "GW": 0.448
    },
-   "score": 0.504,
+   "score": 0.503,
    "best_topic": "Phase Transitions",
    "why": {
     "keywords": {},
@@ -12385,9 +12383,9 @@
    "also": [],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.712,
+    "General interest": 0.71,
     "Dark Matter": 0.941,
-    "Phase Transitions": 0.678,
+    "Phase Transitions": 0.677,
     "GW": 0.755
    },
    "score": 0.941,
@@ -12428,11 +12426,11 @@
    "first_seen": "2026-12-07",
    "scores": {
     "General interest": 0.333,
-    "Dark Matter": 0.38,
-    "Phase Transitions": 0.692,
+    "Dark Matter": 0.378,
+    "Phase Transitions": 0.691,
     "GW": 0.096
    },
-   "score": 0.692,
+   "score": 0.691,
    "best_topic": "Phase Transitions",
    "why": {
     "keywords": {},
@@ -12488,12 +12486,12 @@
    ],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.188,
-    "Dark Matter": 0.222,
-    "Phase Transitions": 0.5,
-    "GW": 0.576
+    "General interest": 0.19,
+    "Dark Matter": 0.225,
+    "Phase Transitions": 0.499,
+    "GW": 0.575
    },
-   "score": 0.576,
+   "score": 0.575,
    "best_topic": "GW",
    "why": {
     "keywords": {},
@@ -12544,8 +12542,8 @@
    "first_seen": "2026-12-07",
    "scores": {
     "General interest": 0.665,
-    "Dark Matter": 0.529,
-    "Phase Transitions": 0.614,
+    "Dark Matter": 0.528,
+    "Phase Transitions": 0.613,
     "GW": 0.798
    },
    "score": 0.798,
@@ -12599,12 +12597,12 @@
    ],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.218,
-    "Dark Matter": 0.514,
-    "Phase Transitions": 0.469,
-    "GW": 0.361
+    "General interest": 0.221,
+    "Dark Matter": 0.513,
+    "Phase Transitions": 0.468,
+    "GW": 0.362
    },
-   "score": 0.514,
+   "score": 0.513,
    "best_topic": "Dark Matter",
    "why": {
     "keywords": {},
@@ -12654,10 +12652,10 @@
    ],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.676,
+    "General interest": 0.673,
     "Dark Matter": 0.771,
     "Phase Transitions": 0.722,
-    "GW": 0.522
+    "GW": 0.521
    },
    "score": 0.771,
    "best_topic": "Dark Matter",
@@ -12710,12 +12708,12 @@
    ],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.476,
-    "Dark Matter": 0.418,
-    "Phase Transitions": 0.651,
-    "GW": 0.778
+    "General interest": 0.474,
+    "Dark Matter": 0.417,
+    "Phase Transitions": 0.65,
+    "GW": 0.777
    },
-   "score": 0.778,
+   "score": 0.777,
    "best_topic": "GW",
    "why": {
     "keywords": {},
@@ -12761,12 +12759,12 @@
    ],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.373,
-    "Dark Matter": 0.508,
-    "Phase Transitions": 0.473,
-    "GW": 0.22
+    "General interest": 0.374,
+    "Dark Matter": 0.507,
+    "Phase Transitions": 0.472,
+    "GW": 0.221
    },
-   "score": 0.508,
+   "score": 0.507,
    "best_topic": "Dark Matter",
    "why": {
     "keywords": {},
@@ -12851,12 +12849,12 @@
    "also": [],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.465,
-    "Dark Matter": 0.467,
+    "General interest": 0.464,
+    "Dark Matter": 0.466,
     "Phase Transitions": 0.286,
-    "GW": 0.555
+    "GW": 0.554
    },
-   "score": 0.555,
+   "score": 0.554,
    "best_topic": "GW",
    "why": {
     "keywords": {},
@@ -12898,12 +12896,12 @@
    "also": [],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.304,
-    "Dark Matter": 0.543,
-    "Phase Transitions": 0.39,
-    "GW": 0.529
+    "General interest": 0.307,
+    "Dark Matter": 0.542,
+    "Phase Transitions": 0.391,
+    "GW": 0.528
    },
-   "score": 0.543,
+   "score": 0.542,
    "best_topic": "Dark Matter",
    "why": {
     "keywords": {},
@@ -12941,12 +12939,12 @@
    "also": [],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.869,
+    "General interest": 0.867,
     "Dark Matter": 0.669,
-    "Phase Transitions": 0.839,
-    "GW": 0.418
+    "Phase Transitions": 0.838,
+    "GW": 0.419
    },
-   "score": 0.869,
+   "score": 0.867,
    "best_topic": "General interest",
    "why": {
     "keywords": {},
@@ -12987,12 +12985,12 @@
    "also": [],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.41,
-    "Dark Matter": 0.296,
-    "Phase Transitions": 0.308,
-    "GW": 0.71
+    "General interest": 0.411,
+    "Dark Matter": 0.297,
+    "Phase Transitions": 0.309,
+    "GW": 0.712
    },
-   "score": 0.71,
+   "score": 0.712,
    "best_topic": "GW",
    "why": {
     "keywords": {},
@@ -13033,12 +13031,12 @@
    "also": [],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.316,
-    "Dark Matter": 0.18,
+    "General interest": 0.317,
+    "Dark Matter": 0.182,
     "Phase Transitions": 0.143,
     "GW": 0.057
    },
-   "score": 0.316,
+   "score": 0.317,
    "best_topic": "General interest",
    "why": {
     "keywords": {},
@@ -13079,10 +13077,10 @@
    "also": [],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.79,
-    "Dark Matter": 0.778,
+    "General interest": 0.789,
+    "Dark Matter": 0.777,
     "Phase Transitions": 0.808,
-    "GW": 0.578
+    "GW": 0.577
    },
    "score": 0.808,
    "best_topic": "Phase Transitions",
@@ -13131,9 +13129,9 @@
    "also": [],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.794,
-    "Dark Matter": 0.62,
-    "Phase Transitions": 0.527,
+    "General interest": 0.793,
+    "Dark Matter": 0.618,
+    "Phase Transitions": 0.526,
     "GW": 0.894
    },
    "score": 0.894,
@@ -13173,11 +13171,11 @@
    "first_seen": "2026-12-07",
    "scores": {
     "General interest": 0.331,
-    "Dark Matter": 0.469,
-    "Phase Transitions": 0.3,
-    "GW": 0.467
+    "Dark Matter": 0.468,
+    "Phase Transitions": 0.301,
+    "GW": 0.466
    },
-   "score": 0.469,
+   "score": 0.468,
    "best_topic": "Dark Matter",
    "why": {
     "keywords": {},
@@ -13217,12 +13215,12 @@
    "also": [],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.496,
-    "Dark Matter": 0.267,
+    "General interest": 0.495,
+    "Dark Matter": 0.268,
     "Phase Transitions": 0.067,
-    "GW": 0.218
+    "GW": 0.219
    },
-   "score": 0.496,
+   "score": 0.495,
    "best_topic": "General interest",
    "why": {
     "keywords": {},
@@ -13262,12 +13260,12 @@
    "also": [],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.871,
-    "Dark Matter": 0.643,
-    "Phase Transitions": 0.578,
-    "GW": 0.365
+    "General interest": 0.869,
+    "Dark Matter": 0.64,
+    "Phase Transitions": 0.577,
+    "GW": 0.366
    },
-   "score": 0.871,
+   "score": 0.869,
    "best_topic": "General interest",
    "why": {
     "keywords": {},
@@ -13457,10 +13455,10 @@
    "also": [],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.594,
-    "Dark Matter": 0.567,
+    "General interest": 0.593,
+    "Dark Matter": 0.566,
     "Phase Transitions": 0.663,
-    "GW": 0.594
+    "GW": 0.593
    },
    "score": 0.663,
    "best_topic": "Phase Transitions",
@@ -13500,10 +13498,10 @@
    "also": [],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.735,
+    "General interest": 0.732,
     "Dark Matter": 0.982,
     "Phase Transitions": 0.922,
-    "GW": 0.741
+    "GW": 0.74
    },
    "score": 0.982,
    "best_topic": "Dark Matter",
@@ -13546,12 +13544,12 @@
    "also": [],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.312,
+    "General interest": 0.313,
     "Dark Matter": 0.29,
-    "Phase Transitions": 0.222,
-    "GW": 0.28
+    "Phase Transitions": 0.223,
+    "GW": 0.282
    },
-   "score": 0.312,
+   "score": 0.313,
    "best_topic": "General interest",
    "why": {
     "keywords": {},
@@ -13599,12 +13597,12 @@
    "also": [],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.155,
-    "Dark Matter": 0.167,
-    "Phase Transitions": 0.441,
-    "GW": 0.208
+    "General interest": 0.157,
+    "Dark Matter": 0.17,
+    "Phase Transitions": 0.44,
+    "GW": 0.209
    },
-   "score": 0.441,
+   "score": 0.44,
    "best_topic": "Phase Transitions",
    "why": {
     "keywords": {},
@@ -13651,7 +13649,7 @@
     "General interest": 0.033,
     "Dark Matter": 0.11,
     "Phase Transitions": 0.037,
-    "GW": 0.071
+    "GW": 0.072
    },
    "score": 0.11,
    "best_topic": "Dark Matter",
@@ -13692,12 +13690,12 @@
    "also": [],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.171,
-    "Dark Matter": 0.116,
-    "Phase Transitions": 0.073,
-    "GW": 0.335
+    "General interest": 0.174,
+    "Dark Matter": 0.117,
+    "Phase Transitions": 0.074,
+    "GW": 0.337
    },
-   "score": 0.335,
+   "score": 0.337,
    "best_topic": "GW",
    "why": {
     "keywords": {},
@@ -13736,12 +13734,12 @@
    "also": [],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.884,
-    "Dark Matter": 0.355,
+    "General interest": 0.883,
+    "Dark Matter": 0.354,
     "Phase Transitions": 0.329,
     "GW": 0.247
    },
-   "score": 0.884,
+   "score": 0.883,
    "best_topic": "General interest",
    "why": {
     "keywords": {},
@@ -13782,12 +13780,12 @@
    "also": [],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.724,
-    "Dark Matter": 0.512,
+    "General interest": 0.722,
+    "Dark Matter": 0.511,
     "Phase Transitions": 0.292,
-    "GW": 0.271
+    "GW": 0.274
    },
-   "score": 0.724,
+   "score": 0.722,
    "best_topic": "General interest",
    "why": {
     "keywords": {},
@@ -13830,7 +13828,7 @@
    "first_seen": "2026-12-07",
    "scores": {
     "General interest": 0.982,
-    "Dark Matter": 0.414,
+    "Dark Matter": 0.413,
     "Phase Transitions": 0.331,
     "GW": 0.155
    },
@@ -13875,9 +13873,9 @@
    "also": [],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.733,
-    "Dark Matter": 0.549,
-    "Phase Transitions": 0.747,
+    "General interest": 0.73,
+    "Dark Matter": 0.548,
+    "Phase Transitions": 0.746,
     "GW": 0.98
    },
    "score": 0.98,
@@ -13916,12 +13914,12 @@
    "also": [],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.653,
+    "General interest": 0.652,
     "Dark Matter": 0.571,
-    "Phase Transitions": 0.782,
-    "GW": 0.339
+    "Phase Transitions": 0.781,
+    "GW": 0.342
    },
-   "score": 0.782,
+   "score": 0.781,
    "best_topic": "Phase Transitions",
    "why": {
     "keywords": {},
@@ -13962,12 +13960,12 @@
    "also": [],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.482,
-    "Dark Matter": 0.827,
-    "Phase Transitions": 0.559,
-    "GW": 0.32
+    "General interest": 0.481,
+    "Dark Matter": 0.826,
+    "Phase Transitions": 0.558,
+    "GW": 0.323
    },
-   "score": 0.827,
+   "score": 0.826,
    "best_topic": "Dark Matter",
    "why": {
     "keywords": {},
@@ -14006,11 +14004,11 @@
    "first_seen": "2026-12-07",
    "scores": {
     "General interest": 0.041,
-    "Dark Matter": 0.069,
+    "Dark Matter": 0.07,
     "Phase Transitions": 0.076,
-    "GW": 0.239
+    "GW": 0.237
    },
-   "score": 0.239,
+   "score": 0.237,
    "best_topic": "GW",
    "why": {
     "keywords": {},
@@ -14049,12 +14047,12 @@
    "also": [],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.12,
-    "Dark Matter": 0.308,
-    "Phase Transitions": 0.212,
+    "General interest": 0.123,
+    "Dark Matter": 0.309,
+    "Phase Transitions": 0.213,
     "GW": 0.141
    },
-   "score": 0.308,
+   "score": 0.309,
    "best_topic": "Dark Matter",
    "why": {
     "keywords": {},
@@ -14092,9 +14090,9 @@
    "first_seen": "2026-12-07",
    "scores": {
     "General interest": 0.908,
-    "Dark Matter": 0.298,
+    "Dark Matter": 0.299,
     "Phase Transitions": 0.243,
-    "GW": 0.235
+    "GW": 0.233
    },
    "score": 0.908,
    "best_topic": "General interest",
@@ -14135,12 +14133,12 @@
    "also": [],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.739,
+    "General interest": 0.736,
     "Dark Matter": 0.718,
-    "Phase Transitions": 0.267,
-    "GW": 0.539
+    "Phase Transitions": 0.268,
+    "GW": 0.538
    },
-   "score": 0.739,
+   "score": 0.736,
    "best_topic": "General interest",
    "why": {
     "keywords": {},
@@ -14187,12 +14185,12 @@
    ],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.929,
+    "General interest": 0.928,
     "Dark Matter": 0.81,
-    "Phase Transitions": 0.741,
-    "GW": 0.441
+    "Phase Transitions": 0.74,
+    "GW": 0.44
    },
-   "score": 0.929,
+   "score": 0.928,
    "best_topic": "General interest",
    "why": {
     "keywords": {},
@@ -14230,12 +14228,12 @@
    "also": [],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.835,
-    "Dark Matter": 0.68,
-    "Phase Transitions": 0.412,
-    "GW": 0.684
+    "General interest": 0.834,
+    "Dark Matter": 0.679,
+    "Phase Transitions": 0.413,
+    "GW": 0.683
    },
-   "score": 0.835,
+   "score": 0.834,
    "best_topic": "General interest",
    "why": {
     "keywords": {},
@@ -14273,11 +14271,11 @@
    "first_seen": "2026-12-07",
    "scores": {
     "General interest": 0.376,
-    "Dark Matter": 0.347,
-    "Phase Transitions": 0.394,
-    "GW": 0.329
+    "Dark Matter": 0.346,
+    "Phase Transitions": 0.395,
+    "GW": 0.331
    },
-   "score": 0.394,
+   "score": 0.395,
    "best_topic": "Phase Transitions",
    "why": {
     "keywords": {},
@@ -14315,9 +14313,9 @@
    "also": [],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.557,
-    "Dark Matter": 0.265,
-    "Phase Transitions": 0.392,
+    "General interest": 0.556,
+    "Dark Matter": 0.266,
+    "Phase Transitions": 0.393,
     "GW": 0.773
    },
    "score": 0.773,
@@ -14356,12 +14354,12 @@
    "also": [],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.208,
+    "General interest": 0.211,
     "Dark Matter": 0.043,
     "Phase Transitions": 0.041,
     "GW": 0.018
    },
-   "score": 0.208,
+   "score": 0.211,
    "best_topic": "General interest",
    "why": {
     "keywords": {},
@@ -14403,7 +14401,7 @@
     "General interest": 0.063,
     "Dark Matter": 0.053,
     "Phase Transitions": 0.082,
-    "GW": 0.073
+    "GW": 0.074
    },
    "score": 0.082,
    "best_topic": "Phase Transitions",
@@ -14449,7 +14447,7 @@
     "General interest": 0.994,
     "Dark Matter": 0.959,
     "Phase Transitions": 0.969,
-    "GW": 0.794
+    "GW": 0.793
    },
    "score": 0.994,
    "best_topic": "General interest",
@@ -14503,9 +14501,9 @@
    "first_seen": "2026-12-07",
    "scores": {
     "General interest": 0.971,
-    "Dark Matter": 0.739,
-    "Phase Transitions": 0.643,
-    "GW": 0.404
+    "Dark Matter": 0.738,
+    "Phase Transitions": 0.642,
+    "GW": 0.403
    },
    "score": 0.971,
    "best_topic": "General interest",
@@ -14557,9 +14555,9 @@
    ],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.682,
+    "General interest": 0.679,
     "Dark Matter": 0.673,
-    "Phase Transitions": 0.563,
+    "Phase Transitions": 0.562,
     "GW": 0.8
    },
    "score": 0.8,
@@ -14610,12 +14608,12 @@
    "also": [],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.48,
-    "Dark Matter": 0.633,
-    "Phase Transitions": 0.457,
-    "GW": 0.461
+    "General interest": 0.479,
+    "Dark Matter": 0.63,
+    "Phase Transitions": 0.456,
+    "GW": 0.46
    },
-   "score": 0.633,
+   "score": 0.63,
    "best_topic": "Dark Matter",
    "why": {
     "keywords": {},
@@ -14651,9 +14649,9 @@
    "also": [],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.867,
+    "General interest": 0.865,
     "Dark Matter": 0.988,
-    "Phase Transitions": 0.929,
+    "Phase Transitions": 0.928,
     "GW": 0.984
    },
    "score": 0.988,
@@ -14695,12 +14693,12 @@
    "also": [],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.124,
+    "General interest": 0.127,
     "Dark Matter": 0.108,
-    "Phase Transitions": 0.253,
+    "Phase Transitions": 0.254,
     "GW": 0.2
    },
-   "score": 0.253,
+   "score": 0.254,
    "best_topic": "Phase Transitions",
    "why": {
     "keywords": {},
@@ -14740,12 +14738,12 @@
    "also": [],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.284,
-    "Dark Matter": 0.406,
-    "Phase Transitions": 0.255,
-    "GW": 0.216
+    "General interest": 0.286,
+    "Dark Matter": 0.405,
+    "Phase Transitions": 0.256,
+    "GW": 0.217
    },
-   "score": 0.406,
+   "score": 0.405,
    "best_topic": "Dark Matter",
    "why": {
     "keywords": {},
@@ -14783,12 +14781,12 @@
    "also": [],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.839,
-    "Dark Matter": 0.427,
-    "Phase Transitions": 0.318,
+    "General interest": 0.838,
+    "Dark Matter": 0.425,
+    "Phase Transitions": 0.319,
     "GW": 0.229
    },
-   "score": 0.839,
+   "score": 0.838,
    "best_topic": "General interest",
    "why": {
     "keywords": {},
@@ -14826,12 +14824,12 @@
    "also": [],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.49,
-    "Dark Matter": 0.461,
-    "Phase Transitions": 0.324,
-    "GW": 0.382
+    "General interest": 0.489,
+    "Dark Matter": 0.46,
+    "Phase Transitions": 0.325,
+    "GW": 0.38
    },
-   "score": 0.49,
+   "score": 0.489,
    "best_topic": "General interest",
    "why": {
     "keywords": {},
@@ -14872,8 +14870,8 @@
    "also": [],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.39,
-    "Dark Matter": 0.649,
+    "General interest": 0.391,
+    "Dark Matter": 0.646,
     "Phase Transitions": 0.376,
     "GW": 0.716
    },
@@ -14965,10 +14963,10 @@
    "also": [],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.684,
-    "Dark Matter": 0.635,
+    "General interest": 0.681,
+    "Dark Matter": 0.632,
     "Phase Transitions": 0.714,
-    "GW": 0.635
+    "GW": 0.634
    },
    "score": 0.714,
    "best_topic": "Phase Transitions",
@@ -15007,12 +15005,12 @@
    "also": [],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.206,
+    "General interest": 0.209,
     "Dark Matter": 0.086,
     "Phase Transitions": 0.065,
-    "GW": 0.694
+    "GW": 0.693
    },
-   "score": 0.694,
+   "score": 0.693,
    "best_topic": "GW",
    "why": {
     "keywords": {},
@@ -15096,12 +15094,12 @@
    "also": [],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.386,
-    "Dark Matter": 0.424,
-    "Phase Transitions": 0.418,
-    "GW": 0.39
+    "General interest": 0.387,
+    "Dark Matter": 0.423,
+    "Phase Transitions": 0.419,
+    "GW": 0.389
    },
-   "score": 0.424,
+   "score": 0.423,
    "best_topic": "Dark Matter",
    "why": {
     "keywords": {},
@@ -15140,12 +15138,12 @@
    "also": [],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.451,
-    "Dark Matter": 0.553,
-    "Phase Transitions": 0.218,
-    "GW": 0.447
+    "General interest": 0.452,
+    "Dark Matter": 0.552,
+    "Phase Transitions": 0.219,
+    "GW": 0.446
    },
-   "score": 0.553,
+   "score": 0.552,
    "best_topic": "Dark Matter",
    "why": {
     "keywords": {},
@@ -15228,9 +15226,9 @@
    "first_seen": "2026-12-07",
    "scores": {
     "General interest": 0.816,
-    "Dark Matter": 0.531,
-    "Phase Transitions": 0.696,
-    "GW": 0.306
+    "Dark Matter": 0.53,
+    "Phase Transitions": 0.695,
+    "GW": 0.309
    },
    "score": 0.816,
    "best_topic": "General interest",
@@ -15274,12 +15272,12 @@
    "also": [],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.233,
-    "Dark Matter": 0.204,
+    "General interest": 0.235,
+    "Dark Matter": 0.207,
     "Phase Transitions": 0.335,
-    "GW": 0.612
+    "GW": 0.611
    },
-   "score": 0.612,
+   "score": 0.611,
    "best_topic": "GW",
    "why": {
     "keywords": {},
@@ -15324,12 +15322,12 @@
    "also": [],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.606,
-    "Dark Matter": 0.629,
-    "Phase Transitions": 0.447,
-    "GW": 0.259
+    "General interest": 0.605,
+    "Dark Matter": 0.626,
+    "Phase Transitions": 0.446,
+    "GW": 0.26
    },
-   "score": 0.629,
+   "score": 0.626,
    "best_topic": "Dark Matter",
    "why": {
     "keywords": {},
@@ -15368,12 +15366,12 @@
    "also": [],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.169,
+    "General interest": 0.172,
     "Dark Matter": 0.137,
-    "Phase Transitions": 0.522,
-    "GW": 0.261
+    "Phase Transitions": 0.521,
+    "GW": 0.264
    },
-   "score": 0.522,
+   "score": 0.521,
    "best_topic": "Phase Transitions",
    "why": {
     "keywords": {},
@@ -15418,12 +15416,12 @@
    "also": [],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.59,
+    "General interest": 0.589,
     "Dark Matter": 0.288,
-    "Phase Transitions": 0.22,
-    "GW": 0.51
+    "Phase Transitions": 0.221,
+    "GW": 0.509
    },
-   "score": 0.59,
+   "score": 0.589,
    "best_topic": "General interest",
    "why": {
     "keywords": {},
@@ -15465,12 +15463,12 @@
    "also": [],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.098,
+    "General interest": 0.1,
     "Dark Matter": 0.139,
     "Phase Transitions": 0.231,
-    "GW": 0.257
+    "GW": 0.258
    },
-   "score": 0.257,
+   "score": 0.258,
    "best_topic": "GW",
    "why": {
     "keywords": {},
@@ -15516,12 +15514,12 @@
    ],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.547,
-    "Dark Matter": 0.696,
-    "Phase Transitions": 0.637,
-    "GW": 0.549
+    "General interest": 0.546,
+    "Dark Matter": 0.695,
+    "Phase Transitions": 0.636,
+    "GW": 0.548
    },
-   "score": 0.696,
+   "score": 0.695,
    "best_topic": "Dark Matter",
    "why": {
     "keywords": {},
@@ -15568,10 +15566,10 @@
    ],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.478,
+    "General interest": 0.476,
     "Dark Matter": 0.724,
-    "Phase Transitions": 0.676,
-    "GW": 0.606
+    "Phase Transitions": 0.675,
+    "GW": 0.605
    },
    "score": 0.724,
    "best_topic": "Dark Matter",
@@ -15620,12 +15618,12 @@
    ],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.52,
-    "Dark Matter": 0.378,
+    "General interest": 0.519,
+    "Dark Matter": 0.376,
     "Phase Transitions": 0.237,
-    "GW": 0.3
+    "GW": 0.303
    },
-   "score": 0.52,
+   "score": 0.519,
    "best_topic": "General interest",
    "why": {
     "keywords": {},
@@ -15666,12 +15664,12 @@
    "also": [],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.863,
+    "General interest": 0.861,
     "Dark Matter": 0.333,
-    "Phase Transitions": 0.414,
-    "GW": 0.124
+    "Phase Transitions": 0.415,
+    "GW": 0.125
    },
-   "score": 0.863,
+   "score": 0.861,
    "best_topic": "General interest",
    "why": {
     "keywords": {},
@@ -15716,8 +15714,8 @@
    "scores": {
     "General interest": 0.98,
     "Dark Matter": 0.816,
-    "Phase Transitions": 0.788,
-    "GW": 0.506
+    "Phase Transitions": 0.787,
+    "GW": 0.505
    },
    "score": 0.98,
    "best_topic": "General interest",
@@ -15759,12 +15757,12 @@
    "also": [],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.612,
-    "Dark Matter": 0.498,
-    "Phase Transitions": 0.649,
-    "GW": 0.584
+    "General interest": 0.611,
+    "Dark Matter": 0.497,
+    "Phase Transitions": 0.648,
+    "GW": 0.583
    },
-   "score": 0.649,
+   "score": 0.648,
    "best_topic": "Phase Transitions",
    "why": {
     "keywords": {},
@@ -15815,9 +15813,9 @@
    "also": [],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.32,
-    "Dark Matter": 0.412,
-    "Phase Transitions": 0.208,
+    "General interest": 0.321,
+    "Dark Matter": 0.411,
+    "Phase Transitions": 0.209,
     "GW": 0.661
    },
    "score": 0.661,
@@ -15861,7 +15859,7 @@
     "General interest": 0.973,
     "Dark Matter": 0.282,
     "Phase Transitions": 0.188,
-    "GW": 0.161
+    "GW": 0.162
    },
    "score": 0.973,
    "best_topic": "General interest",
@@ -15903,10 +15901,10 @@
    "also": [],
    "first_seen": "2026-12-07",
    "scores": {
-    "General interest": 0.129,
-    "Dark Matter": 0.165,
+    "General interest": 0.131,
+    "Dark Matter": 0.168,
     "Phase Transitions": 0.204,
-    "GW": 0.173
+    "GW": 0.174
    },
    "score": 0.204,
    "best_topic": "Phase Transitions",
@@ -15945,12 +15943,12 @@
    "created": "2026-12-23",
    "first_seen": "2026-12-24",
    "scores": {
-    "General interest": 0.149,
+    "General interest": 0.151,
     "Dark Matter": 0.057,
     "Phase Transitions": 0.669,
-    "GW": 0.784
+    "GW": 0.783
    },
-   "score": 0.784,
+   "score": 0.783,
    "best_topic": "GW",
    "why": {
     "keywords": {},
@@ -15993,12 +15991,12 @@
    "created": "2026-12-23",
    "first_seen": "2026-12-23",
    "scores": {
-    "General interest": 0.647,
-    "Dark Matter": 0.69,
+    "General interest": 0.646,
+    "Dark Matter": 0.689,
     "Phase Transitions": 0.673,
-    "GW": 0.604
+    "GW": 0.603
    },
-   "score": 0.69,
+   "score": 0.689,
    "best_topic": "Dark Matter",
    "why": {
     "keywords": {},
@@ -16043,10 +16041,10 @@
    "created": "2026-12-21",
    "first_seen": "2026-12-22",
    "scores": {
-    "General interest": 0.833,
+    "General interest": 0.832,
     "Dark Matter": 0.957,
-    "Phase Transitions": 0.792,
-    "GW": 0.733
+    "Phase Transitions": 0.791,
+    "GW": 0.732
    },
    "score": 0.957,
    "best_topic": "Dark Matter",
@@ -16182,9 +16180,9 @@
    "created": "2026-12-17",
    "first_seen": "2026-12-18",
    "scores": {
-    "General interest": 0.518,
-    "Dark Matter": 0.737,
-    "Phase Transitions": 0.557,
+    "General interest": 0.517,
+    "Dark Matter": 0.736,
+    "Phase Transitions": 0.556,
     "GW": 0.816
    },
    "score": 0.816,
@@ -16228,12 +16226,12 @@
    "created": "2026-12-17",
    "first_seen": "2026-12-18",
    "scores": {
-    "General interest": 0.445,
-    "Dark Matter": 0.373,
+    "General interest": 0.446,
+    "Dark Matter": 0.372,
     "Phase Transitions": 0.333,
-    "GW": 0.78
+    "GW": 0.779
    },
-   "score": 0.78,
+   "score": 0.779,
    "best_topic": "GW",
    "why": {
     "keywords": {},
@@ -16272,10 +16270,10 @@
    "created": "2026-12-16",
    "first_seen": "2026-12-17",
    "scores": {
-    "General interest": 0.19,
+    "General interest": 0.192,
     "Dark Matter": 0.127,
     "Phase Transitions": 0.569,
-    "GW": 0.559
+    "GW": 0.558
    },
    "score": 0.569,
    "best_topic": "Phase Transitions",
@@ -16318,8 +16316,8 @@
    "created": "2026-12-15",
    "first_seen": "2026-12-15",
    "scores": {
-    "General interest": 0.641,
-    "Dark Matter": 0.729,
+    "General interest": 0.64,
+    "Dark Matter": 0.728,
     "Phase Transitions": 0.888,
     "GW": 0.92
    },
@@ -16371,7 +16369,7 @@
    "created": "2026-12-20",
    "first_seen": "2026-12-22",
    "scores": {
-    "General interest": 0.792,
+    "General interest": 0.791,
     "Dark Matter": 0.847,
     "Phase Transitions": 0.869,
     "GW": 0.82
@@ -16421,7 +16419,7 @@
    "scores": {
     "General interest": 0.943,
     "Dark Matter": 0.943,
-    "Phase Transitions": 0.912,
+    "Phase Transitions": 0.91,
     "GW": 0.918
    },
    "score": 0.943,
@@ -16465,8 +16463,8 @@
    "created": "2026-12-15",
    "first_seen": "2026-12-15",
    "scores": {
-    "General interest": 0.608,
-    "Dark Matter": 0.782,
+    "General interest": 0.607,
+    "Dark Matter": 0.781,
     "Phase Transitions": 0.38,
     "GW": 0.81
    },
@@ -16511,12 +16509,12 @@
    "created": "2026-12-11",
    "first_seen": "2026-12-13",
    "scores": {
-    "General interest": 0.343,
-    "Dark Matter": 0.576,
-    "Phase Transitions": 0.116,
-    "GW": 0.731
+    "General interest": 0.344,
+    "Dark Matter": 0.575,
+    "Phase Transitions": 0.119,
+    "GW": 0.73
    },
-   "score": 0.731,
+   "score": 0.73,
    "best_topic": "GW",
    "why": {
     "keywords": {},
@@ -16558,12 +16556,12 @@
    "created": "2026-12-10",
    "first_seen": "2026-12-11",
    "scores": {
-    "General interest": 0.745,
-    "Dark Matter": 0.631,
-    "Phase Transitions": 0.21,
-    "GW": 0.882
+    "General interest": 0.744,
+    "Dark Matter": 0.628,
+    "Phase Transitions": 0.211,
+    "GW": 0.881
    },
-   "score": 0.882,
+   "score": 0.881,
    "best_topic": "GW",
    "why": {
     "keywords": {},
@@ -16602,12 +16600,12 @@
    "created": "2026-12-10",
    "first_seen": "2026-12-11",
    "scores": {
-    "General interest": 0.659,
-    "Dark Matter": 0.837,
-    "Phase Transitions": 0.59,
-    "GW": 0.498
+    "General interest": 0.658,
+    "Dark Matter": 0.836,
+    "Phase Transitions": 0.589,
+    "GW": 0.497
    },
-   "score": 0.837,
+   "score": 0.836,
    "best_topic": "Dark Matter",
    "why": {
     "keywords": {},
@@ -16648,12 +16646,12 @@
    "created": "2026-12-09",
    "first_seen": "2026-12-11",
    "scores": {
-    "General interest": 0.151,
+    "General interest": 0.153,
     "Dark Matter": 0.078,
     "Phase Transitions": 0.061,
-    "GW": 0.384
+    "GW": 0.382
    },
-   "score": 0.384,
+   "score": 0.382,
    "best_topic": "GW",
    "why": {
     "keywords": {},
@@ -16695,12 +16693,12 @@
    "duplicate_of": "3239403",
    "first_seen": "2026-12-11",
    "scores": {
-    "General interest": 0.782,
-    "Dark Matter": 0.463,
-    "Phase Transitions": 0.312,
-    "GW": 0.61
+    "General interest": 0.781,
+    "Dark Matter": 0.462,
+    "Phase Transitions": 0.313,
+    "GW": 0.609
    },
-   "score": 0.782,
+   "score": 0.781,
    "best_topic": "General interest",
    "why": {
     "keywords": {},
@@ -16739,12 +16737,12 @@
    "created": "2026-12-08",
    "first_seen": "2026-12-11",
    "scores": {
-    "General interest": 0.551,
-    "Dark Matter": 0.702,
-    "Phase Transitions": 0.684,
-    "GW": 0.596
+    "General interest": 0.55,
+    "Dark Matter": 0.701,
+    "Phase Transitions": 0.683,
+    "GW": 0.595
    },
-   "score": 0.702,
+   "score": 0.701,
    "best_topic": "Dark Matter",
    "why": {
     "keywords": {},
@@ -16785,12 +16783,12 @@
    "created": "2026-12-08",
    "first_seen": "2026-12-11",
    "scores": {
-    "General interest": 0.235,
-    "Dark Matter": 0.51,
-    "Phase Transitions": 0.355,
-    "GW": 0.49
+    "General interest": 0.237,
+    "Dark Matter": 0.509,
+    "Phase Transitions": 0.356,
+    "GW": 0.489
    },
-   "score": 0.51,
+   "score": 0.509,
    "best_topic": "Dark Matter",
    "why": {
     "keywords": {},
@@ -16827,7 +16825,7 @@
    "scores": {
     "General interest": 0.084,
     "Dark Matter": 0.065,
-    "Phase Transitions": 0.094,
+    "Phase Transitions": 0.096,
     "GW": 0.667
    },
    "score": 0.667,
@@ -16871,10 +16869,10 @@
    "created": "2026-12-07",
    "first_seen": "2026-12-11",
    "scores": {
-    "General interest": 0.631,
+    "General interest": 0.63,
     "Dark Matter": 0.91,
     "Phase Transitions": 0.822,
-    "GW": 0.782
+    "GW": 0.781
    },
    "score": 0.91,
    "best_topic": "Dark Matter",
@@ -16921,12 +16919,12 @@
    "created": "2026-12-06",
    "first_seen": "2026-12-11",
    "scores": {
-    "General interest": 0.588,
-    "Dark Matter": 0.692,
-    "Phase Transitions": 0.655,
+    "General interest": 0.587,
+    "Dark Matter": 0.691,
+    "Phase Transitions": 0.654,
     "GW": 0.227
    },
-   "score": 0.692,
+   "score": 0.691,
    "best_topic": "Dark Matter",
    "why": {
     "keywords": {},
@@ -16970,9 +16968,9 @@
    "created": "2026-12-04",
    "first_seen": "2026-12-11",
    "scores": {
-    "General interest": 0.58,
-    "Dark Matter": 0.382,
-    "Phase Transitions": 0.429,
+    "General interest": 0.579,
+    "Dark Matter": 0.38,
+    "Phase Transitions": 0.427,
     "GW": 0.843
    },
    "score": 0.843,
@@ -17012,9 +17010,9 @@
    "created": "2026-12-04",
    "first_seen": "2026-12-11",
    "scores": {
-    "General interest": 0.829,
-    "Dark Matter": 0.598,
-    "Phase Transitions": 0.549,
+    "General interest": 0.828,
+    "Dark Matter": 0.597,
+    "Phase Transitions": 0.548,
     "GW": 0.951
    },
    "score": 0.951,
@@ -17067,12 +17065,12 @@
    "created": "2026-12-03",
    "first_seen": "2026-12-11",
    "scores": {
-    "General interest": 0.251,
-    "Dark Matter": 0.478,
+    "General interest": 0.254,
+    "Dark Matter": 0.476,
     "Phase Transitions": 0.127,
-    "GW": 0.58
+    "GW": 0.579
    },
-   "score": 0.58,
+   "score": 0.579,
    "best_topic": "GW",
    "why": {
     "keywords": {},
@@ -17115,12 +17113,12 @@
    "duplicate_of": "3237207",
    "first_seen": "2026-12-11",
    "scores": {
-    "General interest": 0.657,
+    "General interest": 0.656,
     "Dark Matter": 0.569,
-    "Phase Transitions": 0.518,
-    "GW": 0.433
+    "Phase Transitions": 0.517,
+    "GW": 0.431
    },
-   "score": 0.657,
+   "score": 0.656,
    "best_topic": "General interest",
    "why": {
     "keywords": {},
@@ -17167,9 +17165,9 @@
    "first_seen": "2026-12-11",
    "scores": {
     "General interest": 0.9,
-    "Dark Matter": 0.835,
+    "Dark Matter": 0.834,
     "Phase Transitions": 0.751,
-    "GW": 0.708
+    "GW": 0.71
    },
    "score": 0.9,
    "best_topic": "General interest",
@@ -17210,12 +17208,12 @@
    "created": "2026-12-03",
    "first_seen": "2026-12-11",
    "scores": {
-    "General interest": 0.341,
-    "Dark Matter": 0.363,
-    "Phase Transitions": 0.353,
-    "GW": 0.545
+    "General interest": 0.342,
+    "Dark Matter": 0.362,
+    "Phase Transitions": 0.354,
+    "GW": 0.544
    },
-   "score": 0.545,
+   "score": 0.544,
    "best_topic": "GW",
    "why": {
     "keywords": {},
@@ -17306,12 +17304,12 @@
    "created": "2026-12-02",
    "first_seen": "2026-12-11",
    "scores": {
-    "General interest": 0.322,
-    "Dark Matter": 0.49,
+    "General interest": 0.323,
+    "Dark Matter": 0.489,
     "Phase Transitions": 0.227,
-    "GW": 0.492
+    "GW": 0.491
    },
-   "score": 0.492,
+   "score": 0.491,
    "best_topic": "GW",
    "why": {
     "keywords": {},
@@ -17353,12 +17351,12 @@
    "created": "2026-12-02",
    "first_seen": "2026-12-11",
    "scores": {
-    "General interest": 0.096,
+    "General interest": 0.098,
     "Dark Matter": 0.131,
-    "Phase Transitions": 0.306,
+    "Phase Transitions": 0.307,
     "GW": 0.19
    },
-   "score": 0.306,
+   "score": 0.307,
    "best_topic": "Phase Transitions",
    "why": {
     "keywords": {},
@@ -17398,11 +17396,11 @@
    "first_seen": "2026-12-11",
    "scores": {
     "General interest": 0.382,
-    "Dark Matter": 0.492,
+    "Dark Matter": 0.491,
     "Phase Transitions": 0.176,
-    "GW": 0.739
+    "GW": 0.738
    },
-   "score": 0.739,
+   "score": 0.738,
    "best_topic": "GW",
    "why": {
     "keywords": {},
@@ -17443,12 +17441,12 @@
    "created": "2026-12-21",
    "first_seen": "2026-12-22",
    "scores": {
-    "General interest": 0.22,
-    "Dark Matter": 0.361,
+    "General interest": 0.223,
+    "Dark Matter": 0.36,
     "Phase Transitions": 0.135,
-    "GW": 0.473
+    "GW": 0.472
    },
-   "score": 0.473,
+   "score": 0.472,
    "best_topic": "GW",
    "why": {
     "keywords": {},
@@ -17492,7 +17490,7 @@
     "General interest": 0.669,
     "Dark Matter": 0.849,
     "Phase Transitions": 0.898,
-    "GW": 0.833
+    "GW": 0.832
    },
    "score": 0.898,
    "best_topic": "Phase Transitions",
@@ -17533,12 +17531,12 @@
    "created": "2026-11-30",
    "first_seen": "2026-12-11",
    "scores": {
-    "General interest": 0.194,
-    "Dark Matter": 0.114,
-    "Phase Transitions": 0.702,
-    "GW": 0.698
+    "General interest": 0.196,
+    "Dark Matter": 0.115,
+    "Phase Transitions": 0.701,
+    "GW": 0.699
    },
-   "score": 0.702,
+   "score": 0.701,
    "best_topic": "Phase Transitions",
    "why": {
     "keywords": {},
@@ -17581,10 +17579,10 @@
    "created": "2026-11-29",
    "first_seen": "2026-12-11",
    "scores": {
-    "General interest": 0.567,
+    "General interest": 0.566,
     "Dark Matter": 0.894,
-    "Phase Transitions": 0.357,
-    "GW": 0.592
+    "Phase Transitions": 0.358,
+    "GW": 0.591
    },
    "score": 0.894,
    "best_topic": "Dark Matter",
@@ -17681,12 +17679,12 @@
    "created": "2026-11-27",
    "first_seen": "2026-12-11",
    "scores": {
-    "General interest": 0.269,
-    "Dark Matter": 0.194,
-    "Phase Transitions": 0.224,
-    "GW": 0.269
+    "General interest": 0.272,
+    "Dark Matter": 0.196,
+    "Phase Transitions": 0.225,
+    "GW": 0.272
    },
-   "score": 0.269,
+   "score": 0.272,
    "best_topic": "General interest",
    "why": {
     "keywords": {},
@@ -17772,12 +17770,12 @@
    "created": "2026-11-24",
    "first_seen": "2026-12-11",
    "scores": {
-    "General interest": 0.202,
+    "General interest": 0.204,
     "Dark Matter": 0.106,
     "Phase Transitions": 0.129,
     "GW": 0.041
    },
-   "score": 0.202,
+   "score": 0.204,
    "best_topic": "General interest",
    "why": {
     "keywords": {},
@@ -17817,12 +17815,12 @@
    "duplicate_of": "3232712",
    "first_seen": "2026-12-11",
    "scores": {
-    "General interest": 0.265,
-    "Dark Matter": 0.476,
-    "Phase Transitions": 0.169,
-    "GW": 0.608
+    "General interest": 0.268,
+    "Dark Matter": 0.474,
+    "Phase Transitions": 0.17,
+    "GW": 0.607
    },
-   "score": 0.608,
+   "score": 0.607,
    "best_topic": "GW",
    "why": {
     "keywords": {},
@@ -17861,10 +17859,10 @@
    "created": "2026-11-23",
    "first_seen": "2026-12-11",
    "scores": {
-    "General interest": 0.273,
-    "Dark Matter": 0.273,
+    "General interest": 0.276,
+    "Dark Matter": 0.274,
     "Phase Transitions": 0.382,
-    "GW": 0.351
+    "GW": 0.354
    },
    "score": 0.382,
    "best_topic": "Phase Transitions",
@@ -17908,7 +17906,7 @@
    "created": "2026-11-23",
    "first_seen": "2026-12-11",
    "scores": {
-    "General interest": 0.706,
+    "General interest": 0.703,
     "Dark Matter": 0.845,
     "Phase Transitions": 0.967,
     "GW": 0.939
@@ -17951,12 +17949,12 @@
    "duplicate_of": "3232048",
    "first_seen": "2026-12-11",
    "scores": {
-    "General interest": 0.157,
-    "Dark Matter": 0.422,
+    "General interest": 0.16,
+    "Dark Matter": 0.421,
     "Phase Transitions": 0.184,
-    "GW": 0.386
+    "GW": 0.384
    },
-   "score": 0.422,
+   "score": 0.421,
    "best_topic": "Dark Matter",
    "why": {
     "keywords": {},
@@ -17995,10 +17993,10 @@
    "created": "2026-11-22",
    "first_seen": "2026-12-11",
    "scores": {
-    "General interest": 0.176,
-    "Dark Matter": 0.182,
+    "General interest": 0.178,
+    "Dark Matter": 0.184,
     "Phase Transitions": 0.282,
-    "GW": 0.165
+    "GW": 0.166
    },
    "score": 0.282,
    "best_topic": "Phase Transitions",
@@ -18040,11 +18038,11 @@
    "first_seen": "2026-12-11",
    "scores": {
     "General interest": 0.186,
-    "Dark Matter": 0.118,
-    "Phase Transitions": 0.365,
+    "Dark Matter": 0.119,
+    "Phase Transitions": 0.366,
     "GW": 0.092
    },
-   "score": 0.365,
+   "score": 0.366,
    "best_topic": "Phase Transitions",
    "why": {
     "keywords": {},
@@ -18089,9 +18087,9 @@
    "created": "2026-11-19",
    "first_seen": "2026-12-11",
    "scores": {
-    "General interest": 0.42,
-    "Dark Matter": 0.429,
-    "Phase Transitions": 0.645,
+    "General interest": 0.421,
+    "Dark Matter": 0.427,
+    "Phase Transitions": 0.644,
     "GW": 0.72
    },
    "score": 0.72,
@@ -18136,9 +18134,9 @@
    "created": "2026-11-18",
    "first_seen": "2026-12-11",
    "scores": {
-    "General interest": 0.473,
-    "Dark Matter": 0.365,
-    "Phase Transitions": 0.629,
+    "General interest": 0.472,
+    "Dark Matter": 0.364,
+    "Phase Transitions": 0.628,
     "GW": 0.91
    },
    "score": 0.91,
@@ -18178,12 +18176,12 @@
    "created": "2026-11-18",
    "first_seen": "2026-12-11",
    "scores": {
-    "General interest": 0.298,
+    "General interest": 0.301,
     "Dark Matter": 0.294,
-    "Phase Transitions": 0.443,
+    "Phase Transitions": 0.442,
     "GW": 0.249
    },
-   "score": 0.443,
+   "score": 0.442,
    "best_topic": "Phase Transitions",
    "why": {
     "keywords": {},
@@ -18222,12 +18220,12 @@
    "created": "2026-11-18",
    "first_seen": "2026-12-11",
    "scores": {
-    "General interest": 0.263,
-    "Dark Matter": 0.614,
+    "General interest": 0.266,
+    "Dark Matter": 0.611,
     "Phase Transitions": 0.245,
-    "GW": 0.598
+    "GW": 0.597
    },
-   "score": 0.614,
+   "score": 0.611,
    "best_topic": "Dark Matter",
    "why": {
     "keywords": {},
@@ -18269,9 +18267,9 @@
    "created": "2026-11-18",
    "first_seen": "2026-12-11",
    "scores": {
-    "General interest": 0.678,
-    "Dark Matter": 0.52,
-    "Phase Transitions": 0.49,
+    "General interest": 0.675,
+    "Dark Matter": 0.519,
+    "Phase Transitions": 0.489,
     "GW": 0.863
    },
    "score": 0.863,
@@ -18311,9 +18309,9 @@
    "created": "2026-11-18",
    "first_seen": "2026-12-11",
    "scores": {
-    "General interest": 0.514,
-    "Dark Matter": 0.324,
-    "Phase Transitions": 0.406,
+    "General interest": 0.513,
+    "Dark Matter": 0.325,
+    "Phase Transitions": 0.407,
     "GW": 0.963
    },
    "score": 0.963,
@@ -18360,12 +18358,12 @@
    "created": "2026-11-18",
    "first_seen": "2026-12-11",
    "scores": {
-    "General interest": 0.359,
-    "Dark Matter": 0.618,
-    "Phase Transitions": 0.471,
-    "GW": 0.253
+    "General interest": 0.36,
+    "Dark Matter": 0.616,
+    "Phase Transitions": 0.47,
+    "GW": 0.254
    },
-   "score": 0.618,
+   "score": 0.616,
    "best_topic": "Dark Matter",
    "why": {
     "keywords": {},
@@ -18410,7 +18408,7 @@
    "scores": {
     "General interest": 0.763,
     "Dark Matter": 0.918,
-    "Phase Transitions": 0.882,
+    "Phase Transitions": 0.881,
     "GW": 0.902
    },
    "score": 0.918,
@@ -18459,8 +18457,8 @@
    "created": "2026-11-24",
    "first_seen": "2026-12-11",
    "scores": {
-    "General interest": 0.396,
-    "Dark Matter": 0.22,
+    "General interest": 0.397,
+    "Dark Matter": 0.223,
     "Phase Transitions": 0.196,
     "GW": 0.757
    },
@@ -18507,9 +18505,9 @@
    "created": "2026-11-16",
    "first_seen": "2026-12-11",
    "scores": {
-    "General interest": 0.651,
-    "Dark Matter": 0.408,
-    "Phase Transitions": 0.302,
+    "General interest": 0.65,
+    "Dark Matter": 0.407,
+    "Phase Transitions": 0.303,
     "GW": 0.986
    },
    "score": 0.986,
@@ -18551,9 +18549,9 @@
    "first_seen": "2026-12-11",
    "scores": {
     "General interest": 0.384,
-    "Dark Matter": 0.371,
+    "Dark Matter": 0.37,
     "Phase Transitions": 0.573,
-    "GW": 0.402
+    "GW": 0.401
    },
    "score": 0.573,
    "best_topic": "Phase Transitions",
@@ -18597,12 +18595,12 @@
    "created": "2026-11-13",
    "first_seen": "2026-12-11",
    "scores": {
-    "General interest": 0.173,
-    "Dark Matter": 0.453,
-    "Phase Transitions": 0.433,
+    "General interest": 0.176,
+    "Dark Matter": 0.452,
+    "Phase Transitions": 0.431,
     "GW": 0.037
    },
-   "score": 0.453,
+   "score": 0.452,
    "best_topic": "Dark Matter",
    "why": {
     "keywords": {},
@@ -18644,7 +18642,7 @@
    "created": "2026-11-13",
    "first_seen": "2026-12-11",
    "scores": {
-    "General interest": 0.541,
+    "General interest": 0.54,
     "Dark Matter": 0.865,
     "Phase Transitions": 0.861,
     "GW": 0.851
@@ -18688,10 +18686,10 @@
    "scores": {
     "General interest": 0.088,
     "Dark Matter": 0.094,
-    "Phase Transitions": 0.367,
+    "Phase Transitions": 0.368,
     "GW": 0.182
    },
-   "score": 0.367,
+   "score": 0.368,
    "best_topic": "Phase Transitions",
    "why": {
     "keywords": {},
@@ -18730,9 +18728,9 @@
    "first_seen": "2026-12-11",
    "scores": {
     "General interest": 0.335,
-    "Dark Matter": 0.678,
+    "Dark Matter": 0.677,
     "Phase Transitions": 0.843,
-    "GW": 0.455
+    "GW": 0.454
    },
    "score": 0.843,
    "best_topic": "Phase Transitions",
@@ -18775,12 +18773,12 @@
    "created": "2026-11-11",
    "first_seen": "2026-12-16",
    "scores": {
-    "General interest": 0.845,
-    "Dark Matter": 0.612,
-    "Phase Transitions": 0.876,
-    "GW": 0.786
+    "General interest": 0.843,
+    "Dark Matter": 0.609,
+    "Phase Transitions": 0.875,
+    "GW": 0.785
    },
-   "score": 0.876,
+   "score": 0.875,
    "best_topic": "Phase Transitions",
    "why": {
     "keywords": {},
@@ -18828,7 +18826,7 @@
     "General interest": 0.957,
     "Dark Matter": 0.808,
     "Phase Transitions": 0.824,
-    "GW": 0.776
+    "GW": 0.775
    },
    "score": 0.957,
    "best_topic": "General interest",
@@ -18871,7 +18869,7 @@
    "scores": {
     "General interest": 0.755,
     "Dark Matter": 0.89,
-    "Phase Transitions": 0.878,
+    "Phase Transitions": 0.877,
     "GW": 0.824
    },
    "score": 0.89,
@@ -18929,11 +18927,11 @@
    "first_seen": "2026-12-11",
    "scores": {
     "General interest": 0.941,
-    "Dark Matter": 0.976,
+    "Dark Matter": 0.975,
     "Phase Transitions": 0.939,
     "GW": 0.873
    },
-   "score": 0.976,
+   "score": 0.975,
    "best_topic": "Dark Matter",
    "why": {
     "keywords": {},
@@ -18972,12 +18970,12 @@
    "created": "2026-11-09",
    "first_seen": "2026-12-11",
    "scores": {
-    "General interest": 0.106,
-    "Dark Matter": 0.443,
-    "Phase Transitions": 0.114,
+    "General interest": 0.108,
+    "Dark Matter": 0.442,
+    "Phase Transitions": 0.117,
     "GW": 0.231
    },
-   "score": 0.443,
+   "score": 0.442,
    "best_topic": "Dark Matter",
    "why": {
     "keywords": {},
@@ -19014,8 +19012,8 @@
    "created": "2026-11-09",
    "first_seen": "2026-12-11",
    "scores": {
-    "General interest": 0.349,
-    "Dark Matter": 0.263,
+    "General interest": 0.35,
+    "Dark Matter": 0.264,
     "Phase Transitions": 0.894,
     "GW": 0.814
    },
@@ -19056,12 +19054,12 @@
    "created": "2026-11-06",
    "first_seen": "2026-12-11",
    "scores": {
-    "General interest": 0.249,
-    "Dark Matter": 0.176,
-    "Phase Transitions": 0.704,
+    "General interest": 0.252,
+    "Dark Matter": 0.178,
+    "Phase Transitions": 0.703,
     "GW": 0.108
    },
-   "score": 0.704,
+   "score": 0.703,
    "best_topic": "Phase Transitions",
    "why": {
     "keywords": {},
@@ -19102,12 +19100,12 @@
    "created": "2026-11-06",
    "first_seen": "2026-12-11",
    "scores": {
-    "General interest": 0.492,
-    "Dark Matter": 0.594,
+    "General interest": 0.491,
+    "Dark Matter": 0.593,
     "Phase Transitions": 0.19,
-    "GW": 0.831
+    "GW": 0.83
    },
-   "score": 0.831,
+   "score": 0.83,
    "best_topic": "GW",
    "why": {
     "keywords": {},
@@ -19152,12 +19150,12 @@
    "created": "2026-11-04",
    "first_seen": "2026-12-15",
    "scores": {
-    "General interest": 0.116,
+    "General interest": 0.119,
     "Dark Matter": 0.098,
     "Phase Transitions": 0.047,
-    "GW": 0.331
+    "GW": 0.333
    },
-   "score": 0.331,
+   "score": 0.333,
    "best_topic": "GW",
    "why": {
     "keywords": {},
@@ -19194,12 +19192,12 @@
    "created": "2026-11-03",
    "first_seen": "2026-12-11",
    "scores": {
-    "General interest": 0.447,
-    "Dark Matter": 0.741,
-    "Phase Transitions": 0.686,
-    "GW": 0.676
+    "General interest": 0.448,
+    "Dark Matter": 0.74,
+    "Phase Transitions": 0.685,
+    "GW": 0.675
    },
-   "score": 0.741,
+   "score": 0.74,
    "best_topic": "Dark Matter",
    "why": {
     "keywords": {},
@@ -19240,10 +19238,10 @@
    "scores": {
     "General interest": 0.002,
     "Dark Matter": 0.014,
-    "Phase Transitions": 0.024,
+    "Phase Transitions": 0.025,
     "GW": 0.014
    },
-   "score": 0.024,
+   "score": 0.025,
    "best_topic": "Phase Transitions",
    "why": {
     "keywords": {},
@@ -19284,8 +19282,8 @@
    "created": "2026-10-29",
    "first_seen": "2026-12-15",
    "scores": {
-    "General interest": 0.143,
-    "Dark Matter": 0.359,
+    "General interest": 0.145,
+    "Dark Matter": 0.358,
     "Phase Transitions": 0.81,
     "GW": 0.098
    },
@@ -19332,12 +19330,12 @@
    "created": "2026-10-28",
    "first_seen": "2026-12-11",
    "scores": {
-    "General interest": 0.486,
-    "Dark Matter": 0.457,
-    "Phase Transitions": 0.659,
-    "GW": 0.424
+    "General interest": 0.485,
+    "Dark Matter": 0.456,
+    "Phase Transitions": 0.658,
+    "GW": 0.425
    },
-   "score": 0.659,
+   "score": 0.658,
    "best_topic": "Phase Transitions",
    "why": {
     "keywords": {},
@@ -19377,12 +19375,12 @@
    "created": "2026-10-27",
    "first_seen": "2026-12-11",
    "scores": {
-    "General interest": 0.861,
-    "Dark Matter": 0.386,
+    "General interest": 0.859,
+    "Dark Matter": 0.384,
     "Phase Transitions": 0.712,
-    "GW": 0.12
+    "GW": 0.121
    },
-   "score": 0.861,
+   "score": 0.859,
    "best_topic": "General interest",
    "why": {
     "keywords": {},
@@ -19419,12 +19417,12 @@
    "created": "2026-11-02",
    "first_seen": "2026-12-11",
    "scores": {
-    "General interest": 0.214,
+    "General interest": 0.217,
     "Dark Matter": 0.141,
     "Phase Transitions": 0.194,
-    "GW": 0.827
+    "GW": 0.826
    },
-   "score": 0.827,
+   "score": 0.826,
    "best_topic": "GW",
    "why": {
     "keywords": {},
@@ -19461,12 +19459,12 @@
    "created": "2026-10-26",
    "first_seen": "2026-12-11",
    "scores": {
-    "General interest": 0.127,
-    "Dark Matter": 0.251,
-    "Phase Transitions": 0.314,
-    "GW": 0.206
+    "General interest": 0.129,
+    "Dark Matter": 0.252,
+    "Phase Transitions": 0.315,
+    "GW": 0.207
    },
-   "score": 0.314,
+   "score": 0.315,
    "best_topic": "Phase Transitions",
    "why": {
     "keywords": {},
@@ -19503,12 +19501,12 @@
    "created": "2026-10-23",
    "first_seen": "2026-12-11",
    "scores": {
-    "General interest": 0.282,
-    "Dark Matter": 0.343,
-    "Phase Transitions": 0.831,
-    "GW": 0.459
+    "General interest": 0.284,
+    "Dark Matter": 0.344,
+    "Phase Transitions": 0.83,
+    "GW": 0.458
    },
-   "score": 0.831,
+   "score": 0.83,
    "best_topic": "Phase Transitions",
    "why": {
     "keywords": {},
@@ -19552,7 +19550,7 @@
    "first_seen": "2026-12-11",
    "scores": {
     "General interest": 0.796,
-    "Dark Matter": 0.829,
+    "Dark Matter": 0.828,
     "Phase Transitions": 0.857,
     "GW": 0.896
    },
@@ -19586,17 +19584,17 @@
     "cond-mat"
    ],
    "disciplines": [
+    "Condensed Matter Physics",
     "Electrical Engineering and Computer Science",
     "Condensed Matter and Statistical Physics",
-    "Condensed Matter Physics",
     "Electrical and Computer Engineering",
     "Computer Science",
     "Mathematical and Information Science",
     "Mathematical Physics",
-    "Quantum Science & Engineering",
     "Quantum Information Science",
-    "Physics",
+    "Quantum Science & Engineering",
     "Theoretical Physics",
+    "Physics",
     "Quantum Computing",
     "Information Theory",
     "Complex Systems"
@@ -19613,12 +19611,12 @@
    "created": "2026-10-22",
    "first_seen": "2026-12-11",
    "scores": {
-    "General interest": 0.112,
+    "General interest": 0.115,
     "Dark Matter": 0.063,
-    "Phase Transitions": 0.104,
-    "GW": 0.024
+    "Phase Transitions": 0.106,
+    "GW": 0.025
    },
-   "score": 0.112,
+   "score": 0.115,
    "best_topic": "General interest",
    "why": {
     "keywords": {},
@@ -19658,12 +19656,12 @@
    "created": "2026-10-21",
    "first_seen": "2026-12-11",
    "scores": {
-    "General interest": 0.231,
+    "General interest": 0.233,
     "Dark Matter": 0.129,
-    "Phase Transitions": 0.588,
-    "GW": 0.686
+    "Phase Transitions": 0.587,
+    "GW": 0.685
    },
-   "score": 0.686,
+   "score": 0.685,
    "best_topic": "GW",
    "why": {
     "keywords": {},
@@ -19703,9 +19701,9 @@
    "created": "2026-10-21",
    "first_seen": "2026-12-11",
    "scores": {
-    "General interest": 0.229,
+    "General interest": 0.231,
     "Dark Matter": 0.135,
-    "Phase Transitions": 0.514,
+    "Phase Transitions": 0.513,
     "GW": 0.767
    },
    "score": 0.767,
@@ -19748,9 +19746,9 @@
    "created": "2026-10-21",
    "first_seen": "2026-12-11",
    "scores": {
-    "General interest": 0.257,
+    "General interest": 0.26,
     "Dark Matter": 0.143,
-    "Phase Transitions": 0.657,
+    "Phase Transitions": 0.656,
     "GW": 0.855
    },
    "score": 0.855,
@@ -19793,12 +19791,12 @@
    "created": "2026-10-21",
    "first_seen": "2026-12-11",
    "scores": {
-    "General interest": 0.247,
-    "Dark Matter": 0.124,
-    "Phase Transitions": 0.633,
-    "GW": 0.729
+    "General interest": 0.249,
+    "Dark Matter": 0.125,
+    "Phase Transitions": 0.632,
+    "GW": 0.728
    },
-   "score": 0.729,
+   "score": 0.728,
    "best_topic": "GW",
    "why": {
     "keywords": {},
@@ -19837,7 +19835,7 @@
    "created": "2026-10-21",
    "first_seen": "2026-12-11",
    "scores": {
-    "General interest": 0.145,
+    "General interest": 0.147,
     "Dark Matter": 0.051,
     "Phase Transitions": 0.178,
     "GW": 0.029
@@ -19885,8 +19883,8 @@
    "scores": {
     "General interest": 0.896,
     "Dark Matter": 0.992,
-    "Phase Transitions": 0.976,
-    "GW": 0.976
+    "Phase Transitions": 0.975,
+    "GW": 0.975
    },
    "score": 0.992,
    "best_topic": "Dark Matter",
@@ -19943,12 +19941,12 @@
    "created": "2026-10-29",
    "first_seen": "2026-12-11",
    "scores": {
-    "General interest": 0.139,
+    "General interest": 0.141,
     "Dark Matter": 0.337,
-    "Phase Transitions": 0.345,
+    "Phase Transitions": 0.346,
     "GW": 0.08
    },
-   "score": 0.345,
+   "score": 0.346,
    "best_topic": "Phase Transitions",
    "why": {
     "keywords": {},
@@ -19991,12 +19989,12 @@
    "created": "2026-10-19",
    "first_seen": "2026-12-11",
    "scores": {
-    "General interest": 0.453,
+    "General interest": 0.454,
     "Dark Matter": 0.28,
-    "Phase Transitions": 0.343,
+    "Phase Transitions": 0.344,
     "GW": 0.245
    },
-   "score": 0.453,
+   "score": 0.454,
    "best_topic": "General interest",
    "why": {
     "keywords": {},
@@ -20035,12 +20033,12 @@
    "created": "2026-10-17",
    "first_seen": "2026-12-11",
    "scores": {
-    "General interest": 0.435,
-    "Dark Matter": 0.369,
-    "Phase Transitions": 0.837,
-    "GW": 0.792
+    "General interest": 0.436,
+    "Dark Matter": 0.368,
+    "Phase Transitions": 0.836,
+    "GW": 0.791
    },
-   "score": 0.837,
+   "score": 0.836,
    "best_topic": "Phase Transitions",
    "why": {
     "keywords": {},
@@ -20079,10 +20077,10 @@
    "created": "2026-10-16",
    "first_seen": "2026-12-11",
    "scores": {
-    "General interest": 0.347,
+    "General interest": 0.348,
     "Dark Matter": 0.286,
     "Phase Transitions": 0.622,
-    "GW": 0.353
+    "GW": 0.356
    },
    "score": 0.622,
    "best_topic": "Phase Transitions",
@@ -20121,72 +20119,16 @@
    "created": "2026-10-14",
    "first_seen": "2026-12-11",
    "scores": {
-    "General interest": 0.351,
-    "Dark Matter": 0.269,
-    "Phase Transitions": 0.404,
-    "GW": 0.333
+    "General interest": 0.352,
+    "Dark Matter": 0.27,
+    "Phase Transitions": 0.405,
+    "GW": 0.335
    },
-   "score": 0.404,
+   "score": 0.405,
    "best_topic": "Phase Transitions",
    "why": {
     "keywords": {},
     "similarity": 0.913
-   }
-  },
-  {
-   "id": "ajo:33081",
-   "source": "ajo",
-   "url": "https://academicjobsonline.org/ajo/jobs/33081",
-   "position": "ICTS-TIFR POSTDOCTORAL PROGRAM 2027 - FALL CYCLE",
-   "institutions": [
-    "ICTS-TIFR"
-   ],
-   "department": "",
-   "location": "Bangalore, IN",
-   "ranks": [
-    "POSTDOC"
-   ],
-   "regions": [
-    "Asia"
-   ],
-   "arxiv_categories": [
-    "astro-ph",
-    "hep-th",
-    "math-ph",
-    "cond-mat",
-    "physics"
-   ],
-   "disciplines": [
-    "Condensed Matter and Statistical Physics",
-    "Astrophysics",
-    "Biophysics",
-    "Computer Science",
-    "Probability",
-    "Mathematical Physics",
-    "String Theory and Mathematical Physics",
-    "Fluid Mechanics",
-    "Computational and Applied Mathematics"
-   ],
-   "deadline_date": "2026-12-24",
-   "end_date": "2026-12-24",
-   "status": "open",
-   "description": "ICTS Postdoctoral program 2027 (Fall Cycle) -\n https://www.icts.res.in/academic/postdoctoral-fellowships\n International Centre for Theoretical Sciences, Tata Institute of\n Fundamental Research (ICTS-TIFR), Bengaluru hosts a vibrant in-house\n postdoctoral program. Founded in 2007, ICTS is a new initiative in\n Indian science. It is conceived to contribute to the growth of\n excellence in the basic sciences through its programs, interactions\n and cross-fertilization between disciplines. ICTS provides a platform\n and infrastructure to organize various activities in theoretical\n natural sciences and mathematics. ICTS has an active in-house research\n program. Current research spans the following broad areas: Complex\n systems: Nonlinear dynamics and Data assimilation, Statistical\n physics, Fluid dynamics and turbulence, Condensed matter physics,\n Biological Physics; Space-time physics: String theory and Quantum\n field theory, Astrophysical relativity; Mathematics: Differential\n geometry, Mathematical physics, Dynamical systems, Data assimilation,\n Monsoon dynamics, Analysis of partial differential equations and\n applications. Other areas under active consideration are cosmology,\n multiscale and complex systems including interfaces with theoretical\n biology, computer science and computational sciences with a strong\n interface to other research areas at ICTS. ICTS invites applications\n for various postdoctoral positions twice every year, once in summer\n and then in fall. Outstanding applicants may be considered for special\n Postdoctoral Prize Fellowships, including the Ashok & Gita Vaish\n Postdoctoral Fellowship that provides an enhanced fellowship along\n with attractive research grants and travel support. Interested\n candidates should apply online. Important Information: • Selection of\n candidates under this hiring cycle will be subject to the availability\n of funding. • This hiring cycle will also provide selected candidates\n with an opportunity to apply for the ANRF National Postdoctoral\n Fellowship (N-PDF) in the subsequent application cycle. Candidates\n selected by ICTS may be considered for institutional endorsement,\n subject to the availability of a faculty mentor at ICTS-TIFR. If the\n N-PDF application is successful, ICTS-TIFR would be pleased to host\n the candidate as a Postdoctoral Fellow for the duration of the\n fellowship tenure. Please note that the NPDF applicant must be an\n Indian citizen and more details about the fellowship are available at\n https://anrfonline.in/ANRF/npdf. • Additionally, ICTS will offer the\n remaining 1 special postdoctoral position supported by the Targeted\n Simons Research Group on Cosmic Magnetism, in the area of Astrophysics\n and Relativity.The positions will focus on the origin, evolution, and\n dynamics of magnetic fields in astrophysical and cosmological systems.\n The expected start date is August 1, 2027. The selected postdocs will\n be part of an International Simons Collaboration, with opportunities\n for interaction across participating institutions. The appointments\n will be for up to three years, renewable annually based on academic\n review. Applicants should apply through the regular ICTS postdoctoral\n application portal for the fall cycle and indicate their interest in\n the Simons Collaboration on Cosmic Magnetism positions in their cover\n letter or research statement. For scientific queries, please contact\n pallavi.bhat@icts.res.in • Applications are also invited for the\n CALIBRE (AI in Biology) Postdoctoral Fellowship, supporting\n interdisciplinary research at the interface of artificial\n intelligence, computational science, and biology. The fellowship is\n for two years, extendable to a third year based on academic review,\n with opportunities to engage in research, teaching, workshops, and\n outreach. Fellows will receive a monthly fellowship of up to Rs.\n 1,25,000 and research/ travel support of up to Rs. 3,00,000 per year.\n Applicants should indicate their interest in CALIBRE by ticking",
-   "contact": [],
-   "apply_urls": [],
-   "letter_urls": [],
-   "created": "2026-10-15",
-   "first_seen": "2026-12-11",
-   "scores": {
-    "General interest": 0.308,
-    "Dark Matter": 0.345,
-    "Phase Transitions": 0.422,
-    "GW": 0.378
-   },
-   "score": 0.422,
-   "best_topic": "Phase Transitions",
-   "why": {
-    "keywords": {},
-    "similarity": 0.914
    }
   },
   {
@@ -20228,7 +20170,7 @@
    "scores": {
     "General interest": 0.053,
     "Dark Matter": 0.112,
-    "Phase Transitions": 0.09,
+    "Phase Transitions": 0.092,
     "GW": 0.143
    },
    "score": 0.143,
@@ -20322,7 +20264,7 @@
    "scores": {
     "General interest": 0.061,
     "Dark Matter": 0.035,
-    "Phase Transitions": 0.112,
+    "Phase Transitions": 0.115,
     "GW": 0.18
    },
    "score": 0.18,
@@ -20369,12 +20311,12 @@
    "created": "2026-10-13",
    "first_seen": "2026-12-11",
    "scores": {
-    "General interest": 0.071,
+    "General interest": 0.072,
     "Dark Matter": 0.08,
     "Phase Transitions": 0.157,
-    "GW": 0.214
+    "GW": 0.215
    },
-   "score": 0.214,
+   "score": 0.215,
    "best_topic": "GW",
    "why": {
     "keywords": {},
@@ -20418,7 +20360,7 @@
    "scores": {
     "General interest": 0.045,
     "Dark Matter": 0.084,
-    "Phase Transitions": 0.069,
+    "Phase Transitions": 0.07,
     "GW": 0.127
    },
    "score": 0.127,
@@ -20466,9 +20408,9 @@
     "General interest": 0.082,
     "Dark Matter": 0.076,
     "Phase Transitions": 0.131,
-    "GW": 0.241
+    "GW": 0.239
    },
-   "score": 0.241,
+   "score": 0.239,
    "best_topic": "GW",
    "why": {
     "keywords": {},
@@ -20557,10 +20499,10 @@
    "scores": {
     "General interest": 0.037,
     "Dark Matter": 0.09,
-    "Phase Transitions": 0.106,
+    "Phase Transitions": 0.108,
     "GW": 0.078
    },
-   "score": 0.106,
+   "score": 0.108,
    "best_topic": "Phase Transitions",
    "why": {
     "keywords": {},
@@ -20599,12 +20541,12 @@
    "created": "2026-10-13",
    "first_seen": "2026-12-11",
    "scores": {
-    "General interest": 0.414,
-    "Dark Matter": 0.596,
+    "General interest": 0.415,
+    "Dark Matter": 0.595,
     "Phase Transitions": 0.278,
-    "GW": 0.535
+    "GW": 0.534
    },
-   "score": 0.596,
+   "score": 0.595,
    "best_topic": "Dark Matter",
    "why": {
     "keywords": {},
@@ -20645,10 +20587,10 @@
    "created": "2026-10-12",
    "first_seen": "2026-12-11",
    "scores": {
-    "General interest": 0.553,
+    "General interest": 0.552,
     "Dark Matter": 0.806,
-    "Phase Transitions": 0.371,
-    "GW": 0.79
+    "Phase Transitions": 0.372,
+    "GW": 0.789
    },
    "score": 0.806,
    "best_topic": "Dark Matter",
@@ -20689,10 +20631,10 @@
    "created": "2026-10-08",
    "first_seen": "2026-12-11",
    "scores": {
-    "General interest": 0.88,
+    "General interest": 0.879,
     "Dark Matter": 0.935,
-    "Phase Transitions": 0.927,
-    "GW": 0.735
+    "Phase Transitions": 0.926,
+    "GW": 0.734
    },
    "score": 0.935,
    "best_topic": "Dark Matter",
@@ -20737,8 +20679,8 @@
    "first_seen": "2026-12-11",
    "scores": {
     "General interest": 0.8,
-    "Dark Matter": 0.435,
-    "Phase Transitions": 0.437,
+    "Dark Matter": 0.434,
+    "Phase Transitions": 0.436,
     "GW": 0.969
    },
    "score": 0.969,
@@ -20780,9 +20722,9 @@
    "created": "2026-10-06",
    "first_seen": "2026-12-11",
    "scores": {
-    "General interest": 0.727,
-    "Dark Matter": 0.494,
-    "Phase Transitions": 0.31,
+    "General interest": 0.724,
+    "Dark Matter": 0.493,
+    "Phase Transitions": 0.311,
     "GW": 0.924
    },
    "score": 0.924,
@@ -20822,7 +20764,7 @@
    "created": "2026-10-05",
    "first_seen": "2026-12-11",
    "scores": {
-    "General interest": 0.184,
+    "General interest": 0.188,
     "Dark Matter": 0.278,
     "Phase Transitions": 0.284,
     "GW": 0.192
@@ -20866,9 +20808,9 @@
    "created": "2026-10-02",
    "first_seen": "2026-12-11",
    "scores": {
-    "General interest": 0.522,
-    "Dark Matter": 0.42,
-    "Phase Transitions": 0.51,
+    "General interest": 0.521,
+    "Dark Matter": 0.419,
+    "Phase Transitions": 0.509,
     "GW": 0.906
    },
    "score": 0.906,
@@ -20964,7 +20906,7 @@
    "created": "2026-09-30",
    "first_seen": "2026-12-11",
    "scores": {
-    "General interest": 0.286,
+    "General interest": 0.288,
     "Dark Matter": 0.133,
     "Phase Transitions": 0.192,
     "GW": 0.998
@@ -21013,8 +20955,8 @@
    "created": "2026-09-30",
    "first_seen": "2026-12-11",
    "scores": {
-    "General interest": 0.239,
-    "Dark Matter": 0.173,
+    "General interest": 0.241,
+    "Dark Matter": 0.176,
     "Phase Transitions": 0.18,
     "GW": 0.957
    },
@@ -21058,7 +21000,7 @@
    "created": "2026-09-30",
    "first_seen": "2026-12-11",
    "scores": {
-    "General interest": 0.784,
+    "General interest": 0.783,
     "Dark Matter": 0.818,
     "Phase Transitions": 0.871,
     "GW": 0.935
@@ -21110,9 +21052,9 @@
    "first_seen": "2026-12-11",
    "scores": {
     "General interest": 0.935,
-    "Dark Matter": 0.79,
-    "Phase Transitions": 0.627,
-    "GW": 0.588
+    "Dark Matter": 0.789,
+    "Phase Transitions": 0.626,
+    "GW": 0.587
    },
    "score": 0.935,
    "best_topic": "General interest",
@@ -21155,12 +21097,12 @@
    "created": "2026-09-28",
    "first_seen": "2026-12-11",
    "scores": {
-    "General interest": 0.776,
-    "Dark Matter": 0.841,
-    "Phase Transitions": 0.641,
-    "GW": 0.788
+    "General interest": 0.775,
+    "Dark Matter": 0.84,
+    "Phase Transitions": 0.64,
+    "GW": 0.787
    },
-   "score": 0.841,
+   "score": 0.84,
    "best_topic": "Dark Matter",
    "why": {
     "keywords": {},
@@ -21202,11 +21144,11 @@
    "first_seen": "2026-12-11",
    "scores": {
     "General interest": 0.078,
-    "Dark Matter": 0.261,
-    "Phase Transitions": 0.363,
+    "Dark Matter": 0.262,
+    "Phase Transitions": 0.364,
     "GW": 0.033
    },
-   "score": 0.363,
+   "score": 0.364,
    "best_topic": "Phase Transitions",
    "why": {
     "keywords": {},
@@ -21243,8 +21185,8 @@
    "created": "2026-09-23",
    "first_seen": "2026-12-11",
    "scores": {
-    "General interest": 0.529,
-    "Dark Matter": 0.318,
+    "General interest": 0.528,
+    "Dark Matter": 0.319,
     "Phase Transitions": 0.89,
     "GW": 0.949
    },
@@ -21291,10 +21233,10 @@
    "created": "2026-09-19",
    "first_seen": "2026-12-11",
    "scores": {
-    "General interest": 0.853,
+    "General interest": 0.851,
     "Dark Matter": 0.924,
-    "Phase Transitions": 0.841,
-    "GW": 0.884
+    "Phase Transitions": 0.84,
+    "GW": 0.883
    },
    "score": 0.924,
    "best_topic": "Dark Matter",
@@ -21426,12 +21368,12 @@
    "created": "2026-09-15",
    "first_seen": "2026-12-11",
    "scores": {
-    "General interest": 0.306,
-    "Dark Matter": 0.659,
-    "Phase Transitions": 0.296,
+    "General interest": 0.309,
+    "Dark Matter": 0.658,
+    "Phase Transitions": 0.297,
     "GW": 0.137
    },
-   "score": 0.659,
+   "score": 0.658,
    "best_topic": "Dark Matter",
    "why": {
     "keywords": {},
@@ -21481,11 +21423,11 @@
    "first_seen": "2026-12-11",
    "scores": {
     "General interest": 0.569,
-    "Dark Matter": 0.886,
-    "Phase Transitions": 0.453,
+    "Dark Matter": 0.885,
+    "Phase Transitions": 0.452,
     "GW": 0.853
    },
-   "score": 0.886,
+   "score": 0.885,
    "best_topic": "Dark Matter",
    "why": {
     "keywords": {},
@@ -21524,7 +21466,7 @@
    "created": "2026-09-03",
    "first_seen": "2026-12-11",
    "scores": {
-    "General interest": 0.133,
+    "General interest": 0.135,
     "Dark Matter": 0.276,
     "Phase Transitions": 0.571,
     "GW": 0.131
@@ -21566,9 +21508,9 @@
    "created": "2026-09-03",
    "first_seen": "2026-12-11",
    "scores": {
-    "General interest": 0.439,
-    "Dark Matter": 0.255,
-    "Phase Transitions": 0.547,
+    "General interest": 0.44,
+    "Dark Matter": 0.256,
+    "Phase Transitions": 0.546,
     "GW": 0.988
    },
    "score": 0.988,
@@ -21608,9 +21550,9 @@
    "created": "2026-09-03",
    "first_seen": "2026-12-11",
    "scores": {
-    "General interest": 0.433,
-    "Dark Matter": 0.229,
-    "Phase Transitions": 0.467,
+    "General interest": 0.434,
+    "Dark Matter": 0.231,
+    "Phase Transitions": 0.466,
     "GW": 0.978
    },
    "score": 0.978,
@@ -21654,12 +21596,12 @@
    "created": "2026-09-03",
    "first_seen": "2026-12-11",
    "scores": {
-    "General interest": 0.198,
-    "Dark Matter": 0.169,
-    "Phase Transitions": 0.612,
+    "General interest": 0.2,
+    "Dark Matter": 0.172,
+    "Phase Transitions": 0.611,
     "GW": 0.088
    },
-   "score": 0.612,
+   "score": 0.611,
    "best_topic": "Phase Transitions",
    "why": {
     "keywords": {},
@@ -21698,9 +21640,9 @@
    "created": "2026-09-02",
    "first_seen": "2026-12-11",
    "scores": {
-    "General interest": 0.467,
-    "Dark Matter": 0.439,
-    "Phase Transitions": 0.551,
+    "General interest": 0.466,
+    "Dark Matter": 0.438,
+    "Phase Transitions": 0.55,
     "GW": 0.808
    },
    "score": 0.808,
@@ -21745,10 +21687,10 @@
    "created": "2026-09-02",
    "first_seen": "2026-12-11",
    "scores": {
-    "General interest": 0.224,
+    "General interest": 0.227,
     "Dark Matter": 0.524,
     "Phase Transitions": 0.186,
-    "GW": 0.512
+    "GW": 0.511
    },
    "score": 0.524,
    "best_topic": "Dark Matter",
@@ -21792,11 +21734,11 @@
    "first_seen": "2026-12-11",
    "scores": {
     "General interest": 0.571,
-    "Dark Matter": 0.878,
+    "Dark Matter": 0.877,
     "Phase Transitions": 0.708,
     "GW": 0.869
    },
-   "score": 0.878,
+   "score": 0.877,
    "best_topic": "Dark Matter",
    "why": {
     "keywords": {},
@@ -21841,12 +21783,12 @@
    "created": "2026-08-31",
    "first_seen": "2026-12-11",
    "scores": {
-    "General interest": 0.635,
-    "Dark Matter": 0.745,
-    "Phase Transitions": 0.58,
-    "GW": 0.484
+    "General interest": 0.634,
+    "Dark Matter": 0.744,
+    "Phase Transitions": 0.579,
+    "GW": 0.483
    },
-   "score": 0.745,
+   "score": 0.744,
    "best_topic": "Dark Matter",
    "why": {
     "keywords": {},
@@ -21889,12 +21831,12 @@
    "created": "2026-08-20",
    "first_seen": "2026-12-11",
    "scores": {
-    "General interest": 0.786,
-    "Dark Matter": 0.551,
+    "General interest": 0.785,
+    "Dark Matter": 0.55,
     "Phase Transitions": 0.62,
-    "GW": 0.406
+    "GW": 0.405
    },
-   "score": 0.786,
+   "score": 0.785,
    "best_topic": "General interest",
    "why": {
     "keywords": {},
@@ -21934,9 +21876,9 @@
     "General interest": 0.018,
     "Dark Matter": 0.006,
     "Phase Transitions": 0.043,
-    "GW": 0.745
+    "GW": 0.744
    },
-   "score": 0.745,
+   "score": 0.744,
    "best_topic": "GW",
    "why": {
     "keywords": {},
@@ -21973,16 +21915,16 @@
    "created": "2026-09-08",
    "first_seen": "2026-12-11",
    "scores": {
-    "General interest": 0.073,
+    "General interest": 0.074,
     "Dark Matter": 0.147,
-    "Phase Transitions": 0.347,
-    "GW": 0.347
+    "Phase Transitions": 0.348,
+    "GW": 0.35
    },
-   "score": 0.347,
-   "best_topic": "Phase Transitions",
+   "score": 0.35,
+   "best_topic": "GW",
    "why": {
     "keywords": {},
-    "similarity": 0.911
+    "similarity": 0.913
    }
   },
   {
@@ -22017,12 +21959,12 @@
    "created": "2026-07-02",
    "first_seen": "2026-12-11",
    "scores": {
-    "General interest": 0.253,
-    "Dark Matter": 0.227,
-    "Phase Transitions": 0.159,
-    "GW": 0.416
+    "General interest": 0.256,
+    "Dark Matter": 0.229,
+    "Phase Transitions": 0.16,
+    "GW": 0.417
    },
-   "score": 0.416,
+   "score": 0.417,
    "best_topic": "GW",
    "why": {
     "keywords": {},
@@ -22075,12 +22017,12 @@
    "created": "2026-06-25",
    "first_seen": "2026-12-11",
    "scores": {
-    "General interest": 0.196,
+    "General interest": 0.198,
     "Dark Matter": 0.153,
     "Phase Transitions": 0.384,
-    "GW": 0.643
+    "GW": 0.642
    },
-   "score": 0.643,
+   "score": 0.642,
    "best_topic": "GW",
    "why": {
     "keywords": {},
@@ -22123,12 +22065,12 @@
    "created": "2026-07-01",
    "first_seen": "2026-12-11",
    "scores": {
-    "General interest": 0.182,
-    "Dark Matter": 0.202,
-    "Phase Transitions": 0.124,
+    "General interest": 0.184,
+    "Dark Matter": 0.204,
+    "Phase Transitions": 0.125,
     "GW": 0.067
    },
-   "score": 0.202,
+   "score": 0.204,
    "best_topic": "Dark Matter",
    "why": {
     "keywords": {},
@@ -22215,11 +22157,11 @@
    "first_seen": "2026-12-11",
    "scores": {
     "General interest": 0.08,
-    "Dark Matter": 0.171,
-    "Phase Transitions": 0.102,
-    "GW": 0.169
+    "Dark Matter": 0.174,
+    "Phase Transitions": 0.104,
+    "GW": 0.17
    },
-   "score": 0.171,
+   "score": 0.174,
    "best_topic": "Dark Matter",
    "why": {
     "keywords": {},
@@ -22262,8 +22204,8 @@
    "first_seen": "2026-12-11",
    "scores": {
     "General interest": 0.806,
-    "Dark Matter": 0.651,
-    "Phase Transitions": 0.463,
+    "Dark Matter": 0.648,
+    "Phase Transitions": 0.462,
     "GW": 0.812
    },
    "score": 0.812,
@@ -22356,8 +22298,8 @@
    "first_seen": "2026-12-11",
    "scores": {
     "General interest": 0.378,
-    "Dark Matter": 0.496,
-    "Phase Transitions": 0.351,
+    "Dark Matter": 0.495,
+    "Phase Transitions": 0.352,
     "GW": 0.761
    },
    "score": 0.761,
@@ -22397,12 +22339,12 @@
    "created": "2026-04-01",
    "first_seen": "2026-12-11",
    "scores": {
-    "General interest": 0.424,
-    "Dark Matter": 0.21,
-    "Phase Transitions": 0.729,
-    "GW": 0.737
+    "General interest": 0.425,
+    "Dark Matter": 0.213,
+    "Phase Transitions": 0.728,
+    "GW": 0.736
    },
-   "score": 0.737,
+   "score": 0.736,
    "best_topic": "GW",
    "why": {
     "keywords": {},
@@ -22441,10 +22383,10 @@
    "created": "2026-03-21",
    "first_seen": "2026-12-11",
    "scores": {
-    "General interest": 0.212,
-    "Dark Matter": 0.304,
+    "General interest": 0.215,
+    "Dark Matter": 0.305,
     "Phase Transitions": 0.671,
-    "GW": 0.373
+    "GW": 0.374
    },
    "score": 0.671,
    "best_topic": "Phase Transitions",
@@ -22485,12 +22427,12 @@
    "created": "2026-03-21",
    "first_seen": "2026-12-11",
    "scores": {
-    "General interest": 0.3,
-    "Dark Matter": 0.349,
-    "Phase Transitions": 0.698,
-    "GW": 0.316
+    "General interest": 0.303,
+    "Dark Matter": 0.348,
+    "Phase Transitions": 0.697,
+    "GW": 0.319
    },
-   "score": 0.698,
+   "score": 0.697,
    "best_topic": "Phase Transitions",
    "why": {
     "keywords": {},
@@ -22528,11 +22470,11 @@
    "first_seen": "2026-12-11",
    "scores": {
     "General interest": 0.092,
-    "Dark Matter": 0.188,
-    "Phase Transitions": 0.498,
+    "Dark Matter": 0.19,
+    "Phase Transitions": 0.497,
     "GW": 0.129
    },
-   "score": 0.498,
+   "score": 0.497,
    "best_topic": "Phase Transitions",
    "why": {
     "keywords": {},
@@ -22579,10 +22521,10 @@
    "scores": {
     "General interest": 0.039,
     "Dark Matter": 0.055,
-    "Phase Transitions": 0.265,
+    "Phase Transitions": 0.266,
     "GW": 0.104
    },
-   "score": 0.265,
+   "score": 0.266,
    "best_topic": "Phase Transitions",
    "why": {
     "keywords": {},
@@ -22622,7 +22564,7 @@
    "first_seen": "2026-12-11",
    "scores": {
     "General interest": 0.278,
-    "Dark Matter": 0.163,
+    "Dark Matter": 0.166,
     "Phase Transitions": 0.753,
     "GW": 0.859
    },
@@ -22675,12 +22617,12 @@
    "created": "2026-04-12",
    "first_seen": "2026-12-11",
    "scores": {
-    "General interest": 0.398,
-    "Dark Matter": 0.388,
-    "Phase Transitions": 0.486,
-    "GW": 0.69
+    "General interest": 0.399,
+    "Dark Matter": 0.387,
+    "Phase Transitions": 0.485,
+    "GW": 0.689
    },
-   "score": 0.69,
+   "score": 0.689,
    "best_topic": "GW",
    "why": {
     "keywords": {},
@@ -22720,11 +22662,11 @@
    "first_seen": "2026-12-11",
    "scores": {
     "General interest": 0.431,
-    "Dark Matter": 0.486,
-    "Phase Transitions": 0.257,
-    "GW": 0.296
+    "Dark Matter": 0.485,
+    "Phase Transitions": 0.258,
+    "GW": 0.299
    },
-   "score": 0.486,
+   "score": 0.485,
    "best_topic": "Dark Matter",
    "why": {
     "keywords": {},
@@ -22763,12 +22705,12 @@
    "created": "2025-11-01",
    "first_seen": "2026-12-11",
    "scores": {
-    "General interest": 0.024,
+    "General interest": 0.025,
     "Dark Matter": 0.067,
-    "Phase Transitions": 0.092,
+    "Phase Transitions": 0.094,
     "GW": 0.047
    },
-   "score": 0.092,
+   "score": 0.094,
    "best_topic": "Phase Transitions",
    "why": {
     "keywords": {},
@@ -22806,11 +22748,11 @@
    "first_seen": "2026-12-11",
    "scores": {
     "General interest": 0.616,
-    "Dark Matter": 0.482,
-    "Phase Transitions": 0.88,
-    "GW": 0.876
+    "Dark Matter": 0.481,
+    "Phase Transitions": 0.879,
+    "GW": 0.875
    },
-   "score": 0.88,
+   "score": 0.879,
    "best_topic": "Phase Transitions",
    "why": {
     "keywords": {},
@@ -22853,12 +22795,12 @@
    "created": "2024-12-03",
    "first_seen": "2026-12-11",
    "scores": {
-    "General interest": 0.18,
-    "Dark Matter": 0.122,
+    "General interest": 0.182,
+    "Dark Matter": 0.123,
     "Phase Transitions": 0.141,
-    "GW": 0.443
+    "GW": 0.442
    },
-   "score": 0.443,
+   "score": 0.442,
    "best_topic": "GW",
    "why": {
     "keywords": {},
@@ -23513,7 +23455,8 @@
   "3247434": "2026-12-24",
   "3247433": "2026-12-24",
   "3246592": "2026-12-24",
-  "ajo:33744": "2026-12-24"
+  "ajo:33744": "2026-12-24",
+  "3247873": "2026-12-25"
  },
  "settings": {
   "categories": [
@@ -23538,10 +23481,10 @@
   "Phase Transitions",
   "GW"
  ],
- "open_total": 814,
+ "open_total": 813,
  "open_by_source": {
-  "inspire": 382,
-  "ajo": 510
+  "inspire": 381,
+  "ajo": 509
  },
- "generated": "2026-12-24T08:03:47+00:00"
+ "generated": "2026-12-25T08:15:55+00:00"
 }
