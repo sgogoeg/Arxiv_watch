@@ -8978,58 +8978,6 @@
    }
   },
   {
-   "id": "3228577",
-   "source": "inspire",
-   "url": "https://inspirehep.net/jobs/3228577",
-   "position": "Postdoc in QFT and Gravitational Waves",
-   "institutions": [
-    "Queen Mary, U. of London (main)"
-   ],
-   "ranks": [
-    "POSTDOC"
-   ],
-   "regions": [
-    "Europe"
-   ],
-   "arxiv_categories": [
-    "hep-th",
-    "gr-qc"
-   ],
-   "deadline_date": "2026-12-26",
-   "status": "open",
-   "description": "Please note: In addition to submitting a full application to Academic Jobs Online, including reference letters, all applicants must also submit their application directly to QMUL: https://qmul-jobs.tal.net/vx/mobile-0/appcentre-ext/brand-4/candidate/so/pm/1/pl/3/opp/11979-Postdoctoral-Research-Associate/en-GB. Applications that are not received by QMUL cannot be considered.\n\nAbout the Role\n\nThe Centre for Geometry, Analysis and Gravitation at Queen Mary University of London (QMUL) invites applications for a Postdoctoral Research Associate (PDRA) position, offered initially for one year with a strong likelihood of extension for an additional year (1+1). The position is funded by Dr Gustav Mogull’s Royal Society University Research Fellowship, “Gravitational Waves from Worldline Quantum Field Theory”. Applicants should have a strong research record within theoretical physics, including knowledge of quantum field theory, effective field theory and the classical two-body problem. They should be enthusiastic about contributing to the continuing development of Worldline Quantum Field Theory (WQFT), plus its applications to bound binaries and gravitational waveform modelling.\n\nAbout You\n\nThe successful candidate will hold a PhD (or equivalent) in theoretical physics and have expertise in modern Quantum Field Theory (QFT) techniques and General Relativity (GR). This may include (but is not limited to): multi-loop Feynman integration, quantum scattering in the classical limit, gravitational self-force, scattering amplitudes, and bound/unbound mappings for the gravitational two-body problem. While the candidate will be expected to work with Dr Mogull, they will also contribute to QMUL more generally, and may build their own collaborations with academics, PDRAs and PhD students. They will be required to have strong analytical skills, to be an effective team player and to be creative and work independently.\n\nAbout the School\n\nThe School of Mathematical Sciences has an exceptionally strong research presence across the spectrum of Mathematical Sciences. It is part of the Faculty of Science and Engineering, which comprises five schools and two institutes. Also based in the SMS are Rodolfo Russo and Katy Clough; in the adjacent School of Physical and Chemical Sciences (SPCS) are Andreas Brandhuber, Scott Melville, Ricardo Monteiro, Gabriele Travaglini, Congkao Wen and Chris White.\n\nThis position is based in the Centre for Geometry, Analysis and Gravitation. Other Centres include the Centre for Probability, Statistics & Data Science, the Centre for Dynamical Systems, Statistical Physics and Complex Systems, and the Centre for Mathematical Education.",
-   "contact": [
-    "Gustav Mogull"
-   ],
-   "apply_urls": [
-    "https://qmul-jobs.tal.net/vx/mobile-0/appcentre-ext/brand-4/candidate/so/pm/1/pl/3/opp/11979-Postdoctoral-Research-Associate/en-GB"
-   ],
-   "letter_urls": [
-    "https://academicjobsonline.org/ajo/jobs/33276"
-   ],
-   "created": "2026-11-14",
-   "also": [
-    {
-     "id": "ajo:33276",
-     "source": "ajo",
-     "url": "https://academicjobsonline.org/ajo/jobs/33276"
-    }
-   ],
-   "first_seen": "2026-12-07",
-   "scores": {
-    "General interest": 0.787,
-    "Dark Matter": 0.599,
-    "Phase Transitions": 0.955,
-    "GW": 0.922
-   },
-   "score": 0.955,
-   "best_topic": "Phase Transitions",
-   "why": {
-    "keywords": {},
-    "similarity": 0.939
-   }
-  },
-  {
    "id": "3228566",
    "source": "inspire",
    "url": "https://inspirehep.net/jobs/3228566",
@@ -14637,7 +14585,7 @@
    "arxiv_categories": [
     "astro-ph"
    ],
-   "deadline_date": "2026-12-25",
+   "deadline_date": "2027-02-04",
    "status": "open",
    "description": "We invite applications for postdoctoral research positions in Dark Matter and Computational Astrophysics at Purple Mountain Observatory, CAS, China, with a focus on dark matter physics, galaxy formation, and gravitational lensing.\n\nThe successful candidate will conduct research aimed at understanding the nature of dark matter and its impact on the formation and evolution of cosmic structures. We welcome applicants with expertise or strong interest in one or more of the following areas:\n\n* Inference of galaxy and dark matter properties and their interpretation in particle dark matter models. \n* Numerical simulations of cosmic structure formation in non-standard dark matter scenarios.\n* AI methods for cosmological simulations, data analysis, and scientific workflows.\n\nThe position offers a minimum annual salary of RMB 260k for first postdoctoral appointments and RMB 280k for second postdoctoral appointments, with higher compensation available for exceptionally qualified candidates. The successful candidate will have the opportunity to develop independent research while collaborating with faculty members working in the dark matter indirect detection, galaxy formation, and cosmology groups. \n\nApplicants should submit a CV, publication list, statement of research interests, and three letters of recommendation to yangdn@pmo.ac.cn. \n\nFor inquiries, please contact: \nDaneng Yang (yangdn@pmo.ac.cn)\nhttps://danengyang.github.io/",
    "contact": [
@@ -15429,53 +15377,6 @@
    }
   },
   {
-   "id": "3095733",
-   "source": "inspire",
-   "url": "https://inspirehep.net/jobs/3095733",
-   "position": "NSFC Excellent Young Scientists Fund (Overseas) Projects",
-   "institutions": [
-    "Nanjing Normal U., Sch. Phys. Sci. Technol."
-   ],
-   "ranks": [
-    "JUNIOR"
-   ],
-   "regions": [
-    "Asia"
-   ],
-   "arxiv_categories": [
-    "astro-ph",
-    "hep-ex",
-    "hep-lat",
-    "hep-ph",
-    "hep-th",
-    "nucl-ex",
-    "nucl-th"
-   ],
-   "deadline_date": "2026-12-25",
-   "status": "open",
-   "description": "The School of Physics at Nanjing Normal University Invites Global Talents to Apply for NSFC Excellent Young Scientists Fund (Overseas) Projects\n\nInvitation\nWe sincerely invite outstanding young scholars from all over the world to apply for the National Natural Science Foundation for Outstanding Young Scholars (Overseas) project based at Nanjing Normal University. Nanjing has a very inclusive historical and cultural environment, with the most comfortable natural environment in Xianlin University City where the School of Physics at Nanjing Normal University is located. Nanjing Normal University has the most relaxed and free academic environment, and successful applicants will receive an annual salary of more than RMB 700,000 and a house purchase subsidy of RMB 3-4 million. They will be directly appointed as a full professor and doctoral advisor. We will also help to solve the problems of spouse work and children's school! Candidates who have entered the final round of selection but failed to be the final recipient will directly join the first tier of NNU “Young and Middle-Aged Leading Talents Cultivation Plan”. In addition, we sincerely welcome young talents to apply for our normal faculty positions of associate professors or full professors, as well as postdoc positions with a salary of RMB 300,000-500,000.\n\nContacts\n- Prof. Zhang Lifa (Dean of School): 18705155860, a full CV sent to phyzlf@njnu.edu.cn;\n\nProject Introduction\nIn order to attract and encourage excellent overseas young scientists (including non-Chinese-citizen foreign talents) to work in China, the National Natural Science Foundation of China (hereinafter referred to as NSFC) has established the Excellent Young Scientists Fund (Overseas) since 2021. In order to further improve the talent funding system of NSFC, give full play to the functions of NSFC in introducing and cultivating talents, and attract excellent overseas young talents to work in China, NSFC will continue to implement the Excellent Young Scientists Fund (Overseas) Project in 2026. The purpose of this project is to attract and encourage excellent overseas young scientists (including non-Chinese-citizen foreign talents) who have made good achievements in natural science and engineering technology to work in China, choose their own research direction to carry out innovative research, promote the rapid growth of young scientific and technical talents, train a group of outstanding academic backbone personnel who are expected to enter the forefront of world science and technology, and contribute to the building of a strong country through science and technology.\n\nDetails of Funding and Requirements\nI. Funding Mode\n1. Funding Amount: Ranging from RMB 1 million yuan to RMB 3 million yuan.\n2. Funding Duration: 3 years.\n\nII. Qualifications\n1. Applicants for the Excellent Young Scientists Fund (Overseas) shall meet the following conditions:\n (1) Abide by laws and regulations of the People’s Republic of China, have good scientific ethics, and consciously practice the spirit of scientists in the new era.\n (2) Born after January 1st, 1986.\n (3) Possess a doctorate degree.\n (4) The main research directions should be natural science, engineering technology, etc.\n (5) Before April 15th, 2026, the applicants should have obtained formal teaching or research positions in overseas universities, scientific research institutions and enterprise R&D institutions, and should have more than 36 months’ continuous working experiences; for applicants who have obtained doctorate degrees overseas with particularly outstanding achievements, the work duration requirements can be readjusted accordingly.\n (6) Obtain scientific research or technical achievements recognized by peer experts and have the development potential to become academic leaders or outstanding talents in this field.\n (7) The applicant has not returned to China to work full time or returned to China to work after January 1st, 2025. After receiving the notice of fund",
-   "contact": [
-    "Zhang Lifa"
-   ],
-   "apply_urls": [],
-   "letter_urls": [],
-   "created": "2025-12-27",
-   "also": [],
-   "first_seen": "2026-12-07",
-   "scores": {
-    "General interest": 0.1,
-    "Dark Matter": 0.139,
-    "Phase Transitions": 0.231,
-    "GW": 0.258
-   },
-   "score": 0.258,
-   "best_topic": "GW",
-   "why": {
-    "keywords": {},
-    "similarity": 0.909
-   }
-  },
-  {
    "id": "3071868",
    "source": "inspire",
    "url": "https://inspirehep.net/jobs/3071868",
@@ -16147,6 +16048,43 @@
     "keywords": {},
     "similarity": 0.909
    }
+  },
+  {
+   "id": "ajo:33710",
+   "source": "ajo",
+   "url": "https://academicjobsonline.org/ajo/jobs/33710",
+   "position": "Researcher Position",
+   "institutions": [
+    "KEK"
+   ],
+   "department": "Neutrino Group, Institute of Particle and Nuclear Studies",
+   "location": "Tokai village, JP",
+   "ranks": [],
+   "regions": [
+    "Asia"
+   ],
+   "arxiv_categories": [
+    "hep-th",
+    "hep-ph",
+    "hep-ex",
+    "nucl-th",
+    "nucl-ex"
+   ],
+   "disciplines": [
+    "High Energy Physics",
+    "Experimental Neutrino Physics"
+   ],
+   "deadline_date": "2027-01-29",
+   "end_date": "2027-06-18",
+   "status": "open",
+   "description": "The successful candidate will conduct neutrino research using the J-PARC\n neutrino beam within the framework of the Grant-in-Aid for Specially\n Promoted Research, “Exploring New Frontiers in Neutrino Physics with\n Hyper-Kamiokande” (Principal Investigator: Masashi Yokoyama, the\n University of Tokyo; Co-Investigator: Ryosuke Akutsu, High Energy\n Accelerator Research Organization (KEK)). The primary responsibilities\n will include the construction of the Intermediate Water Cherenkov\n Detector (IWCD), which is designed to enable precision measurements of\n neutrino–nucleus interactions, as well as data taking, data analysis,\n and physics analyses using the collected data.\n https://www.kek.jp/en/career/researcher26-9",
+   "contact": [],
+   "apply_urls": [
+    "https://academicjobsonline.org/ajo/jobs/33710/apply"
+   ],
+   "letter_urls": [],
+   "created": "2026-12-18",
+   "first_seen": "2026-12-27"
   },
   {
    "id": "ajo:33703",
@@ -17047,10 +16985,10 @@
    "disciplines": [
     "Applied Physics",
     "Astronomy",
-    "Computer Science",
     "Electrical Engineering",
     "Neuroscience",
     "Physics",
+    "Computer Science",
     "Particle Physics"
    ],
    "deadline_date": null,
@@ -18071,8 +18009,8 @@
     "hep-ex"
    ],
    "disciplines": [
-    "Physics",
     "High Energy Physics",
+    "Physics",
     "High-Energy Theory"
    ],
    "deadline_date": "2027-01-05",
@@ -18341,9 +18279,9 @@
     "hep-ex"
    ],
    "disciplines": [
-    "Theoretical Physics",
-    "Physics",
     "High Energy Physics",
+    "Physics",
+    "Theoretical Physics",
     "High-Energy Theory"
    ],
    "deadline_date": "2027-02-20",
@@ -18905,9 +18843,9 @@
    "disciplines": [
     "Astrophysics",
     "Astronomy",
+    "High Energy Physics",
     "Particle Astrophysics",
     "Particle Physics",
-    "High Energy Physics",
     "quantum gravity/quantum cosmology",
     "Astroparticle Physics",
     "Information Theory",
@@ -18919,9 +18857,7 @@
    "status": "open",
    "description": "The Center for Theoretical Physics of the Universe, Cosmology,\n Gravity, and Astroparticle Physics Group (CTPU-CGA) at Institute for\n Basic Science (https://www.ibs.re.kr/ctpu-cga), South Korea, invites\n applications for senior researcher positions in Theoretical Cosmology,\n Gravity and Astro(particle) physics, which can start before December\n 16th, 2027 as long as all requirements are met at the point of\n starting time.* The position can preferably begin from October 1st,\n 2027 though earlier appointment is negotiable. Any field and/or topic\n is welcome as long as it is related to cosmology, gravity, and\n (astro)particle physics. For example, observational cosmology, dark\n matter, neutrino physics, quantum information, and so on are also\n welcome in addition to standard theoretical cosmology, gravity, and\n particle physics.\n\n We initiated a new center called CTPU-CGA in CTPU led by the director,\n Masahide Yamaguchi, from March 2023. We will jointly organize the CTPU\n with another center CTPU-PTC led by the director, Kiwoon Choi, but the\n budget, organization, and recruitment are completely independent. The\n official language at the center is English. Research interests of our\n group cover broad areas of theoretical cosmology, gravity,\n astroparticle physics, and related areas.\n\n Applications should include CV(see the detailed requirement),\n publication list, research statement, Consent to Collection and Use of\n Personal Information / Application for IBS (download on IBS job\n Board), and at least three letters of recommendation. For full\n consideration, application materials including the letters should be\n submitted by December 27th, 2026, through Academic Jobs Online.\n\n You can download Consent form & Application for the Institute for IBS\n file and find out more information from the below link\n\n IBS job Board: https://ibs.re.kr/prog/recruit/eng/sub04_01/list.do\n\n Please do not confuse this position with another senior\n research/postdoctoral position associated with Young Scientist Fellow\n (YSF) project currently being advertised by IBS CTPU-CGA. The two\n recruitment processes are completely independent.\n\n If you are interested, please see the:\n https://academicjobsonline.org/ajo/jobs/33244\n\n * Up to 3 months deferral is negotiable, but doctoral degree must be\n obtained before December 16th, 2027, even in that case.\n\n ** Though the official title is “Senior” Researcher, it’s just an\n official one. This recruitment is effectively for postdoctoral\n researchers including fresh ones.\n\n *** The term can be extended once, and the additional term is 1 year.\n A researcher with an exceptionally good performance might get a longer\n additional term. (The additional term cannot exceed 3 years)\n\n □ Recruitment Overview\n\n ○ (Recruitment Type) Limited Competitive Recruitment\n\n ○ (Field and Number of Positions)\n\n Job Position\n\n Recruitment Area\n\n Required Qualifications\n\n Affiliation\n\n (workplace)\n\n No. of Openings\n\n Senior\n\n Researcher\n\n Theoretical cosmology, gravity, astroparticle physics, and related\n areas\n\n Degree: Doctoral degree (must be obtained by December 16th, 2027 and a\n certificate must be submitted before actual appointment date)\n\n Major: Physics and related fields\n\n CTPU-CGA (Daejeon, HQ)\n\n 4\n\n ※ No applicants may be hired if there are no applicants deemed\n qualified during the screening process. Please refer to the job\n description (attached) for details such as job category, job duties,\n and preferences, etc.\n\n ※ The appointment date is negotiable for successful candidates,\n however the appointment offer may be withdrawn if successful\n candidates cannot make it to the starting date by March 16th, 2028.\n\n ○ Research Position Job Description\n\n - (Senior Researcher) Research-oriented personnel with a Ph.D.,\n Initial employment may be renewed only once. The total length of the\n contract cannot exceed 5 years.\n\n ※ Note: In case of the Center’s closure during employment, the\n employment contract will be terminated accordingly.\n\n ",
    "contact": [],
-   "apply_urls": [
-    "https://academicjobsonline.org/ajo/jobs/33382/apply"
-   ],
+   "apply_urls": [],
    "letter_urls": [],
    "created": "2026-11-16",
    "first_seen": "2026-12-11",
@@ -19135,8 +19071,8 @@
    ],
    "disciplines": [
     "Computer Science and Engineering",
-    "Computer Science",
-    "High Energy Physics"
+    "High Energy Physics",
+    "Computer Science"
    ],
    "deadline_date": "2027-03-31",
    "end_date": "2027-05-04",
@@ -19266,9 +19202,9 @@
    ],
    "arxiv_categories": [],
    "disciplines": [
+    "Physics",
     "Computer Science",
-    "Theoretical Physics",
-    "Physics"
+    "Theoretical Physics"
    ],
    "deadline_date": "2027-01-01",
    "end_date": "2027-06-29",
@@ -19584,17 +19520,17 @@
     "cond-mat"
    ],
    "disciplines": [
-    "Condensed Matter Physics",
     "Electrical Engineering and Computer Science",
     "Condensed Matter and Statistical Physics",
     "Electrical and Computer Engineering",
-    "Computer Science",
+    "Condensed Matter Physics",
     "Mathematical and Information Science",
     "Mathematical Physics",
-    "Quantum Information Science",
     "Quantum Science & Engineering",
-    "Theoretical Physics",
     "Physics",
+    "Computer Science",
+    "Quantum Information Science",
+    "Theoretical Physics",
     "Quantum Computing",
     "Information Theory",
     "Complex Systems"
@@ -19919,15 +19855,15 @@
     "cond-mat"
    ],
    "disciplines": [
-    "Condensed Matter Physics",
     "Computational Science",
+    "Condensed Matter Physics",
     "Mathematical and Information Science",
     "Particle Theory",
     "Mathematical Physics",
     "Quantum Field Theory",
     "String Theory and Mathematical Physics",
-    "Quantum Information Science",
-    "Physics"
+    "Physics",
+    "Quantum Information Science"
    ],
    "deadline_date": null,
    "end_date": "2027-08-31",
@@ -20889,10 +20825,10 @@
    "disciplines": [
     "Computational Biology",
     "Biology",
-    "Computer Science",
     "Immunology",
     "Mathematics",
-    "Physics"
+    "Physics",
+    "Computer Science"
    ],
    "deadline_date": "2026-12-31",
    "end_date": "2027-03-30",
@@ -20938,10 +20874,10 @@
    "disciplines": [
     "Computational Biology",
     "Biology",
-    "Computer Science",
     "Immunology",
     "Mathematics",
-    "Physics"
+    "Physics",
+    "Computer Science"
    ],
    "deadline_date": "2027-09-16",
    "end_date": "2027-09-29",
@@ -21313,8 +21249,8 @@
     "nucl-ex"
    ],
    "disciplines": [
-    "Chemistry",
-    "Physics"
+    "Physics",
+    "Chemistry"
    ],
    "deadline_date": null,
    "end_date": "2027-03-18",
@@ -21405,10 +21341,10 @@
    ],
    "disciplines": [
     "Astrophysics",
-    "Computer Science",
     "Artificial Intelligence",
     "Physics",
-    "Data Science"
+    "Data Science",
+    "Computer Science"
    ],
    "deadline_date": "2027-01-15",
    "end_date": "2027-02-28",
@@ -21999,10 +21935,10 @@
    "disciplines": [
     "Quantum Field Theory",
     "Quantum Condensed Matter Theory",
-    "Theoretical Physics",
     "Physics",
     "quantum statistical physics",
     "Particle Physics",
+    "Theoretical Physics",
     "Quantum Computing",
     "quantum gravity/quantum cosmology",
     "Astroparticle Physics"
@@ -22139,9 +22075,9 @@
     "Engineering",
     "Mathematical and Information Science",
     "Biology",
-    "Chemistry",
     "Medical Science",
     "Physics",
+    "Chemistry",
     "Interdisciplinary Areas"
    ],
    "deadline_date": null,
@@ -22503,9 +22439,9 @@
     "cond-mat"
    ],
    "disciplines": [
+    "High Energy Physics",
     "Material Science and Engineering",
-    "Chemical Engineering",
-    "High Energy Physics"
+    "Chemical Engineering"
    ],
    "deadline_date": null,
    "end_date": "2027-02-16",
@@ -22599,11 +22535,11 @@
     "Engineering",
     "Mathematical and Information Science",
     "Biology",
-    "Computer Science",
-    "Chemistry",
     "Interdisciplinary",
     "Medical Science",
-    "Physics"
+    "Physics",
+    "Computer Science",
+    "Chemistry"
    ],
    "deadline_date": null,
    "end_date": "2027-02-15",
@@ -23456,7 +23392,8 @@
   "3247433": "2026-12-24",
   "3246592": "2026-12-24",
   "ajo:33744": "2026-12-24",
-  "3247873": "2026-12-25"
+  "3247873": "2026-12-25",
+  "ajo:33710": "2026-12-27"
  },
  "settings": {
   "categories": [
@@ -23481,10 +23418,10 @@
   "Phase Transitions",
   "GW"
  ],
- "open_total": 813,
+ "open_total": 810,
  "open_by_source": {
-  "inspire": 381,
-  "ajo": 509
+  "inspire": 378,
+  "ajo": 507
  },
- "generated": "2026-12-25T08:15:55+00:00"
+ "generated": "2026-12-27T23:54:14+00:00"
 }
