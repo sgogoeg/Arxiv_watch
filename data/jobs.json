@@ -309,7 +309,7 @@
    ],
    "deadline_date": "2027-01-15",
    "status": "open",
-   "description": "The Department of Physics at Southern Methodist University (SMU) invites applications to its Ph.D. program for Fall 2027. We are a research-driven department focused on high-energy particle physics and astrophysics/cosmology. Students work directly with faculty in small classes, and many begin research in their first year.\nWe admit to the Ph.D. only; students may earn an M.S. en route. We welcome applicants from around the world and from all backgrounds.\n\nResearch opportunities\n• Collider physics (ATLAS): Higgs and multi-boson physics, searches for new phenomena, and trigger/calorimeter detector work at the LHC. Students are often based at CERN.\n• HEP and nuclear theory: precision QCD for the HL-LHC, parton distribution functions (CTEQ) and nucleon structure including predictions for the Electron-Ion Collider (EIC) being built at Brookhaven.\n• Observational cosmology: DESI, Dark Energy Survey galaxy clusters and lensing, and preparation for Rubin Observatory and the Roman Space Telescope.\n• Theoretical cosmology: Cosmology, fundamental physics, and astrophysics with the CMB (Simons Observatory) and line-intensity mapping (COMAP).\nWhat we offer\n• Teaching or research assistantship for every admitted Ph.D. student\n• Health insurance through SMU's Student Health Insurance Program\n• Consideration for university fellowships that raise the stipend (Moody Fellowship, Mustang Fellowship, University Ph.D. Fellowship)\n• Access to high-performance computing\nHow to apply\nApply online through SMU's Moody School of Graduate and Advanced Studies. Please include transcripts, a statement of purpose, a CV and three letters of recommendation; GRE (general and subject) are optional; TOEFL or IELTS required for international applicants (full details: https://www.smu.edu/moody/prospective-students/international-applicants/dedman-international-students). Please name the research areas that interest you most.\nApply at: https://gradadmission.smu.edu/apply/\n\nContact: Prof. Joel Meyers, jrmeyers@smu.edu, Director of Graduate Studies, Department of Physics.",
+   "description": "The Department of Physics at Southern Methodist University (SMU) invites applications to its Ph.D. program for Fall 2027. We are a research-driven department focused on high-energy particle physics and astrophysics/cosmology. Students work directly with faculty in small classes, and many begin research in their first year.\nWe admit to the Ph.D.program only; students may earn an M.S. en route. We welcome applicants from around the world and from all backgrounds.\n\nResearch opportunities\n• Collider physics (ATLAS): Higgs and multi-boson physics, searches for new phenomena, and trigger/calorimeter detector work at the LHC. Students are often based at CERN.\n• HEP and nuclear theory: precision QCD for the HL-LHC, parton distribution functions (CTEQ) and nucleon structure including predictions for the Electron-Ion Collider (EIC) being built at Brookhaven.\n• Observational cosmology: DESI, Dark Energy Survey galaxy clusters and lensing, and preparation for Rubin Observatory and the Roman Space Telescope.\n• Theoretical cosmology: Cosmology, fundamental physics, and astrophysics with the CMB (Simons Observatory) and line-intensity mapping (COMAP).\nWhat we offer\n• Teaching or research assistantship for every admitted Ph.D. student\n• Health insurance through SMU's Student Health Insurance Program\n• Consideration for university fellowships that raise the stipend (Moody Fellowship, Mustang Fellowship, University Ph.D. Fellowship)\n• Access to high-performance computing\nHow to apply\nApply online through SMU's Moody School of Graduate and Advanced Studies. Please include transcripts, a statement of purpose, a CV and three letters of recommendation; GRE (general and subject) are optional; TOEFL or IELTS required for international applicants (full details: https://www.smu.edu/moody/prospective-students/international-applicants/dedman-international-students). Please name the research areas that interest you most.\nApply at: https://gradadmission.smu.edu/apply/\n\nContact: Prof. Joel Meyers, jrmeyers@smu.edu, Director of Graduate Studies, Department of Physics.",
    "contact": [
     "Meyers, Joel"
    ],
@@ -17194,9 +17194,9 @@
     "Astronomy",
     "Electrical Engineering",
     "Neuroscience",
-    "Physics",
     "Computer Science",
-    "Particle Physics"
+    "Particle Physics",
+    "Physics"
    ],
    "deadline_date": null,
    "end_date": "2027-05-19",
@@ -18397,8 +18397,8 @@
     "hep-ex"
    ],
    "disciplines": [
-    "Physics",
     "Theoretical Physics",
+    "Physics",
     "High Energy Physics",
     "High-Energy Theory"
    ],
@@ -19263,9 +19263,9 @@
    ],
    "arxiv_categories": [],
    "disciplines": [
-    "Physics",
     "Computer Science",
-    "Theoretical Physics"
+    "Theoretical Physics",
+    "Physics"
    ],
    "deadline_date": "2027-01-01",
    "end_date": "2027-06-29",
@@ -19589,10 +19589,10 @@
     "Quantum Computing",
     "Mathematical Physics",
     "Quantum Science & Engineering",
-    "Physics",
     "Computer Science",
     "Quantum Information Science",
     "Theoretical Physics",
+    "Physics",
     "Information Theory",
     "Complex Systems"
    ],
@@ -19638,8 +19638,8 @@
    ],
    "arxiv_categories": [],
    "disciplines": [
-    "Physics",
-    "Mathematics"
+    "Mathematics",
+    "Physics"
    ],
    "deadline_date": null,
    "end_date": "2027-10-28",
@@ -19683,8 +19683,8 @@
    ],
    "arxiv_categories": [],
    "disciplines": [
-    "Physics",
-    "Mathematics"
+    "Mathematics",
+    "Physics"
    ],
    "deadline_date": null,
    "end_date": "2027-10-28",
@@ -19728,8 +19728,8 @@
    ],
    "arxiv_categories": [],
    "disciplines": [
-    "Physics",
-    "Mathematics"
+    "Mathematics",
+    "Physics"
    ],
    "deadline_date": null,
    "end_date": "2027-10-28",
@@ -19773,8 +19773,8 @@
    ],
    "arxiv_categories": [],
    "disciplines": [
-    "Physics",
-    "Mathematics"
+    "Mathematics",
+    "Physics"
    ],
    "deadline_date": null,
    "end_date": "2027-10-28",
@@ -19923,8 +19923,8 @@
     "Mathematical Physics",
     "Quantum Field Theory",
     "String Theory and Mathematical Physics",
-    "Physics",
-    "Quantum Information Science"
+    "Quantum Information Science",
+    "Physics"
    ],
    "deadline_date": null,
    "end_date": "2027-08-31",
@@ -20151,8 +20151,8 @@
     "Operations Research",
     "Mathematics",
     "Computer Science and Electrical Engineering",
-    "Physics",
     "Management Science & Engineering",
+    "Physics",
     "Statistics"
    ],
    "deadline_date": null,
@@ -20198,8 +20198,8 @@
     "Operations Research",
     "Mathematics",
     "Computer Science and Electrical Engineering",
-    "Physics",
     "Management Science & Engineering",
+    "Physics",
     "Statistics"
    ],
    "deadline_date": null,
@@ -20245,8 +20245,8 @@
     "Operations Research",
     "Mathematics",
     "Computer Science and Electrical Engineering",
-    "Physics",
     "Management Science & Engineering",
+    "Physics",
     "Statistics"
    ],
    "deadline_date": null,
@@ -20294,8 +20294,8 @@
     "Operations Research",
     "Mathematics",
     "Computer Science and Electrical Engineering",
-    "Physics",
     "Management Science & Engineering",
+    "Physics",
     "Statistics"
    ],
    "deadline_date": null,
@@ -20341,8 +20341,8 @@
     "Operations Research",
     "Mathematics",
     "Computer Science and Electrical Engineering",
-    "Physics",
     "Management Science & Engineering",
+    "Physics",
     "Statistics"
    ],
    "deadline_date": null,
@@ -20388,8 +20388,8 @@
     "Operations Research",
     "Mathematics",
     "Computer Science and Electrical Engineering",
-    "Physics",
     "Management Science & Engineering",
+    "Physics",
     "Statistics"
    ],
    "deadline_date": null,
@@ -20437,8 +20437,8 @@
     "Operations Research",
     "Mathematics",
     "Computer Science and Electrical Engineering",
-    "Physics",
     "Management Science & Engineering",
+    "Physics",
     "Statistics"
    ],
    "deadline_date": null,
@@ -20888,8 +20888,8 @@
     "Computational Biology",
     "Immunology",
     "Mathematics",
-    "Physics",
-    "Computer Science"
+    "Computer Science",
+    "Physics"
    ],
    "deadline_date": "2026-12-31",
    "end_date": "2027-03-30",
@@ -20937,8 +20937,8 @@
     "Computational Biology",
     "Immunology",
     "Mathematics",
-    "Physics",
-    "Computer Science"
+    "Computer Science",
+    "Physics"
    ],
    "deadline_date": "2027-09-16",
    "end_date": "2027-09-29",
@@ -21310,8 +21310,8 @@
     "nucl-ex"
    ],
    "disciplines": [
-    "Physics",
-    "Chemistry"
+    "Chemistry",
+    "Physics"
    ],
    "deadline_date": null,
    "end_date": "2027-03-18",
@@ -21403,9 +21403,9 @@
    "disciplines": [
     "Astrophysics",
     "Artificial Intelligence",
-    "Physics",
     "Data Science",
-    "Computer Science"
+    "Computer Science",
+    "Physics"
    ],
    "deadline_date": "2027-01-15",
    "end_date": "2027-02-28",
@@ -21996,11 +21996,11 @@
    "disciplines": [
     "Quantum Computing",
     "Quantum Field Theory",
-    "Physics",
     "Quantum Condensed Matter Theory",
     "quantum statistical physics",
     "Particle Physics",
     "Theoretical Physics",
+    "Physics",
     "quantum gravity/quantum cosmology",
     "Astroparticle Physics"
    ],
@@ -22136,10 +22136,10 @@
     "Engineering",
     "Biology",
     "Mathematical and Information Science",
-    "Physics",
     "Medical Science",
     "Chemistry",
-    "Interdisciplinary Areas"
+    "Interdisciplinary Areas",
+    "Physics"
    ],
    "deadline_date": null,
    "end_date": "2027-02-11",
@@ -22597,10 +22597,10 @@
     "Biology",
     "Mathematical and Information Science",
     "Interdisciplinary",
-    "Physics",
     "Medical Science",
     "Computer Science",
-    "Chemistry"
+    "Chemistry",
+    "Physics"
    ],
    "deadline_date": null,
    "end_date": "2027-02-15",
@@ -23487,10 +23487,10 @@
   "Phase Transitions",
   "GW"
  ],
- "open_total": 817,
+ "open_total": 816,
  "open_by_source": {
-  "inspire": 383,
+  "inspire": 382,
   "ajo": 511
  },
- "generated": "2026-12-30T08:37:59+00:00"
+ "generated": "2026-12-30T18:07:33+00:00"
 }
