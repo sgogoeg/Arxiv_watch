@@ -25,7 +25,7 @@ const OP_FILE = {
   mypaper_add: "my_papers.json", mypaper_remove: "my_papers.json",
   categories_set: "settings.json", topics_set: "settings.json", jobs_settings_set: "settings.json",
   job_star: "jobs_feedback.json", job_unstar: "jobs_feedback.json", job_dismiss: "jobs_feedback.json", job_undismiss: "jobs_feedback.json",
-  job_duplicate: "jobs_feedback.json", job_separate: "jobs_feedback.json",
+  job_status: "jobs_feedback.json", job_duplicate: "jobs_feedback.json", job_separate: "jobs_feedback.json",
 };
 
 const S = {
@@ -180,7 +180,20 @@ function applyOp(f, op) {
       f["settings.json"].categories = op.categories;
       break;
     case "jobs_settings_set": f["settings.json"].jobs = op.jobs; break;
-    case "job_star": f["jobs_feedback.json"].starred[op.id] = { ...op.job, starred: op.date }; break;
+    case "job_star": {  // track; an undone "Untrack" brings its status and dates back in op.job
+      const st = f["jobs_feedback.json"].starred, was = st[op.id];
+      st[op.id] = { status: "to_apply", ...was, ...op.job, starred: was?.starred || op.job.starred || op.date };
+      delete f["jobs_feedback.json"].dismissed[op.id];
+      break;
+    }
+    case "job_status": {
+      const e = f["jobs_feedback.json"].starred[op.id];
+      if (!e) break;
+      e.status = op.status;
+      if (op.status === "to_apply") delete e.applied;
+      else if (op.status !== "withdrawn") e.applied = e.applied || op.date;
+      break;
+    }
     case "job_unstar": delete f["jobs_feedback.json"].starred[op.id]; break;
     case "job_dismiss": f["jobs_feedback.json"].dismissed[op.id] = op.date; delete f["jobs_feedback.json"].starred[op.id]; break;
     case "job_undismiss": delete f["jobs_feedback.json"].dismissed[op.id]; break;
@@ -255,6 +268,12 @@ function push(op) {
     const before = normalizeFiles(clone(S.base));
     S.pending.forEach((o) => applyOp(before, o));
     if (!!before["library.json"].folders[op.name]?.classify === !!op.on) { ls.set("pending", S.pending); recompute(); render(); return; }
+  }
+  if (op.type === "job_status") {  // likewise: only the last status per job counts
+    S.pending = S.pending.filter((o) => !(o.type === "job_status" && o.id === op.id));
+    const before = normalizeFiles(clone(S.base));
+    S.pending.forEach((o) => applyOp(before, o));
+    if (jobStatus(before["jobs_feedback.json"].starred[op.id]) === op.status) { ls.set("pending", S.pending); recompute(); render(); return; }
   }
   if (cancelsLast(op)) S.pending.pop();
   else S.pending.push(op);
@@ -427,7 +446,7 @@ function summarizeOps(ops) {
   const label = { delete: "deleted", undelete: "restored", care: "marked I care", uncare: "unmarked I care", save: "saved", unsave: "removed from folder", folder_create: "new folder",
     folder_rename: "renamed folder", folder_delete: "deleted folder", folder_topic: "folder topic", folder_classify: "classifier category", author_add: "author add",
     author_remove: "author removed", mypaper_add: "my paper added", mypaper_remove: "my paper removed", categories_set: "categories changed", topics_set: "topics changed", day_check: "day checked", day_uncheck: "day unchecked",
-    jobs_settings_set: "jobs settings changed", job_star: "job starred", job_unstar: "job unstarred", job_dismiss: "job dismissed", job_undismiss: "job restored",
+    jobs_settings_set: "jobs settings changed", job_star: "job tracked", job_unstar: "job untracked", job_status: "application status changed", job_dismiss: "job dismissed", job_undismiss: "job restored",
     job_duplicate: "job marked as the same posting", job_separate: "jobs separated" };
   return Object.entries(n).map(([k, v]) => `${v} ${label[k] || k}`).join(", ");
 }
@@ -1319,7 +1338,43 @@ const jobSource = (j) => j.source || "inspire";  // jobs.json written before AJO
 // AJO departments that only repeat "Physics" say nothing on the card; "MIT Kavli Institute" or "Theory" do.
 const GENERIC_DEPT = /^(the )?((department|dept\.?|school|division) of )?(physics|astronomy|physics,? (and|&) astronomy|astronomy,? (and|&) physics)( (department|division))?$/i;
 const jobSettings = () => S.view["settings.json"]?.jobs || null;
-const jobSnapshot = (j) => ({ id: j.id, source: jobSource(j), url: j.url, position: j.position, institutions: j.institutions, department: j.department, ranks: j.ranks, regions: j.regions, deadline_date: j.deadline_date, arxiv_categories: j.arxiv_categories });
+const jobSnapshot = (j) => ({ id: j.id, source: jobSource(j), url: j.url, position: j.position, institutions: j.institutions, department: j.department, ranks: j.ranks, regions: j.regions, deadline_date: j.deadline_date, arxiv_categories: j.arxiv_categories,
+  apply_urls: j.apply_urls, letter_urls: j.letter_urls, contact: j.contact, disciplines: j.disciplines });
+
+// Application tracker. Tracked jobs are jobs_feedback.json `starred` (jobs starred before the tracker have no status).
+// Status syncs, so it is public like the rest of data/; notes stay in this browser's localStorage.
+const JOB_STATUS = { to_apply: "To apply", applied: "Applied", interview: "Interview", offer: "Offer", rejected: "Rejected", withdrawn: "Withdrawn" };
+const jobStatus = (e) => (e && JOB_STATUS[e.status] ? e.status : "to_apply");
+const jobNote = (id) => ls.get("job-notes", {})[id] || "";
+function setJobNote(id, text) {
+  const notes = ls.get("job-notes", {});
+  if (text.trim()) notes[id] = text; else delete notes[id];
+  ls.set("job-notes", notes);
+}
+// The tracked entry of a card: copies of one posting can each be tracked, and one already submitted wins
+// (reminders.py skips the group then, too).
+function trackedEntry(ids) {
+  const st = S.view["jobs_feedback.json"].starred;
+  const es = ids.filter((id) => st[id]).map((id) => ({ ...st[id], id }));
+  return es.find((e) => jobStatus(e) !== "to_apply") || es[0] || null;
+}
+
+// One row per tracked application. Ads are other people's text, so a cell that a spreadsheet would run as a formula
+// gets a leading apostrophe.
+function jobsCsv(rows) {
+  const cell = (x) => {
+    let s = (Array.isArray(x) ? x.filter(Boolean).join("; ") : String(x ?? "")).trim();
+    if (/^[=+\-@]/.test(s)) s = `'${s}`;
+    return /[",\r\n]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s;
+  };
+  const cols = [["Position", (j) => j.position], ["Institution", (j) => j.institutions], ["Department", (j) => j.department],
+    ["Rank", (j) => (j.ranks || []).map((r) => RANK_LABEL[r] || r)], ["Region", (j) => j.regions],
+    ["Fields", (j) => (j.disciplines?.length ? j.disciplines : j.arxiv_categories)], ["Deadline", (j) => j.deadline_date],
+    ["Status", (j, e) => JOB_STATUS[jobStatus(e)]], ["Tracked on", (j, e) => e.starred], ["Applied on", (j, e) => e.applied],
+    ["Source", (j) => SOURCE_NAME[jobSource(j)]], ["Posting", (j) => j.url], ["Apply", (j) => j.apply_urls],
+    ["Reference letters", (j) => j.letter_urls], ["Contact", (j) => j.contact], ["Notes", (j, e) => jobNote(e.id)]];
+  return "\ufeff" + [cols.map(([n]) => n), ...rows.map(([j, e]) => cols.map(([, get]) => get(j, e)))].map((r) => r.map(cell).join(",")).join("\r\n") + "\r\n";
+}
 
 // "New" = first seen by the pipeline after your previous visit to the Jobs tab (per browser; none on a first visit).
 const jobsLastVisit = () => S.jobsPrevVisit ?? ls.get("jobs-visit", "");
@@ -1391,12 +1446,12 @@ function daysLeft(d) {
 const DIAL_DAYS = 60;   // a full ring = this many days left to apply
 const RANK_MAIN = ["PHD", "MASTER", "POSTDOC"];  // chips; rarer ranks live in Filters
 
-// Deadline dial: the ring drains as the deadline nears; amber only in the last week.
-function deadlineDial(j) {
+// Deadline dial: the ring drains as the deadline nears; amber only in the last week (not once you applied).
+function deadlineDial(j, submitted) {
   if (j.closed) return `<div class="dial closed" title="Posting closed on ${SOURCE_NAME[jobSource(j)]}"><span class="dial-n">closed</span></div>`;
   const left = daysLeft(j.deadline_date);
   if (left == null) return `<div class="dial none" title="No deadline given"><span class="gauge" aria-hidden="true"></span><span class="dial-n small">open</span></div>`;
-  const urgent = left <= 7;
+  const urgent = left <= 7 && !submitted;
   const v = Math.min(Math.max(left, 0) / DIAL_DAYS, 1);
   const label = left < 0 ? "passed" : left === 0 ? "today" : left === 1 ? "day" : "days";
   return `<div class="dial ${urgent ? "urgent" : ""}" title="Deadline ${esc(j.deadline_date)}">
@@ -1406,7 +1461,7 @@ function deadlineDial(j) {
 
 function jobCard(j, opts) {
   const fb = S.view["jobs_feedback.json"];
-  const starred = (opts.ids || [j.id]).some((id) => fb.starred[id]), dismissed = !!fb.dismissed[j.id];
+  const entry = trackedEntry(opts.ids || [j.id]), dismissed = !!fb.dismissed[j.id];
   const src = jobSource(j);
   const copies = opts.copies || [];
   const others = [...copies.map((c) => ({ id: c.id, source: jobSource(c), url: c.url, auto: !!c.duplicate_of && !fb.duplicates[c.id], separable: true })),
@@ -1424,7 +1479,7 @@ function jobCard(j, opts) {
   const match = opts.strong ? `<span class="job-match" title="Among the closest 10% of open jobs to this topic">Strong match: ${esc(j.best_topic)}</span>` : "";
   const apply = (j.apply_urls || [])[0];
   return `<article class="card job ${dismissed ? "deleted" : ""}" data-job="${esc(j.id)}" tabindex="-1">
-    ${deadlineDial(j)}
+    ${deadlineDial(j, entry && jobStatus(entry) !== "to_apply")}
     <div class="body">
       <h3>${opts.isNew ? `<span class="tag new">New</span> ` : ""}<a href="${esc(j.url)}" target="_blank" rel="noopener" title="Open on ${SOURCE_NAME[src]}">${esc(j.position || "Untitled position")}</a></h3>
       ${place ? `<div class="authors">${place}</div>` : ""}
@@ -1432,14 +1487,17 @@ function jobCard(j, opts) {
         ${(j.ranks || []).map((r) => `<span class="rank">${esc(RANK_LABEL[r] || r)}</span>`).join("")}
         ${fields}
         ${match}
-        ${j.deadline_date ? `<span class="muted" title="${esc(j.deadline_date)}">Apply by ${esc(fmtDay(j.deadline_date, true))}</span>` : ""}
+        ${j.deadline_date ? `<span class="muted" title="${esc(j.deadline_date)}">Apply by ${esc(fmtDay(j.deadline_date, true))}</span>`
+          : entry && jobStatus(entry) === "to_apply" ? `<span class="muted">No deadline given, so no reminder</span>` : ""}
+        ${entry?.applied ? `<span class="muted">Applied ${esc(fmtDay(entry.applied, true))}</span>` : ""}
       </div>
       ${also}
       ${j.description ? `<details class="abs"><summary>Description</summary><p class="job-desc">${esc(j.description)}</p>
         ${(j.contact || []).length ? `<p class="muted small">Contact: ${j.contact.map(esc).join(", ")}</p>` : ""}</details>` : ""}
       <div class="actions">
-        <button class="act ${starred ? "on" : ""}" data-jact="${starred ? "unstar" : "star"}" aria-pressed="${starred}"><span class="glyph" aria-hidden="true">${starred ? "★" : "☆"}</span>${starred ? "Starred" : "Star"}</button>
-        ${dismissed ? `<button class="act" data-jact="undismiss"><span class="glyph" aria-hidden="true">↺</span>Restore</button>`
+        <button class="act ${entry ? "on" : ""}" data-jact="${entry ? "unstar" : "star"}" aria-pressed="${!!entry}" title="${entry ? "Stop tracking this application" : "Track this application: status, notes, deadline reminders"}"><span class="glyph" aria-hidden="true">${entry ? "★" : "☆"}</span><span class="act-label">${entry ? "Tracked" : "Track"}</span></button>
+        ${entry ? `<select class="job-status" data-jstatus aria-label="Application status">${Object.entries(JOB_STATUS).map(([k, l]) => `<option value="${k}" ${jobStatus(entry) === k ? "selected" : ""}>${l}</option>`).join("")}</select>`
+          : dismissed ? `<button class="act" data-jact="undismiss"><span class="glyph" aria-hidden="true">↺</span>Restore</button>`
           : `<button class="act danger" data-jact="dismiss"><span class="glyph" aria-hidden="true">✕</span>Dismiss</button>`}
         ${j.closed ? "" : `<button class="act" data-jact="duplicate" title="Mark this as a second listing of another posting"><span class="glyph" aria-hidden="true">=</span>Same as…</button>`}
         <span class="act-links">
@@ -1447,6 +1505,9 @@ function jobCard(j, opts) {
           <a class="act link src-link" href="${esc(j.url)}" target="_blank" rel="noopener" title="${SOURCE_NAME[src]}">${SOURCE_LABEL[src]}</a>
         </span>
       </div>
+      ${entry ? `<details class="abs job-note" ${jobNote(entry.id) ? "open" : ""}><summary>Notes</summary>
+        <textarea rows="2" data-jnote="${esc(entry.id)}" aria-label="Notes on this application" placeholder="Documents to send, referees, contacts…">${esc(jobNote(entry.id))}</textarea>
+        <p class="muted small">Only in this browser. Included in the CSV export.</p></details>` : ""}
     </div>
   </article>`;
 }
@@ -1466,7 +1527,7 @@ function renderJobs(v) {
   const set = jobSettings();
   const { shown: live, copies, byId, groupIds } = jobGroups();
   const liveIds = new Set([...Object.keys(byId), ...live.flatMap((j) => (j.also || []).map((a) => a.id))]);
-  // Starred postings that were closed stay visible from their snapshot.
+  // Tracked postings that were closed stay visible from their snapshot.
   const all = [...live, ...Object.values(fb.starred).filter((j) => !liveIds.has(j.id)).map((j) => ({ ...j, closed: true }))];
   if (!all.length) {
     v.innerHTML = `<div class="empty">${set ? "No open jobs match your filters yet. The list updates on the next daily run, or after you Sync new filters."
@@ -1482,7 +1543,7 @@ function renderJobs(v) {
   const cut = scored.length ? scored[Math.max(0, Math.ceil(scored.length * 0.1) - 1)] : Infinity;
   const present = JOB_RANKS.filter((r) => all.some((j) => (j.ranks || []).includes(r)));
   const rare = present.filter((r) => !RANK_MAIN.includes(r));
-  if (f.rank && f.rank !== "starred" && !present.includes(f.rank)) f.rank = "";
+  if (f.rank && f.rank !== "tracked" && !present.includes(f.rank)) f.rank = "";
   const regions = JOB_REGIONS.filter((r) => all.some((j) => (j.regions || []).includes(r)));
   if (f.region && !regions.includes(f.region)) f.region = "";
   const sources = JOB_SOURCES.filter((x) => all.some((j) => jobSource(j) === x));
@@ -1495,7 +1556,7 @@ function renderJobs(v) {
     if (q && !`${j.position} ${(j.institutions || []).join(" ")} ${j.description || ""}`.toLowerCase().includes(q)) return false;
     return true;
   });
-  const inRank = (j, r) => (r === "starred" ? groupIds(j).some((id) => fb.starred[id]) : !r || (j.ranks || []).includes(r));
+  const inRank = (j, r) => (r === "tracked" ? groupIds(j).some((id) => fb.starred[id]) : !r || (j.ranks || []).includes(r));
   const count = (r) => base.filter((j) => inRank(j, r)).length;
   const list = base.filter((j) => inRank(j, f.rank));
   const dl = (j) => j.deadline_date || "9999";
@@ -1507,17 +1568,23 @@ function renderJobs(v) {
   list.sort(sorters[f.sort] || sorters.deadline);
   S.jobCards = Object.fromEntries([...Object.values(byId), ...all].map((j) => [j.id, j]));
   const row = (j) => jobCard(j, { isNew: isNew(j), strong: !j.closed && j.score != null && j.score >= cut, copies: copies[j.id], ids: groupIds(j) });
+  const tracking = f.rank === "tracked";
   let body;
-  if (f.sort === "deadline" && list.length) {
+  if (tracking && list.length) {
+    body = Object.entries(JOB_STATUS).map(([k, name]) => {
+      const rows = list.filter((j) => jobStatus(trackedEntry(groupIds(j))) === k);
+      return rows.length ? `<h2 class="group-h">${name} <span class="n">${rows.length}</span></h2><div class="cards">${rows.map(row).join("")}</div>` : "";
+    }).join("");
+  } else if (f.sort === "deadline" && list.length) {
     const groups = [["Closing this week", (d) => d != null && d <= 7], ["Closing this month", (d) => d != null && d <= 31], ["Later", (d) => d != null], ["No deadline", () => true]];
     const buckets = groups.map(() => []);
     list.forEach((j) => { const d = j.closed ? null : daysLeft(j.deadline_date); buckets[groups.findIndex(([, t]) => t(d))].push(j); });
     body = groups.map(([name], i) => buckets[i].length ? `<h2 class="group-h">${name} <span class="n">${buckets[i].length}</span></h2><div class="cards">${buckets[i].map(row).join("")}</div>` : "").join("");
   } else {
-    body = `<div class="cards">${list.map(row).join("") || `<div class="empty">No jobs match these filters.</div>`}</div>`;
+    body = `<div class="cards">${list.map(row).join("") || `<div class="empty">${tracking && !Object.keys(fb.starred).length ? "Press Track on a job to follow its application here." : "No jobs match these filters."}</div>`}</div>`;
   }
   const nNew = list.filter(isNew).length;
-  const what = f.rank === "starred" ? "starred" : f.rank ? `${RANK_LABEL[f.rank] || f.rank}` : "";
+  const what = tracking ? "tracked" : f.rank ? `${RANK_LABEL[f.rank] || f.rank}` : "";
   const filtersOpen = ls.get("jobs-filters-open", false);
   const active = [f.region, f.source, rare.includes(f.rank), f.showDismissed].filter(Boolean).length;
   const chip = (r, label) => `<button class="chip ${f.rank === r ? "on" : ""}" data-rank="${r}" aria-pressed="${f.rank === r}">${label}<span class="n">${count(r)}</span></button>`;
@@ -1533,7 +1600,7 @@ function renderJobs(v) {
       <div class="chips" role="group" aria-label="Rank">
         ${RANK_MAIN.filter((r) => present.includes(r)).map((r) => chip(r, RANK_LABEL[r])).join("")}
         ${chip("", "All ranks")}
-        ${chip("starred", "★ Starred")}
+        ${chip("tracked", "★ Tracked")}
       </div>
       <button class="btn small filters-btn" id="jfilters-btn" aria-expanded="${filtersOpen}" aria-controls="jfilters">Filters${active ? ` <span class="badge">${active}</span>` : ""}</button>
     </div>
@@ -1544,7 +1611,8 @@ function renderJobs(v) {
       <label class="check"><input type="checkbox" id="jdis" ${f.showDismissed ? "checked" : ""}> Show dismissed</label>
     </div></div>
     <div class="stat job-stat">${list.length} ${what} job${list.length === 1 ? "" : "s"}${nNew ? ` · <b>${nNew} new</b> since ${esc(fmtDay(seen))}` : ""}
-      <button type="button" class="linklike" id="jedit">Edit job filters</button></div>
+      <button type="button" class="linklike" id="jedit">Edit job filters</button>
+      ${tracking && list.length ? `<button type="button" class="btn small" id="jcsv">Export CSV</button>` : ""}</div>
     ${body}`;
   $("#jq").oninput = debounce((e) => { f.q = e.target.value; render().then(() => { const el = $("#jq"); el.focus(); el.setSelectionRange(el.value.length, el.value.length); }); }, 250);
   $("#jsort").onchange = (e) => { f.sort = e.target.value; render(); };
@@ -1553,6 +1621,7 @@ function renderJobs(v) {
   if ($("#jrare")) $("#jrare").onchange = (e) => { f.rank = e.target.value; render(); };
   $("#jdis").onchange = (e) => { f.showDismissed = e.target.checked; render(); };
   $("#jedit").onclick = () => { openSettings(); $("#jobs-set")?.scrollIntoView(); };
+  if ($("#jcsv")) $("#jcsv").onclick = () => download(`applications-${today()}.csv`, jobsCsv(list.map((j) => [j, trackedEntry(groupIds(j))])), "text/csv;charset=utf-8");
   $("#jfilters-btn").onclick = () => {
     const open = !ls.get("jobs-filters-open", false);
     ls.set("jobs-filters-open", open);
@@ -1564,12 +1633,23 @@ function renderJobs(v) {
     b.onclick = () => {
       const id = b.closest("[data-job]").dataset.job, j = S.jobCards[id], act = b.dataset.jact;
       if (act === "star") push({ type: "job_star", id, job: jobSnapshot(j) });
-      else if (act === "unstar") groupIds(j).filter((x) => fb.starred[x]).forEach((x) => push({ type: "job_unstar", id: x }));
+      else if (act === "unstar") {
+        const was = groupIds(j).filter((x) => fb.starred[x]).map((x) => [x, fb.starred[x]]);
+        was.forEach(([x]) => push({ type: "job_unstar", id: x }));
+        toast("No longer tracked", { label: "Undo", run: () => was.forEach(([x, e]) => push({ type: "job_star", id: x, job: e })) });
+      }
       else if (act === "duplicate") openDupDialog(j);
       else if (act === "dismiss") { push({ type: "job_dismiss", id }); toast("Job dismissed", { label: "Undo", run: () => push({ type: "job_undismiss", id }) }); }
       else push({ type: `job_${act}`, id });
     };
   });
+  v.querySelectorAll("[data-jstatus]").forEach((sel) => {
+    sel.onchange = () => {
+      const j = S.jobCards[sel.closest("[data-job]").dataset.job];
+      groupIds(j).filter((x) => fb.starred[x]).forEach((x) => push({ type: "job_status", id: x, status: sel.value }));
+    };
+  });
+  v.querySelectorAll("[data-jnote]").forEach((t) => { t.oninput = () => setJobNote(t.dataset.jnote, t.value); });
   v.querySelectorAll("[data-jsep]").forEach((b) => {
     b.onclick = () => {
       const id = b.dataset.jsep, kept = b.closest("[data-job]").dataset.job;

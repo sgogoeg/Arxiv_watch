@@ -28,7 +28,7 @@ node --check site/app.js                      # the only check for the dashboard
 (cat tests/fixtures/config.test.yaml; echo "data_dir: /tmp/radar/data"; echo "cache_dir: /tmp/radar/cache") > /tmp/radar.yaml
 python -m arxiv_radar --config /tmp/radar.yaml run --offline tests/fixtures/sample_day --dry-run --out /tmp/radar/out
 
-python -m arxiv_radar run | refresh | citations | jobs | retrain | restat YYYY-MM-DD | export-bib FOLDER
+python -m arxiv_radar run | refresh | citations | jobs | remind | retrain | restat YYYY-MM-DD | export-bib FOLDER
 python -m arxiv_radar build-site --out _site && python -m http.server -d _site   # dashboard locally
 ```
 
@@ -79,7 +79,7 @@ Check memory and step time before raising any of these.
 ### Data contract between pipeline and dashboard
 - **Dashboard-owned** (edited in the browser, committed on Sync): `feedback.json`, `library.json`, `authors.json`,
   `my_papers.json`, `settings.json`, `jobs_feedback.json`.
-- **Pipeline-owned:** `days/*`, `index.json`, `author_matches.json`, `citations.json`, `seeds.json`, `jobs.json`.
+- **Pipeline-owned:** `days/*`, `index.json`, `author_matches.json`, `citations.json`, `seeds.json`, `jobs.json`, `reminders.json`.
   `seeds.json` caches arXiv metadata for topic `seed_ids` (`ensure_seeds`); a newly added seed has no title on the
   dashboard until the next `run` fetches it.
 - **Jobs** (`jobs.py`): every run (and `refresh`) fetches all open postings from INSPIRE's `/api/jobs` (a few
@@ -139,9 +139,12 @@ Check memory and step time before raising any of these.
 - Jobs tab (`renderJobs` / `jobCard`): the left `.dial` reuses `.gauge` to show days left to apply (`--v` = days/60,
   no threshold tick, `--signal` only within 7 days). Job scores are within-day ranks, so the "Strong match" text is
   shown only for the top 10% and no threshold applies. "New" compares `first_seen` with the previous visit, which
-  is stored per browser in localStorage (`jobs-visit`). Starred jobs keep a snapshot in `jobs_feedback.json`.
-  "Same as…" (`openDupDialog`) flags a repeat; a group counts as starred if any member is. Below 640px the source
+  is stored per browser in localStorage (`jobs-visit`). "Same as…" (`openDupDialog`) flags a repeat. Below 640px the source
   link is hidden (the title opens the same page), so the actions stay on one row; check that before adding an action.
+- Application tracker: tracked jobs are `jobs_feedback.json` `starred` (the key predates the tracker), a snapshot plus
+  `status` (missing = `to_apply`) and `applied`. A group of copies is tracked if any member is, and one submitted
+  member makes the group submitted (`trackedEntry` here, `reminders.due` in Python; change both). `data/` is public, so
+  notes live only in localStorage (`job-notes`): never put them in an op. `jobsCsv` exports the listed rows.
 - Interests tab (`renderInterests` / `interestModel` / `scopeSvg`): the overview topic (`aggregate`) drawn as a radar
   scope. Sectors are the classifier-category folders plus `OUTSIDE` (papers below threshold for every folder) at
   12 o'clock. The radius is a rank, not the raw score: the threshold ring sits at half the radius, with ranked papers
@@ -156,6 +159,10 @@ Check memory and step time before raising any of these.
   files. Without fetching papers, it backfills authors, fills `selected` on `index.json` days written before that
   field existed, rechecks INSPIRE, refreshes citations and jobs, and redeploys. It installs only the base package
   (no ML extra), so ML imports on the refresh path must be lazy and survive `ImportError` (see `jobs.rank_jobs`).
+
+`reminders.yml` runs `remind` every day (the daily run skips weekends) in its own concurrency group and commits only
+`data/reminders.json`, which records the last mark mailed per job so runs can be skipped or repeated. Actions logs are
+public: `reminders.py` must not log addresses, job titles or SMTP replies.
 
 The bot's own data commits use `GITHUB_TOKEN`, so they don't retrigger the workflow. `test.yml` runs pytest and
 `node --check`.

@@ -18,7 +18,7 @@ LaTeX in titles and abstracts is rendered with KaTeX.
 | (Daily, top) | A one-line summary: how many papers were selected, and a bar of them by category. Open it for a pie chart, followed-author, saved, I care and deleted counts, and frequent terms. |
 | **Interests** | Your overview topic (*General interest*) as a radar scope. Each folder marked as a classifier category is a sector, and papers that fit none of them get their own sector at the top. The nearer the centre, the better the match; papers inside the dashed ring reached your threshold. Below the scope, those papers are listed by sector, starting with the ones outside your folders. Tap a sector to filter, or a dot to jump to its paper. *What General interest learns from* lists its example papers, with a link to edit them. |
 | **Calendar** | A month view of announcement days: which ones you've checked, which you haven't, and how many papers each had that reached your threshold (or have a followed author). Tap a day to open it in Daily. |
-| **Jobs** | Open job postings from INSPIRE-HEP and AcademicJobsOnline in your fields and regions (Settings → Jobs, where either source can be switched off), refreshed every run. An ad listed on both sites is shown once: when INSPIRE links to the AJO ad, or when the institution and title match (the card then says *Also listed on…*, and *Not the same job* splits a wrong match). Mark any other repeat with *Same as…* on its card. AcademicJobsOnline has no API: its RSS feeds are read, and an ad's field and rank are inferred from its title, department and disciplines (ads whose field can't be told are kept and ranked by your topics). Filter by rank (PhD by default), region and text; sort by deadline, match to your topics, or newest. Postings that appeared since your last visit are marked *New*, deadlines within two weeks are highlighted. Star jobs to keep them (they stay listed after the posting closes) or dismiss them. |
+| **Jobs** | Open job postings from INSPIRE-HEP and AcademicJobsOnline in your fields and regions (Settings → Jobs, where either source can be switched off), refreshed every run. An ad listed on both sites is shown once: when INSPIRE links to the AJO ad, or when the institution and title match (the card then says *Also listed on…*, and *Not the same job* splits a wrong match). Mark any other repeat with *Same as…* on its card. AcademicJobsOnline has no API: its RSS feeds are read, and an ad's field and rank are inferred from its title, department and disciplines (ads whose field can't be told are kept and ranked by your topics). Filter by rank (PhD by default), region and text; sort by deadline, match to your topics, or newest. Postings that appeared since your last visit are marked *New*, deadlines within two weeks are highlighted. **Track** a job to follow your application: set its status (*To apply*, *Applied*, *Interview*…), keep notes, and see everything under *★ Tracked*, where it stays after the posting closes and can be exported as CSV. Tracked jobs you haven't applied to get [deadline reminders by email](#deadline-reminders). Dismiss the rest. |
 | **Stats** | Analytics for a day. *General*: everything fetched (categories, title terms, active authors, authors per paper, similarity to your topics). *Personalized*: what passed your filters (per-topic counts, score distribution, pass rate by category, top papers). |
 | **Authors** | Follow one name or paste a list. Their new papers are always shown in Daily; the last 30 days are backfilled when you add someone. |
 | **My papers** | Add your papers by arXiv ID, DOI or title. Shows citation counts over time, new citations since your last visit, and the citing papers. |
@@ -69,6 +69,20 @@ RSS (today's IDs) → arXiv API (metadata, ≥3 s between requests)
 The workflow's push trigger and Pages deployment assume your default branch is `main`. Change
 `branches:` in `.github/workflows/daily.yml` and `github_branch` in `config.yaml` if it isn't.
 
+### Deadline reminders
+
+One email lists the tracked applications still marked *To apply* whose deadline is 14, 7, 3 or 1 days away. Nothing is
+sent on other days. To turn it on, add these under **Settings → Secrets and variables → Actions**:
+
+* `SMTP_USER` and `SMTP_PASSWORD`: for Gmail, your address and an [app password](https://myaccount.google.com/apppasswords)
+  (needs 2-step verification; your normal password won't work).
+* Optional: `REMINDER_TO` (if not `SMTP_USER`), `SMTP_HOST` (default `smtp.gmail.com`), `SMTP_PORT` (default 465;
+  any other port uses STARTTLS).
+
+Then run **Actions → Deadline reminders → Run workflow** with *Send a test email* ticked. The check runs every day,
+weekends included, but GitHub can start it hours late. It only sees what you have synced, so press **Sync** after
+tracking a job or marking it applied. Postings without a deadline get no reminder.
+
 ### Topics
 
 Add, edit, rename or delete topics under **Settings → Topics**: a name, a description, example arXiv IDs (3+ so it can
@@ -105,6 +119,7 @@ python -m arxiv_radar run --dry-run --out out   # same, but write to out/
 python -m arxiv_radar refresh                   # backfill authors + citations only
 python -m arxiv_radar retrain                   # train from current feedback
 python -m arxiv_radar export-bib "Must read"    # BibTeX for a folder
+python -m arxiv_radar remind --dry-run          # print the deadline email that is due
 python -m arxiv_radar restat 2026-11-05         # analytics for a day processed before Stats existed
 python -m arxiv_radar build-site && python -m http.server -d _site   # dashboard at :8000
 ```
@@ -131,11 +146,14 @@ Tests: `pytest` (fast). `pytest -m slow` also trains a tiny SetFit model end to 
 | `library.json` | dashboard | folders and saved papers |
 | `authors.json` | dashboard | followed authors |
 | `my_papers.json` | dashboard | papers to track citations for |
-| `jobs_feedback.json` | dashboard | starred and dismissed jobs, and postings you marked as the same (or not) |
+| `reminders.json` | pipeline | which deadline reminder was last sent for each tracked job |
+| `jobs_feedback.json` | dashboard | tracked jobs with their application status, dismissed jobs, and postings you marked as the same (or not) |
 
 ## Limits and privacy
 
-* **Public site.** A public Pages site shows your topics, follows and library to anyone with the URL.
+* **Public site.** A public Pages site shows your topics, follows, library, and tracked jobs with their application
+  status to anyone with the URL. Notes on applications never leave your browser (so they don't follow you to another
+  device), and your email address stays in the repository secrets.
   Pages for private repos needs a paid GitHub plan.
 * **Lock screen.** The dashboard asks for a token with write access to this repository before it shows anything,
   and checks it against GitHub on every load (**Settings → Forget token and lock** signs this browser out). It only
