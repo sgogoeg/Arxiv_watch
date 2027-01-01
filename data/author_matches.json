@@ -264,6 +264,24 @@
   ],
   "Oscar Zapata": [
    {
+    "id": "2612.49194",
+    "title": "Gravitational production of Dark Radiation during Reheating",
+    "authors": [
+     "Basabendu Barman",
+     "Kousik Loho",
+     "Óscar Zapata"
+    ],
+    "date": "2027-01-01",
+    "abs_url": "https://arxiv.org/abs/2612.49194",
+    "pdf_url": "https://arxiv.org/pdf/2612.49194v1",
+    "abstract": "We study the perturbative production of dark radiation (DR) of different spins, via exchange of a massless graviton as well as through their explicit coupling to gravity during reheating after inflation. Assuming reheating occurs in a monomial inflaton potential, we derive bounds on the reheating temperature from current and future CMB measurements, considering purely gravitational production of both DR and the Standard Model radiation bath. We find that minimal gravitational reheating is strongly disfavoured by the overproduction of scalar and graviton DR and inflationary primordial gravitational waves, while non-minimal couplings can substantially relax these constraints.",
+    "categories": [
+     "hep-ph",
+     "astro-ph.CO"
+    ],
+    "inspire_url": "https://inspirehep.net/literature/3249790"
+   },
+   {
     "id": "2612.37160",
     "title": "One-loop scotogenic models with a $\\mathbb{Z}_N$ symmetry",
     "authors": [
